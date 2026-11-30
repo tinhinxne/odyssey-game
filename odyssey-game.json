@@ -447,6 +447,70 @@
         "name": "glow_bougie_anim_24.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/decor/chandelier_eteint_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "chandelier_eteint_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/personnages/poupee_yeux_fermes.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "poupee_yeux_fermes.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -464,6 +528,7 @@
     },
     {
       "name": "TempsPasse",
+      "persistentUuid": "85dbc6c7-dc8a-4f06-81c4-e8e1af0222df",
       "type": "number",
       "value": 0
     }
@@ -3810,7 +3875,14 @@
         "gameEditorMode": "instances-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "compte",
+          "persistentUuid": "9afb7da5-f2cc-4408-9e10-8df5547e072b",
+          "type": "number",
+          "value": 0
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -3836,7 +3908,7 @@
           "height": 306,
           "layer": "",
           "name": "Chandelier",
-          "opacity": 89,
+          "opacity": 191,
           "persistentUuid": "bd105a8e-e0ef-4356-9dde-09484c6fd78c",
           "width": 207,
           "x": 330,
@@ -3891,7 +3963,7 @@
           "name": "Horloge",
           "persistentUuid": "4ecc3f29-9984-48fe-950b-cc4c98b8aed6",
           "width": 0,
-          "x": 566,
+          "x": 562,
           "y": 20,
           "zOrder": 5,
           "numberProperties": [],
@@ -4004,8 +4076,8 @@
           "name": "TitreFin",
           "persistentUuid": "67fbcaae-af94-47ba-b0a7-37ab73d6b45b",
           "width": 0,
-          "x": 429,
-          "y": 440,
+          "x": 409,
+          "y": 449,
           "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
@@ -4041,12 +4113,228 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
+                  "looping": true,
+                  "timeBetweenFrames": 0.4,
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "chandelier.png",
+                      "image": "chandelier_eteint_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "chandelier_eteint_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "chandelier_eteint_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "chandelier_eteint_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "chandelier_eteint_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "chandelier_eteint_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "chandelier_eteint_7.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -4098,7 +4386,7 @@
           "behaviors": [],
           "animations": [
             {
-              "name": "default",
+              "name": "doll",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -4108,6 +4396,54 @@
                     {
                       "hasCustomCollisionMask": true,
                       "image": "doll.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 5,
+                            "y": 9
+                          },
+                          {
+                            "x": 105,
+                            "y": 9
+                          },
+                          {
+                            "x": 105,
+                            "y": 145
+                          },
+                          {
+                            "x": 5,
+                            "y": 145
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Dort",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "poupee_yeux_fermes.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -4631,6 +4967,37 @@
                 "=",
                 "\"Objets: \"+ToString(GlobalVariable(ObjetsTrouves))+\"/3\""
               ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\""
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "TitreFin",
+                "Opacity",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "message",
+                "Opacity",
+                "=",
+                "0"
+              ]
             }
           ]
         },
@@ -4644,7 +5011,103 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Animations"
+          "comment": "Compte a rebours"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "compte",
+                "=",
+                "max(0,180-TimerElapsedTime(\"t\")*72)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "Horloge",
+                "Text",
+                "=",
+                "SubStr(ToString(100+floor(Variable(compte)/60)),1 ,2)+\":\"+SubStr(ToString(100+mod(floor(Variable(compte)), 60)),1 ,2)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "compte",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "Horloge",
+                "Opacity",
+                "=",
+                "180+75*sin(TimeFromStart()*8)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Apres 2,6 secondes"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\"",
+                ">",
+                "2.6"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "poupee",
+                "Animation",
+                "=",
+                "\"Dort\""
+              ]
+            }
+          ]
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -4655,10 +5118,10 @@
                 "value": "OpacityCapability::OpacityBehavior::SetValue"
               },
               "parameters": [
-                "Horloge",
+                "TitreFin",
                 "Opacity",
                 "=",
-                "200+55*sin(TimeFromStart()*4)"
+                "min(255,max(0,(TimerElapsedTime(\"t\")-2.6)*500))"
               ]
             },
             {
@@ -4666,10 +5129,48 @@
                 "value": "OpacityCapability::OpacityBehavior::SetValue"
               },
               "parameters": [
-                "Chandelier",
+                "message",
                 "Opacity",
                 "=",
-                "90+20*sin(TimeFromStart()*3)"
+                "min(255,max(0,(TimerElapsedTime(\"t\")-2.6)*500))"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Ambiance"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "Fontome",
+                "=",
+                "135+12*sin(TimeFromStart()*2)"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "poupee",
+                "=",
+                "200 +5*sin(TimeFromStart()*3)"
               ]
             }
           ]
