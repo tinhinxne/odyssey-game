@@ -511,6 +511,414 @@
         "name": "poupee_yeux_fermes.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_5.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "marche_droite_6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "marche_droite_6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "marche_droite_7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "marche_droite_7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "marche_droite_8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "marche_droite_8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "idle_face.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "idle_face.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "idle_dos.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "idle_dos.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "idle_dos_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "idle_dos_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "idle_face2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "idle_face2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "marche_face_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "marche_face_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "peur_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "peur_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "peur_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "peur_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Niveau1_manoir_fond_complet_1280x720.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Niveau1_manoir_fond_complet_1280x720.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Sol_parquet_64.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Sol_parquet_64.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Papier_64.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Papier_64.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Lambris_64x30.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Lambris_64x30.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bibliotheque.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bibliotheque.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Table_chevet.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Table_chevet.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Tapis_salon.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Tapis_salon.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Globe.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Globe.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Table_chevet2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Table_chevet2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Bougie.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Bougie.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Fauteuil_profil_droite.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fauteuil_profil_droite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Fauteuil_face.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fauteuil_face.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Plante_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Plante_01.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Plante_02.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Plante_02.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Horloge_grand_pere.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Horloge_grand_pere.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Escalier_marches_rouges.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Escalier_marches_rouges.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Chandelier.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Chandelier.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Escalier_rampe.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Escalier_rampe.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Tapis_chambre.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Tapis_chambre.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Lit_baldaquin.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Lit_baldaquin.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Lampe_chevet.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Lampe_chevet.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Armoire.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Armoire.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Fenetre_rideaux_lune.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fenetre_rideaux_lune.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Tapis_couloir.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Tapis_couloir.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Cadre.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cadre.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Cheminee.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Cheminee.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Feu_cheminee_1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Feu_cheminee_1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Feu_cheminee_2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Feu_cheminee_2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Feu_cheminee_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Feu_cheminee_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Drap_meuble.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Drap_meuble.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Table_basse_tasse.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Table_basse_tasse.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Coffre_long.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Coffre_long.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Tapis_hall_vertical.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Tapis_hall_vertical.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Tableau_sorciere.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Tableau_sorciere.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Plaques_enigme_3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Plaques_enigme_3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Buste_piedestal.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Buste_piedestal.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -534,11 +942,13 @@
     },
     {
       "name": "Vies",
+      "persistentUuid": "bcc166b3-2555-49ba-be52-2dafef57f4c1",
       "type": "number",
       "value": 3
     },
     {
       "name": "ProtectionActive",
+      "persistentUuid": "f01fb7fc-a0ec-4caf-9930-c28a184a5a37",
       "type": "number",
       "value": 0
     }
@@ -5374,16 +5784,16 @@
       ]
     },
     {
-      "b": 255,
+      "b": 22,
       "disableInputWhenNotFocused": true,
       "mangledName": "Niveau1_95Hall",
       "name": "Niveau1_Hall",
-      "r": 247,
+      "r": 10,
       "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
-      "v": 249,
+      "v": 8,
       "uiSettings": {
         "grid": false,
         "gridType": "rectangular",
@@ -5396,17 +5806,3869 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 0.6455105703311492,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor"
       },
       "objectsGroups": [],
       "variables": [],
-      "instances": [],
-      "objects": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0.63829787234,
+          "height": 60,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Poupee",
+          "persistentUuid": "efc2e0fb-ea04-40e5-aa25-2059698ab045",
+          "width": 48.5106382979,
+          "x": 666,
+          "y": 334,
+          "zOrder": 100,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 84,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "15eb34bc-e753-4e73-8d42-c777f75a4723",
+          "width": 497,
+          "x": 38,
+          "y": 203,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 112,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "9ce5343c-c50f-4886-b988-58dc35508001",
+          "width": 497,
+          "x": 38,
+          "y": 63,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "c3719459-99d4-4f9c-82f2-b4a73982846c",
+          "width": 497,
+          "x": 38,
+          "y": 175,
+          "zOrder": 5,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bibliotheque",
+          "persistentUuid": "861568da-6bc1-459b-9fec-b51a225123eb",
+          "width": 48.3137254902,
+          "x": 206,
+          "y": 121,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bibliotheque",
+          "persistentUuid": "971c1f65-74fd-43f9-b481-b3bc7e8f907a",
+          "width": 48.3137254902,
+          "x": 306,
+          "y": 121,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bibliotheque",
+          "persistentUuid": "c82eb0f8-efe4-456a-8b72-cfce4609d4dc",
+          "width": 48.3137254902,
+          "x": 406,
+          "y": 121,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 78,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Tapis_salon",
+          "persistentUuid": "d24399e3-0d65-430d-ace0-cd6cc8164d20",
+          "width": 254.347826087,
+          "x": 150,
+          "y": 238,
+          "zOrder": 8,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 50,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Globe",
+          "persistentUuid": "0ac86922-6b90-49fe-8dd8-a866eebbd201",
+          "width": 38,
+          "x": 81,
+          "y": 165,
+          "zOrder": 9,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 43,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Table_chevet",
+          "persistentUuid": "2523ad36-3dbd-4585-b233-da43fd011486",
+          "width": 35,
+          "x": 94,
+          "y": 193,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 37,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "b969d88b-6fd0-4940-ab64-c084918ca4e0",
+          "width": 13.4545454546,
+          "x": 105,
+          "y": 170,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 65,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Fauteuil_profil_droite",
+          "persistentUuid": "babb21ce-e768-4574-a6d9-e906a137c869",
+          "width": 60,
+          "x": 142,
+          "y": 197,
+          "zOrder": 12,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 66,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Fauteuil_face",
+          "persistentUuid": "46e267c1-3ec2-47da-a805-e20403648c96",
+          "width": 60,
+          "x": 270,
+          "y": 200,
+          "zOrder": 13,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 54,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Plante_01",
+          "persistentUuid": "09c6d837-676c-4ccb-a220-f2115c66535d",
+          "width": 45,
+          "x": 381,
+          "y": 198,
+          "zOrder": 14,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 49,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Plante_02",
+          "persistentUuid": "e768bc8b-9896-4f5b-84c1-5c4632ea54a2",
+          "width": 40.8333333333,
+          "x": 44,
+          "y": 201,
+          "zOrder": 15,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 103,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Horloge_grand_pere",
+          "persistentUuid": "d0475f21-1a2c-415a-b19c-c9b8e10e901c",
+          "width": 42.5810055866,
+          "x": 466,
+          "y": 119,
+          "zOrder": 16,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 112,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "438da5d7-781b-4442-a047-f4f461d1d867",
+          "width": 148,
+          "x": 566,
+          "y": 63,
+          "zOrder": 17,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "05e9dc0d-40bd-4911-a57f-2fa137183b3e",
+          "width": 148,
+          "x": 566,
+          "y": 175,
+          "zOrder": 18,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 84,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "0d0183ea-a62a-477e-bff3-7cbf63e61421",
+          "width": 84,
+          "x": 566,
+          "y": 203,
+          "zOrder": 19,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 132,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Escalier_marches_rouges",
+          "persistentUuid": "6f9a52a9-28fb-4c6f-b493-2ad1726e8f78",
+          "width": 147.529411765,
+          "x": 567,
+          "y": 156,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 83,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Chandelier",
+          "persistentUuid": "b69cbf76-dee9-430d-99e7-b9932c8eadd1",
+          "width": 56.1294964029,
+          "x": 612,
+          "y": 45,
+          "zOrder": 21,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 90,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Escalier_rampe",
+          "persistentUuid": "aec166ae-0541-4e08-8338-3aab59b882e0",
+          "width": 69.6132596685,
+          "x": 494,
+          "y": 198,
+          "zOrder": 22,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "flippedX": true,
+          "height": 90,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Escalier_rampe",
+          "persistentUuid": "286060b4-0a56-487e-b67c-fac7b6a9abf4",
+          "width": 69.6132596685,
+          "x": 718,
+          "y": 198,
+          "zOrder": 23,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 112,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "0934e0e6-08c8-4ba9-be7e-aad5a45167d2",
+          "width": 497,
+          "x": 745,
+          "y": 63,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "cc8c23fa-a67c-4004-9bad-e3746ce0c4c9",
+          "width": 497,
+          "x": 745,
+          "y": 175,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 84,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "3e2932ad-95f0-4f5b-bf71-64206d066cfc",
+          "width": 497,
+          "x": 745,
+          "y": 203,
+          "zOrder": 26,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 63,
+          "layer": "Jeu",
+          "name": "Tapis_chambre",
+          "persistentUuid": "f7c792e6-d75a-4875-859f-5dc023cecd73",
+          "width": 216,
+          "x": 790,
+          "y": 246,
+          "zOrder": 27,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 109,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Lit_baldaquin",
+          "persistentUuid": "a32768fd-42af-4c21-b2f9-d96a51d21410",
+          "width": 114.736842106,
+          "x": 807,
+          "y": 152,
+          "zOrder": 28,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 52.8285714286,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Table_chevet",
+          "persistentUuid": "c2fee51d-5cfe-4d4b-be60-05d0dd8e3a3c",
+          "width": 43,
+          "x": 950,
+          "y": 219,
+          "zOrder": 29,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Lampe_chevet",
+          "persistentUuid": "0eec9703-ba41-4c33-8c96-70f8277739a9",
+          "width": 24.5384615385,
+          "x": 956,
+          "y": 202,
+          "zOrder": 30,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 113,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Armoire",
+          "persistentUuid": "fd15d586-24f2-41bc-8bfe-66a250e5f5b2",
+          "width": 68.3255813954,
+          "x": 1056,
+          "y": 155,
+          "zOrder": 31,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 105,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Fenetre_rideaux_lune",
+          "persistentUuid": "a7ffb9bd-2c30-431c-b6a4-81611cf11b79",
+          "width": 60.7894736843,
+          "x": 980,
+          "y": 66,
+          "zOrder": 32,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 54,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Plante_01",
+          "persistentUuid": "1ce75800-bb5f-4050-9af2-bba3f3b5289b",
+          "width": 45,
+          "x": 757,
+          "y": 202,
+          "zOrder": 33,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 23,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "68ed16a9-5f9f-4bf1-91c2-4d2270eee631",
+          "width": 1204,
+          "x": 38,
+          "y": 297,
+          "zOrder": 34,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 26,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "d9fff776-cee8-460e-bee2-082add4c23c5",
+          "width": 1204,
+          "x": 38,
+          "y": 320,
+          "zOrder": 35,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 59,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "e13e2e3a-2f7e-4250-9a86-9078488f9d20",
+          "width": 1204,
+          "x": 38,
+          "y": 346,
+          "zOrder": 36,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 56,
+          "layer": "Jeu",
+          "name": "Tapis_couloir",
+          "persistentUuid": "f714e0a4-a183-442a-9493-9f5674951af8",
+          "width": 858,
+          "x": 210,
+          "y": 348,
+          "zOrder": 37,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 46,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Cadre",
+          "persistentUuid": "f662d968-ad6e-4d16-8cce-b94b8cdc55e4",
+          "width": 45.1636363636,
+          "x": 257,
+          "y": 300,
+          "zOrder": 38,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 40,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "efc13f7a-4399-4707-8b59-ec449d4bead6",
+          "width": 14.5454545455,
+          "x": 323,
+          "y": 310,
+          "zOrder": 39,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 46,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Cadre",
+          "persistentUuid": "dee68ae0-0f63-419a-98a7-b79417fc262a",
+          "width": 45.1636363636,
+          "x": 997,
+          "y": 300,
+          "zOrder": 40,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 40,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "7cdde10a-11cf-449c-a59f-cd768bed1001",
+          "width": 14.5454545455,
+          "x": 953,
+          "y": 310,
+          "zOrder": 41,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 90,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Escalier_rampe",
+          "persistentUuid": "46b0c928-7851-40a4-8415-b0602ce23ff2",
+          "width": 69.6132596685,
+          "x": 48,
+          "y": 326,
+          "zOrder": 42,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 51,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Plante_02",
+          "persistentUuid": "3a7d8059-9043-4d7c-88ff-ce1beef164c7",
+          "width": 42.5,
+          "x": 1083,
+          "y": 329,
+          "zOrder": 43,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 92,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "fa496a05-b11f-4eb1-826d-5fb09619d34a",
+          "width": 497,
+          "x": 38,
+          "y": 423,
+          "zOrder": 101,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "65cd48e5-9b15-4178-ab0d-76b4e74cfd2b",
+          "width": 497,
+          "x": 38,
+          "y": 515,
+          "zOrder": 102,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 147,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "9104c73c-bb44-40de-a79d-f995d53f67f7",
+          "width": 497,
+          "x": 38,
+          "y": 543,
+          "zOrder": 103,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 78,
+          "layer": "Jeu",
+          "name": "Tapis_salon",
+          "persistentUuid": "94603145-32f5-45c5-834a-582e30fe03d2",
+          "width": 255,
+          "x": 150,
+          "y": 606,
+          "zOrder": 104,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 106,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Cheminee",
+          "persistentUuid": "7cc6e41a-edcc-4ca6-9781-859a3c712903",
+          "width": 106,
+          "x": 202,
+          "y": 440,
+          "zOrder": 105,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Feu",
+          "persistentUuid": "fd3d985d-e298-40fa-bdab-19d2380372fc",
+          "width": 40,
+          "x": 235,
+          "y": 492,
+          "zOrder": 106,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Fenetre_rideaux_lune",
+          "persistentUuid": "6528f8a5-adbd-4c4d-9801-bf18e7748a3d",
+          "width": 27.7894736842,
+          "x": 352,
+          "y": 410,
+          "zOrder": 107,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 77,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Bibliotheque",
+          "persistentUuid": "b7493314-9487-44e8-b117-75fcbc3f6bdf",
+          "width": 44.2875816994,
+          "x": 453,
+          "y": 468,
+          "zOrder": 108,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 73,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Drap_meuble",
+          "persistentUuid": "b4242b9b-631b-4534-aa8c-06dc13bee86e",
+          "width": 64.5769230769,
+          "x": 488,
+          "y": 528,
+          "zOrder": 109,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 65,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Fauteuil_profil_droite",
+          "persistentUuid": "f1d28d6d-2298-49b6-b53b-bf53be0d1681",
+          "width": 60,
+          "x": 119,
+          "y": 560,
+          "zOrder": 110,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 68,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Fauteuil_face",
+          "persistentUuid": "47d101b5-1b05-44e1-95cd-7fd96e24647a",
+          "width": 61.8181818182,
+          "x": 364,
+          "y": 562,
+          "zOrder": 111,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 36,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Table_basse_tasse",
+          "persistentUuid": "b2877cf1-e20c-4e79-9eca-5b2a37ead55d",
+          "width": 70.9090909091,
+          "x": 233,
+          "y": 604,
+          "zOrder": 112,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 51,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Plante_01",
+          "persistentUuid": "63dfaba5-2bd5-42cc-9fbd-a79a23a37744",
+          "width": 42.5,
+          "x": 60,
+          "y": 589,
+          "zOrder": 113,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 3,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Coffre_long",
+          "persistentUuid": "a1706c34-839e-45cb-95d8-1dc1d79eee5c",
+          "width": 4.54838709677,
+          "x": 470,
+          "y": 633,
+          "zOrder": 114,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 39,
+          "keepRatio": true,
+          "layer": "Jeu",
+          "name": "Coffre_long",
+          "persistentUuid": "10708783-83f4-4928-ace3-83c587df3c77",
+          "width": 59.129032258,
+          "x": 470,
+          "y": 633,
+          "zOrder": 115,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 92,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "2c6f2ed7-9176-4eeb-833b-a0c0fddb6a5f",
+          "width": 148,
+          "x": 566,
+          "y": 423,
+          "zOrder": 116,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 92,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "d0234709-5931-41e6-aa0d-e5ec389796b8",
+          "width": 148,
+          "x": 566,
+          "y": 515,
+          "zOrder": 117,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 147,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "df2bfe02-8b09-476a-802e-79ec9e437d4e",
+          "width": 148,
+          "x": 566,
+          "y": 543,
+          "zOrder": 118,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 265,
+          "layer": "Jeu",
+          "name": "Tapis_hall_vertical",
+          "persistentUuid": "92f87124-aded-489a-93b7-2d7990c11d61",
+          "width": 86,
+          "x": 598,
+          "y": 425,
+          "zOrder": 119,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 40,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "6f2a17d7-ac51-4af8-b98b-0c35d44895d7",
+          "width": 36,
+          "x": 539,
+          "y": 405,
+          "zOrder": 120,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 40,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "60105a12-ba82-4597-82cc-c6e768ee1051",
+          "width": 36,
+          "x": 673,
+          "y": 405,
+          "zOrder": 120,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 92,
+          "layer": "",
+          "name": "Papier",
+          "persistentUuid": "10e50f81-384d-4eb2-864e-48740b9b1d28",
+          "width": 497,
+          "x": 745,
+          "y": 423,
+          "zOrder": 121,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "",
+          "name": "Lambris",
+          "persistentUuid": "df546304-29b2-4e10-b0da-493a56564cc2",
+          "width": 497,
+          "x": 745,
+          "y": 515,
+          "zOrder": 122,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 147,
+          "layer": "",
+          "name": "Sol",
+          "persistentUuid": "100949eb-844f-4f29-8f99-6dd0cc3108c3",
+          "width": 497,
+          "x": 745,
+          "y": 543,
+          "zOrder": 123,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 77,
+          "layer": "Jeu",
+          "name": "Bibliotheque",
+          "persistentUuid": "09850965-7d65-43a9-be7a-bf82e651fac8",
+          "width": 88,
+          "x": 727,
+          "y": 468,
+          "zOrder": 124,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 77,
+          "layer": "Jeu",
+          "name": "Bibliotheque",
+          "persistentUuid": "45dcaaf4-db4a-4740-ae93-19ba1abcec55",
+          "width": 88,
+          "x": 1172,
+          "y": 468,
+          "zOrder": 124,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 147,
+          "layer": "Jeu",
+          "name": "Tableau_sorciere",
+          "persistentUuid": "67ea5c00-48c1-495c-aa99-79affd4baf29",
+          "width": 250,
+          "x": 837,
+          "y": 420,
+          "zOrder": 125,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 45,
+          "layer": "Jeu",
+          "name": "Plaques_enigme_3",
+          "persistentUuid": "34c54050-3c21-49af-ad10-921f7d6c36c0",
+          "width": 190,
+          "x": 875,
+          "y": 596,
+          "zOrder": 126,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 91,
+          "layer": "Jeu",
+          "name": "Buste_piedestal",
+          "persistentUuid": "3938d9e7-4b19-4985-af2a-12423f092a5d",
+          "width": 60,
+          "x": 794,
+          "y": 569,
+          "zOrder": 127,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 91,
+          "layer": "Jeu",
+          "name": "Buste_piedestal",
+          "persistentUuid": "fc079628-d98c-4a20-b25c-00cc9d2ae9c5",
+          "width": 60,
+          "x": 1054,
+          "y": 596,
+          "zOrder": 127,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 50,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "56714af3-706b-42ed-a915-71ace1765238",
+          "width": 36,
+          "x": 761,
+          "y": 575,
+          "zOrder": 128,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 50,
+          "layer": "Jeu",
+          "name": "Bougie",
+          "persistentUuid": "59080346-c295-47f2-87c4-16e241c11a99",
+          "width": 36,
+          "x": 1121,
+          "y": 575,
+          "zOrder": 128,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Poupee",
+          "persistentUuid": "9120c27b-9b7d-4c56-bfbb-becb167a06e4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "name": "TopDownMovement",
+              "type": "TopDownMovementBehavior::TopDownMovementBehavior",
+              "acceleration": 400,
+              "allowDiagonals": true,
+              "angleOffset": 0,
+              "angularMaxSpeed": 180,
+              "customIsometryAngle": 30,
+              "deceleration": 800,
+              "ignoreDefaultControls": false,
+              "maxSpeed": 175,
+              "movementAngleOffset": 0,
+              "rotateObject": true,
+              "useLegacyTurnBack": false,
+              "viewpoint": "TopDown"
+            }
+          ],
+          "animations": [
+            {
+              "name": "Marche_D",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_5.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "marche_droite_6.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "marche_droite_7.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "marche_droite_8.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Idle_D",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "idle_face.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Haut",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "idle_dos.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "idle_dos_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Bas",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "idle_face2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "marche_face_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Peur",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "peur_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "peur_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 6
+                          },
+                          {
+                            "x": 97,
+                            "y": 148
+                          },
+                          {
+                            "x": 3,
+                            "y": 148
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Sol",
+          "persistentUuid": "df933f55-984d-4dd7-b299-e3eb9aee5071",
+          "texture": "Sol_parquet_64.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Papier",
+          "persistentUuid": "0c43b668-d54e-431d-b95d-487d0c776ff5",
+          "texture": "Papier_64.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Lambris",
+          "persistentUuid": "896df739-1015-428a-853e-eb48a1430e7d",
+          "texture": "Lambris_64x30.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Bibliotheque",
+          "persistentUuid": "778fdfcc-3ee8-4693-81cb-64a59691af37",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Bibliotheque.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 87,
+                            "y": 1
+                          },
+                          {
+                            "x": 87,
+                            "y": 152
+                          },
+                          {
+                            "x": 1,
+                            "y": 152
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Tapis_salon",
+          "persistentUuid": "aa12e262-1a67-40b0-a88b-76ff78b0677f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Tapis_salon.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 300,
+                            "y": 0
+                          },
+                          {
+                            "x": 300,
+                            "y": 92
+                          },
+                          {
+                            "x": 0,
+                            "y": 92
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Globe",
+          "persistentUuid": "b31cd371-f170-4d16-87c0-3e3ac20382eb",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Globe.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 0
+                          },
+                          {
+                            "x": 69,
+                            "y": 0
+                          },
+                          {
+                            "x": 69,
+                            "y": 100
+                          },
+                          {
+                            "x": 2,
+                            "y": 100
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Table_chevet",
+          "persistentUuid": "9e326c88-08b1-42c9-95e2-840f88745bbe",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Table_chevet2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 18
+                          },
+                          {
+                            "x": 70,
+                            "y": 18
+                          },
+                          {
+                            "x": 70,
+                            "y": 86
+                          },
+                          {
+                            "x": 0,
+                            "y": 86
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Bougie",
+          "persistentUuid": "2e24ad14-c39a-4e76-b590-379461a2f723",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Bougie.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 5
+                          },
+                          {
+                            "x": 35,
+                            "y": 5
+                          },
+                          {
+                            "x": 35,
+                            "y": 99
+                          },
+                          {
+                            "x": 1,
+                            "y": 99
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fauteuil_profil_droite",
+          "persistentUuid": "f01dd35c-9a1a-4fb4-bc16-0e2ef4ead8ef",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Fauteuil_profil_droite.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 6,
+                            "y": 4
+                          },
+                          {
+                            "x": 109,
+                            "y": 4
+                          },
+                          {
+                            "x": 109,
+                            "y": 130
+                          },
+                          {
+                            "x": 6,
+                            "y": 130
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fauteuil_face",
+          "persistentUuid": "e90a0b78-dff5-4b9d-81e4-04242983fc95",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Fauteuil_face.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 4
+                          },
+                          {
+                            "x": 119,
+                            "y": 4
+                          },
+                          {
+                            "x": 119,
+                            "y": 132
+                          },
+                          {
+                            "x": 2,
+                            "y": 132
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Plante_01",
+          "persistentUuid": "a5daa206-63b0-494c-b263-fd793070b1c4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Plante_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 0
+                          },
+                          {
+                            "x": 89,
+                            "y": 0
+                          },
+                          {
+                            "x": 89,
+                            "y": 107
+                          },
+                          {
+                            "x": 1,
+                            "y": 107
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Plante_02",
+          "persistentUuid": "e2234b75-44f5-4d68-bf00-3199b43a98ae",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Plante_02.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 89,
+                            "y": 0
+                          },
+                          {
+                            "x": 89,
+                            "y": 107
+                          },
+                          {
+                            "x": 0,
+                            "y": 107
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Horloge_grand_pere",
+          "persistentUuid": "b3da33a3-9ab2-4b3d-b079-354cfcaaf955",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Horloge_grand_pere.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 73,
+                            "y": 0
+                          },
+                          {
+                            "x": 73,
+                            "y": 179
+                          },
+                          {
+                            "x": 0,
+                            "y": 179
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Escalier_marches_rouges",
+          "persistentUuid": "bcd75f95-7b7d-4a2d-8b36-936187be6ea2",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Escalier_marches_rouges.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 28
+                          },
+                          {
+                            "x": 190,
+                            "y": 28
+                          },
+                          {
+                            "x": 190,
+                            "y": 170
+                          },
+                          {
+                            "x": 1,
+                            "y": 170
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Chandelier",
+          "persistentUuid": "1d511fb2-7c41-44c3-a600-53cf2fe0b7dc",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Chandelier.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 1
+                          },
+                          {
+                            "x": 93,
+                            "y": 138
+                          },
+                          {
+                            "x": 0,
+                            "y": 138
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Escalier_rampe",
+          "persistentUuid": "9ca80abf-4d79-44a4-a29a-7112c7833f0e",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Escalier_rampe.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 140,
+                            "y": 0
+                          },
+                          {
+                            "x": 140,
+                            "y": 180
+                          },
+                          {
+                            "x": 0,
+                            "y": 180
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Tapis_chambre",
+          "persistentUuid": "30a3dfc9-ff17-437c-993a-5477fb978992",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Tapis_chambre.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 240,
+                            "y": 0
+                          },
+                          {
+                            "x": 240,
+                            "y": 70
+                          },
+                          {
+                            "x": 0,
+                            "y": 70
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Lit_baldaquin",
+          "persistentUuid": "fa90e6e9-93ab-4906-92f1-8e7b63c16170",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Lit_baldaquin.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 187
+                          },
+                          {
+                            "x": 0,
+                            "y": 187
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Lampe_chevet",
+          "persistentUuid": "f25e7b1e-74b6-4495-a445-d9c161f9a91f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Lampe_chevet.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 6,
+                            "y": 2
+                          },
+                          {
+                            "x": 39,
+                            "y": 2
+                          },
+                          {
+                            "x": 39,
+                            "y": 52
+                          },
+                          {
+                            "x": 6,
+                            "y": 52
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Armoire",
+          "persistentUuid": "43455c8f-07f0-439b-adc3-7789307a6014",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Armoire.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 130,
+                            "y": 0
+                          },
+                          {
+                            "x": 130,
+                            "y": 215
+                          },
+                          {
+                            "x": 0,
+                            "y": 215
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fenetre_rideaux_lune",
+          "persistentUuid": "a18982f2-ddbc-4f7d-b9c0-4e010d10514f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Fenetre_rideaux_lune.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 6
+                          },
+                          {
+                            "x": 110,
+                            "y": 6
+                          },
+                          {
+                            "x": 110,
+                            "y": 185
+                          },
+                          {
+                            "x": 0,
+                            "y": 185
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Tapis_couloir",
+          "persistentUuid": "e44c761e-a7af-400f-b903-f417e4b7c59c",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Tapis_couloir.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 640,
+                            "y": 0
+                          },
+                          {
+                            "x": 640,
+                            "y": 76
+                          },
+                          {
+                            "x": 0,
+                            "y": 76
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Cadre",
+          "persistentUuid": "fe6fb310-6dbd-4b5c-be82-df2118a99f15",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Cadre.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 0
+                          },
+                          {
+                            "x": 108,
+                            "y": 0
+                          },
+                          {
+                            "x": 108,
+                            "y": 110
+                          },
+                          {
+                            "x": 1,
+                            "y": 110
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Cheminee",
+          "persistentUuid": "e4d42371-7f4f-485f-bf2a-9336e138a0a4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Cheminee.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 8
+                          },
+                          {
+                            "x": 170,
+                            "y": 8
+                          },
+                          {
+                            "x": 170,
+                            "y": 170
+                          },
+                          {
+                            "x": 0,
+                            "y": 170
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Feu",
+          "persistentUuid": "80ab2ed1-f719-46b5-858c-10a23f947b49",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.12,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Feu_cheminee_1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 33
+                          },
+                          {
+                            "x": 80,
+                            "y": 33
+                          },
+                          {
+                            "x": 80,
+                            "y": 93
+                          },
+                          {
+                            "x": 2,
+                            "y": 93
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Feu_cheminee_2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 33
+                          },
+                          {
+                            "x": 80,
+                            "y": 33
+                          },
+                          {
+                            "x": 80,
+                            "y": 93
+                          },
+                          {
+                            "x": 2,
+                            "y": 93
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Feu_cheminee_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 33
+                          },
+                          {
+                            "x": 80,
+                            "y": 33
+                          },
+                          {
+                            "x": 80,
+                            "y": 93
+                          },
+                          {
+                            "x": 2,
+                            "y": 93
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Drap_meuble",
+          "persistentUuid": "fa249e8d-f07e-4565-9e11-d2da3bc2f10a",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Drap_meuble.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 4
+                          },
+                          {
+                            "x": 91,
+                            "y": 4
+                          },
+                          {
+                            "x": 91,
+                            "y": 104
+                          },
+                          {
+                            "x": 0,
+                            "y": 104
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Table_basse_tasse",
+          "persistentUuid": "abbbfca9-14a7-4ba5-80c9-acd74dcfed57",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Table_basse_tasse.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 12
+                          },
+                          {
+                            "x": 129,
+                            "y": 12
+                          },
+                          {
+                            "x": 129,
+                            "y": 66
+                          },
+                          {
+                            "x": 2,
+                            "y": 66
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Coffre_long",
+          "persistentUuid": "3e727052-df43-4511-bb47-b4f719516bd6",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Coffre_long.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 1
+                          },
+                          {
+                            "x": 141,
+                            "y": 1
+                          },
+                          {
+                            "x": 141,
+                            "y": 93
+                          },
+                          {
+                            "x": 0,
+                            "y": 93
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Tapis_hall_vertical",
+          "persistentUuid": "bb335df1-1f8b-420f-9501-437403cc8b4c",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Tapis_hall_vertical.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 120,
+                            "y": 0
+                          },
+                          {
+                            "x": 120,
+                            "y": 300
+                          },
+                          {
+                            "x": 0,
+                            "y": 300
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Tableau_sorciere",
+          "persistentUuid": "09926026-0d91-4c70-a4cf-9c4c04fb4936",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Tableau_sorciere.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 250,
+                            "y": 0
+                          },
+                          {
+                            "x": 250,
+                            "y": 190
+                          },
+                          {
+                            "x": 0,
+                            "y": 190
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Plaques_enigme_3",
+          "persistentUuid": "0d215c63-8a03-4342-ac66-fd2b1f0ee68f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Plaques_enigme_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 2
+                          },
+                          {
+                            "x": 189,
+                            "y": 2
+                          },
+                          {
+                            "x": 189,
+                            "y": 71
+                          },
+                          {
+                            "x": 2,
+                            "y": 71
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Buste_piedestal",
+          "persistentUuid": "6f9e044d-a2de-4c21-944e-2680e92ecb80",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Buste_piedestal.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 2
+                          },
+                          {
+                            "x": 60,
+                            "y": 2
+                          },
+                          {
+                            "x": 60,
+                            "y": 130
+                          },
+                          {
+                            "x": 0,
+                            "y": 130
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "objectsFolderStructure": {
-        "folderName": "__ROOT"
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "Poupee"
+          },
+          {
+            "objectName": "Sol"
+          },
+          {
+            "objectName": "Papier"
+          },
+          {
+            "objectName": "Lambris"
+          },
+          {
+            "objectName": "Bibliotheque"
+          },
+          {
+            "objectName": "Tapis_salon"
+          },
+          {
+            "objectName": "Globe"
+          },
+          {
+            "objectName": "Table_chevet"
+          },
+          {
+            "objectName": "Bougie"
+          },
+          {
+            "objectName": "Fauteuil_profil_droite"
+          },
+          {
+            "objectName": "Fauteuil_face"
+          },
+          {
+            "objectName": "Plante_01"
+          },
+          {
+            "objectName": "Plante_02"
+          },
+          {
+            "objectName": "Horloge_grand_pere"
+          },
+          {
+            "objectName": "Escalier_marches_rouges"
+          },
+          {
+            "objectName": "Chandelier"
+          },
+          {
+            "objectName": "Escalier_rampe"
+          },
+          {
+            "objectName": "Tapis_chambre"
+          },
+          {
+            "objectName": "Lit_baldaquin"
+          },
+          {
+            "objectName": "Lampe_chevet"
+          },
+          {
+            "objectName": "Armoire"
+          },
+          {
+            "objectName": "Fenetre_rideaux_lune"
+          },
+          {
+            "objectName": "Tapis_couloir"
+          },
+          {
+            "objectName": "Cadre"
+          },
+          {
+            "objectName": "Cheminee"
+          },
+          {
+            "objectName": "Feu"
+          },
+          {
+            "objectName": "Drap_meuble"
+          },
+          {
+            "objectName": "Table_basse_tasse"
+          },
+          {
+            "objectName": "Coffre_long"
+          },
+          {
+            "objectName": "Tapis_hall_vertical"
+          },
+          {
+            "objectName": "Tableau_sorciere"
+          },
+          {
+            "objectName": "Plaques_enigme_3"
+          },
+          {
+            "objectName": "Buste_piedestal"
+          }
+        ]
       },
       "events": [],
       "layers": [
@@ -5477,9 +9739,95 @@
               }
             }
           ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Jeu",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
         }
       ],
-      "behaviorsSharedData": []
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "TopDownMovement",
+          "type": "TopDownMovementBehavior::TopDownMovementBehavior"
+        }
+      ]
     },
     {
       "b": 255,
