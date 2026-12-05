@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 287,
+    "build": 288,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -1582,6 +1582,258 @@
         "name": "NewSprite3",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Lueur_violette.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Lueur_violette.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Porte_ornementee.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Porte_ornementee.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Fond_titre2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Fond_titre2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Titre_logo2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Titre_logo2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Brume.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Brume.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Ornement_cle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Ornement_cle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Btn_Jouer.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Btn_Jouer.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Btn_Jouer_hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Btn_Jouer_hover.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Btn_Options.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Btn_Options.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Btn_Options_hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Btn_Options_hover.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Btn_Quitter.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Btn_Quitter.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/12_Titre_v2/Btn_Quitter_hover.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/12_Titre_v2/Btn_Quitter_hover.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Panneau_tuto.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Panneau_tuto.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Touches_fleches_L.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Touches_fleches_L.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Touche_E_L.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Touche_E_L.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Touche_ESPACE_L.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Touche_ESPACE_L.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/fonts/Roboto-Regular.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/fonts/Roboto-Regular.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/fonts/CinzelDecorative-Bold.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/fonts/CinzelDecorative-Bold.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/Intro_hall/Hall_intro_fond_1280x720.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Intro_hall/Hall_intro_fond_1280x720.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Intro_hall/dort.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Intro_hall/dort.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Intro_hall/reveil.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Intro_hall/reveil.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Intro_hall/idle_face.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Intro_hall/idle_face.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Vignette_sombre.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Vignette_sombre.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Boite_dialogue.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Boite_dialogue.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Avatar_dialogue.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Avatar_dialogue.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Tag_nom.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Tag_nom.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/10_Intro/Fleche_suite.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/10_Intro/Fleche_suite.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/Intro_hall/idle_face_propre.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Intro_hall/idle_face_propre.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/fonts/PixelifySans19.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/fonts/PixelifySans19.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/fonts/CinzelDecorative-Black.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets/fonts/CinzelDecorative-Black.ttf",
+        "userAdded": false
+      },
+      {
+        "file": "assets/Intro_hall/Ombre_poupee.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/Intro_hall/Ombre_poupee.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "Fantome_01.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "Fantome_01.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ]
   },
@@ -1657,7 +1909,15 @@
     }
   ],
   "objectsFolderStructure": {
-    "folderName": "__ROOT"
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "objectName": "BandeTexte"
+      },
+      {
+        "objectName": "Legende"
+      }
+    ]
   },
   "objectsGroups": [],
   "variables": [
@@ -1713,7 +1973,8 @@
         "zoomFactor": 0.5117784035210191,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -3517,7 +3778,7 @@
               },
               "parameters": [
                 "",
-                "\"Niveau1_Hall\"",
+                "\"Intro_Hall\"",
                 ""
               ]
             }
@@ -3543,7 +3804,7 @@
               },
               "parameters": [
                 "",
-                "\"Niveau1_Hall\"",
+                "\"Intro_Hall\"",
                 ""
               ]
             }
@@ -3866,7 +4127,8 @@
         "zoomFactor": 0.5117784035210174,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [],
@@ -5025,7 +5287,8 @@
         "zoomFactor": 0.6455105703311483,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
       "variables": [
@@ -6539,13 +6802,20 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.4481978045410365,
+        "zoomFactor": 0.7692453078728538,
         "windowMask": false,
         "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "tuto_actif",
+          "type": "number",
+          "value": 0
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -6886,15 +7156,15 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 0,
+          "depth": 1,
           "height": 83,
           "keepRatio": true,
-          "layer": "",
+          "layer": "Jeu",
           "name": "Chandelier",
           "persistentUuid": "b69cbf76-dee9-430d-99e7-b9932c8eadd1",
-          "width": 56.1294964029,
-          "x": 612,
-          "y": 45,
+          "width": 58,
+          "x": 616,
+          "y": 52,
           "zOrder": 21,
           "numberProperties": [],
           "stringProperties": [],
@@ -7237,23 +7507,6 @@
           "angle": 0,
           "customSize": true,
           "depth": 0,
-          "height": 90,
-          "keepRatio": true,
-          "layer": "Jeu",
-          "name": "Escalier_rampe",
-          "persistentUuid": "46b0c928-7851-40a4-8415-b0602ce23ff2",
-          "width": 69.6132596685,
-          "x": 48,
-          "y": 326,
-          "zOrder": 42,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
           "height": 51,
           "keepRatio": true,
           "layer": "Jeu",
@@ -7571,7 +7824,7 @@
           "customSize": true,
           "depth": 0,
           "height": 265,
-          "layer": "Jeu",
+          "layer": "",
           "name": "Tapis_hall_vertical",
           "persistentUuid": "92f87124-aded-489a-93b7-2d7990c11d61",
           "width": 86,
@@ -7607,8 +7860,8 @@
           "name": "Bougie",
           "persistentUuid": "60105a12-ba82-4597-82cc-c6e768ee1051",
           "width": 36,
-          "x": 673,
-          "y": 405,
+          "x": 705,
+          "y": 406,
           "zOrder": 120,
           "numberProperties": [],
           "stringProperties": [],
@@ -7699,7 +7952,7 @@
           "customSize": true,
           "depth": 0,
           "height": 147,
-          "layer": "Jeu",
+          "layer": "",
           "name": "Tableau_sorciere",
           "persistentUuid": "67ea5c00-48c1-495c-aa99-79affd4baf29",
           "width": 250,
@@ -8142,7 +8395,7 @@
           "name": "Pastille",
           "persistentUuid": "2e6aff04-69e1-4106-8b14-ed0b8c95a7cf",
           "width": 352,
-          "x": 910,
+          "x": 904,
           "y": 8,
           "zOrder": 147,
           "numberProperties": [],
@@ -8372,6 +8625,151 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Tapis_hall_vertical",
+          "persistentUuid": "57c0d404-3703-4738-b5d1-5b0f9bf895ad",
+          "width": 0,
+          "x": 578,
+          "y": 398,
+          "zOrder": 160,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Panneau_tuto",
+          "persistentUuid": "97b94da0-b540-434f-94e3-537007cf4381",
+          "width": 0,
+          "x": 331,
+          "y": 191,
+          "zOrder": 50,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Touches_fleches",
+          "persistentUuid": "0078a3a9-15f1-461b-8eee-39051532411f",
+          "width": 0,
+          "x": 426,
+          "y": 286,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Touche_E",
+          "persistentUuid": "1b1e534b-881c-4f6a-ac01-bb20929f9adb",
+          "width": 0,
+          "x": 434,
+          "y": 381,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Touche_ESPACE",
+          "persistentUuid": "b1776f38-1885-4333-adab-9f39014cb90a",
+          "width": 0,
+          "x": 404,
+          "y": 432,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Txt_tuto_titre",
+          "persistentUuid": "8d2a1224-8048-42d0-a2e8-2adf28245d38",
+          "width": 0,
+          "x": 351,
+          "y": 215,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Txt_marcher",
+          "persistentUuid": "310cdda4-e456-4f89-9638-28d424919e42",
+          "width": 0,
+          "x": 561,
+          "y": 309,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Txt_interagir",
+          "persistentUuid": "b684618b-04f1-42a4-a811-099f090a347e",
+          "width": 0,
+          "x": 560,
+          "y": 385,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 28,
+          "keepRatio": true,
+          "layer": "Pop_Up",
+          "name": "Txt_lanterne",
+          "persistentUuid": "f25303fd-6edf-4f62-bc7a-ad9428d42cb4",
+          "width": 404,
+          "x": 560,
+          "y": 437,
+          "zOrder": 51,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -8386,11 +8784,11 @@
           "effects": [],
           "behaviors": [
             {
+              "name": "TopDownMovement",
+              "type": "TopDownMovementBehavior::TopDownMovementBehavior",
               "acceleration": 2000,
               "deceleration": 2000,
-              "name": "TopDownMovement",
               "rotateObject": false,
-              "type": "TopDownMovementBehavior::TopDownMovementBehavior",
               "allowDiagonals": true,
               "angleOffset": 0,
               "angularMaxSpeed": 180,
@@ -11642,6 +12040,426 @@
           "variables": [],
           "effects": [],
           "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Panneau_tuto",
+          "persistentUuid": "03c82f03-fdc6-46d3-9212-46e83253a56b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Panneau_tuto.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 619,
+                            "y": 0
+                          },
+                          {
+                            "x": 619,
+                            "y": 309
+                          },
+                          {
+                            "x": 0,
+                            "y": 309
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Touches_fleches",
+          "persistentUuid": "0b08d29d-7985-41d0-bc30-38543570e14b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Touches_fleches_L.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 90,
+                            "y": 0
+                          },
+                          {
+                            "x": 90,
+                            "y": 64
+                          },
+                          {
+                            "x": 0,
+                            "y": 64
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Touche_E",
+          "persistentUuid": "3e4a1601-91f7-435b-9ccd-e3a54e473180",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Touche_E_L.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 74,
+                            "y": 0
+                          },
+                          {
+                            "x": 74,
+                            "y": 34
+                          },
+                          {
+                            "x": 0,
+                            "y": 34
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Touche_ESPACE",
+          "persistentUuid": "1ee626d2-f4c5-4a6e-87aa-f87d9ac7996f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Touche_ESPACE_L.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 134,
+                            "y": 0
+                          },
+                          {
+                            "x": 134,
+                            "y": 34
+                          },
+                          {
+                            "x": 0,
+                            "y": 34
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": false,
+          "name": "Txt_tuto_titre",
+          "persistentUuid": "da2528d4-0e93-48d4-9360-58ecc4bd0054",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Comment explorer le manoir",
+          "font": "assets/fonts/Roboto-Regular.ttf",
+          "textAlignment": "center",
+          "characterSize": 26,
+          "color": {
+            "b": 91,
+            "g": 211,
+            "r": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;211;91",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Comment explorer le manoir",
+            "font": "assets/fonts/Roboto-Regular.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "255;211;91"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Txt_marcher",
+          "persistentUuid": "064b3d74-df29-4982-8124-a6e334e9db59",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Marcher",
+          "font": "assets/fonts/PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 22,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Marcher",
+            "font": "assets/fonts/PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Txt_interagir",
+          "persistentUuid": "bf2fd22a-de25-409f-a3bb-d3e4e8999a29",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Ramasser / Interagir",
+          "font": "assets/fonts/PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Ramasser / Interagir",
+            "font": "assets/fonts/PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Txt_lanterne",
+          "persistentUuid": "dbcdf646-4d55-47b8-afd7-ad71263f8e72",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Lanterne : les fantômes fuient",
+          "font": "assets/fonts/PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Lanterne : les fantômes fuient",
+            "font": "assets/fonts/PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -11790,10 +12608,104 @@
           },
           {
             "objectName": "Boite_controles"
+          },
+          {
+            "objectName": "Panneau_tuto"
+          },
+          {
+            "objectName": "Touches_fleches"
+          },
+          {
+            "objectName": "Touche_E"
+          },
+          {
+            "objectName": "Touche_ESPACE"
+          },
+          {
+            "objectName": "Txt_tuto_titre"
+          },
+          {
+            "objectName": "Txt_marcher"
+          },
+          {
+            "objectName": "Txt_interagir"
+          },
+          {
+            "objectName": "Txt_lanterne"
           }
         ]
       },
       "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "tuto_actif",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "tuto_actif",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Space\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "tuto_actif",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "HideLayer"
+              },
+              "parameters": [
+                "",
+                "\"Pop_Up\""
+              ]
+            }
+          ]
+        },
         {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [],
@@ -11982,80 +12894,7 @@
               }
             }
           ]
-        }
-      ],
-      "behaviorsSharedData": [
-        {
-          "name": "Animation",
-          "type": "AnimatableCapability::AnimatableBehavior"
         },
-        {
-          "name": "Effect",
-          "type": "EffectCapability::EffectBehavior"
-        },
-        {
-          "name": "Flippable",
-          "type": "FlippableCapability::FlippableBehavior"
-        },
-        {
-          "name": "Opacity",
-          "type": "OpacityCapability::OpacityBehavior"
-        },
-        {
-          "name": "Resizable",
-          "type": "ResizableCapability::ResizableBehavior"
-        },
-        {
-          "name": "Scale",
-          "type": "ScalableCapability::ScalableBehavior"
-        },
-        {
-          "name": "Text",
-          "type": "TextContainerCapability::TextContainerBehavior"
-        },
-        {
-          "name": "TopDownMovement",
-          "type": "TopDownMovementBehavior::TopDownMovementBehavior"
-        }
-      ]
-    },
-    {
-      "b": 255,
-      "disableInputWhenNotFocused": true,
-      "mangledName": "Niveau2_95enigme",
-      "name": "Niveau2_enigme",
-      "r": 247,
-      "renderer3DWorldScale": 100,
-      "standardSortMethod": true,
-      "stopSoundsOnStartup": true,
-      "title": "",
-      "v": 249,
-      "uiSettings": {
-        "grid": false,
-        "gridType": "rectangular",
-        "gridWidth": 32,
-        "gridHeight": 32,
-        "gridDepth": 32,
-        "gridOffsetX": 0,
-        "gridOffsetY": 0,
-        "gridOffsetZ": 0,
-        "gridColor": 10401023,
-        "gridAlpha": 0.8,
-        "snap": false,
-        "zoomFactor": 0.546875,
-        "windowMask": false,
-        "selectedLayer": "",
-        "gameEditorMode": "instances-editor"
-      },
-      "objectsGroups": [],
-      "variables": [],
-      "instances": [],
-      "objects": [],
-      "objectsFolderStructure": {
-        "folderName": "__ROOT"
-      },
-      "events": [],
-      "layers": [
         {
           "ambientLightColorB": 200,
           "ambientLightColorG": 200,
@@ -12068,21 +12907,10 @@
           "followBaseLayerCamera": false,
           "isLightingLayer": false,
           "isLocked": false,
-          "name": "",
+          "name": "Pop_Up",
           "renderingType": "",
           "visibility": true,
-          "cameras": [
-            {
-              "defaultSize": true,
-              "defaultViewport": true,
-              "height": 0,
-              "viewportBottom": 1,
-              "viewportLeft": 0,
-              "viewportRight": 1,
-              "viewportTop": 0,
-              "width": 0
-            }
-          ],
+          "cameras": [],
           "effects": [
             {
               "effectType": "Scene3D::HemisphereLight",
@@ -12125,7 +12953,40 @@
           ]
         }
       ],
-      "behaviorsSharedData": []
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        },
+        {
+          "name": "TopDownMovement",
+          "type": "TopDownMovementBehavior::TopDownMovementBehavior"
+        }
+      ]
     },
     {
       "b": 255,
@@ -12150,7 +13011,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5653158055126353,
+        "zoomFactor": 0.3797121001947961,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -17819,8 +18680,8 @@
           "name": "Banniere",
           "persistentUuid": "9df9fbfc-1bed-4f31-bbc6-c84298ff3b05",
           "width": 530,
-          "x": 487,
-          "y": 9,
+          "x": 316,
+          "y": 10,
           "zOrder": 34,
           "numberProperties": [],
           "stringProperties": [],
@@ -17868,8 +18729,8 @@
           "name": "Title_niveau",
           "persistentUuid": "75c88380-bccb-4c33-8daf-48db0acd1a20",
           "width": 513,
-          "x": 515,
-          "y": 29,
+          "x": 344,
+          "y": 26,
           "zOrder": 37,
           "numberProperties": [],
           "stringProperties": [],
@@ -17884,8 +18745,8 @@
           "name": "TxtFragments",
           "persistentUuid": "12059d9e-d205-4ddd-89ce-f6d792b8fba9",
           "width": 0,
-          "x": 1186,
-          "y": 27,
+          "x": 968,
+          "y": 21,
           "zOrder": 38,
           "numberProperties": [],
           "stringProperties": [],
@@ -17901,8 +18762,8 @@
           "name": "Sceau",
           "persistentUuid": "edc77236-4326-443e-9599-5a08e1c68b9d",
           "width": 35,
-          "x": 1139,
-          "y": 21,
+          "x": 920,
+          "y": 17,
           "zOrder": 39,
           "numberProperties": [],
           "stringProperties": [],
@@ -25588,6 +26449,1576 @@
           "type": "TextContainerCapability::TextContainerBehavior"
         }
       ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "Intro_95Hall",
+      "name": "Intro_Hall",
+      "r": 247,
+      "renderer3DWorldScale": 100,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 249,
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridDepth": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridOffsetZ": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 0.546875,
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
+      },
+      "objectsGroups": [],
+      "variables": [
+        {
+          "name": "dlg",
+          "persistentUuid": "1e70ed1b-6595-46e8-a94d-b771a421bc9d",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "chars",
+          "persistentUuid": "ac944e92-07df-4f10-b19c-05e2194d2965",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "texte",
+          "persistentUuid": "888ae28e-0764-47a7-87d3-452d6c4d329e",
+          "type": "string",
+          "value": ""
+        }
+      ],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Fond_hall",
+          "persistentUuid": "c7342581-475e-4a14-a057-086654c4b844",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 0,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Poupee_intro",
+          "persistentUuid": "9fb7c211-f1aa-4424-ac12-3143ec7dd222",
+          "width": 0,
+          "x": 585,
+          "y": 405,
+          "zOrder": 5,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Vignette",
+          "persistentUuid": "296a72ef-1004-477b-8a0b-00af565c9c23",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Avatar_dialogue",
+          "persistentUuid": "71a47712-1548-4f03-b730-b21ad29a012e",
+          "width": 0,
+          "x": 24,
+          "y": 520,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Tag_nom",
+          "persistentUuid": "dc7a8f4c-bac5-4712-b829-008a4ced8902",
+          "width": 0,
+          "x": 251,
+          "y": 535,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Txt_nom",
+          "persistentUuid": "f9bbf943-b175-496f-bec1-a5d4c9b1bb20",
+          "width": 0,
+          "x": 281,
+          "y": 545,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Txt_diaglogue",
+          "persistentUuid": "068bc12a-f722-41a8-9339-53026ca60602",
+          "width": 0,
+          "x": 260,
+          "y": 600,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Fleche_suite",
+          "persistentUuid": "9bbfebfe-94ed-459e-b83e-02596efafa0f",
+          "width": 0,
+          "x": 1215,
+          "y": 686,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Boite_dialogue",
+          "persistentUuid": "6e0fb8a7-70d3-4688-bc15-0109107cb990",
+          "width": 0,
+          "x": 212,
+          "y": 558,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "Dialogue",
+          "name": "Vignette",
+          "persistentUuid": "fabe5668-9432-42be-8fa5-e1f7c5c59ae3",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Txt_zzz",
+          "persistentUuid": "e5015caf-61e8-445a-8b0b-742e6b1ab1b0",
+          "width": 0,
+          "x": 700,
+          "y": 440,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Ombre_poupee",
+          "persistentUuid": "61545043-9107-4853-a902-d60948dcae7e",
+          "width": 0,
+          "x": 580,
+          "y": 505,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Fantome_intro",
+          "persistentUuid": "ba66206e-88bb-47ec-815b-48812b2e7c0d",
+          "width": 0,
+          "x": 820,
+          "y": 345,
+          "zOrder": 6,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fond_hall",
+          "persistentUuid": "4efae56b-86d0-4a75-91b7-162bff28d117",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Intro_hall/Hall_intro_fond_1280x720.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1280,
+                            "y": 0
+                          },
+                          {
+                            "x": 1280,
+                            "y": 720
+                          },
+                          {
+                            "x": 0,
+                            "y": 720
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Poupee_intro",
+          "persistentUuid": "3fa2213c-0d48-4472-9166-e678750f927d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "Dort",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Intro_hall/dort.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 3
+                          },
+                          {
+                            "x": 126,
+                            "y": 3
+                          },
+                          {
+                            "x": 126,
+                            "y": 103
+                          },
+                          {
+                            "x": 3,
+                            "y": 103
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Reveil",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Intro_hall/reveil.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 3
+                          },
+                          {
+                            "x": 126,
+                            "y": 3
+                          },
+                          {
+                            "x": 126,
+                            "y": 103
+                          },
+                          {
+                            "x": 3,
+                            "y": 103
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "Idle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Intro_hall/idle_face_propre.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 3,
+                            "y": 3
+                          },
+                          {
+                            "x": 126,
+                            "y": 3
+                          },
+                          {
+                            "x": 126,
+                            "y": 103
+                          },
+                          {
+                            "x": 3,
+                            "y": 103
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Vignette",
+          "persistentUuid": "44e259cf-c0e8-43a6-b115-69091fcb34be",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Vignette_sombre.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1280,
+                            "y": 0
+                          },
+                          {
+                            "x": 1280,
+                            "y": 720
+                          },
+                          {
+                            "x": 0,
+                            "y": 720
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Boite_dialogue",
+          "persistentUuid": "7b56cd43-6e54-4b87-baa7-83cc736f471f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Boite_dialogue.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 1028,
+                            "y": 0
+                          },
+                          {
+                            "x": 1028,
+                            "y": 146
+                          },
+                          {
+                            "x": 0,
+                            "y": 146
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Avatar_dialogue",
+          "persistentUuid": "bfcd2ce7-c930-4e3c-a4ae-c622fd7505fb",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Avatar_dialogue.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 200
+                          },
+                          {
+                            "x": 0,
+                            "y": 200
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Tag_nom",
+          "persistentUuid": "5a539b9a-8270-42d6-b161-0a0b1129f325",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Tag_nom.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 150,
+                            "y": 0
+                          },
+                          {
+                            "x": 150,
+                            "y": 42
+                          },
+                          {
+                            "x": 0,
+                            "y": 42
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fleche_suite",
+          "persistentUuid": "19c8cc8d-8704-4e89-9adc-fa641108f285",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/10_Intro/Fleche_suite.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 21,
+                            "y": 1
+                          },
+                          {
+                            "x": 21,
+                            "y": 11
+                          },
+                          {
+                            "x": 1,
+                            "y": 11
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": false,
+          "name": "Txt_nom",
+          "persistentUuid": "9c5dd16a-65b7-4fe4-b513-671dfbf53b22",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Poupée",
+          "font": "",
+          "textAlignment": "center",
+          "characterSize": 22,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Poupée",
+            "font": "",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": true,
+          "italic": false,
+          "name": "Txt_diaglogue",
+          "persistentUuid": "79076a5d-7e0f-433b-9556-0d039c49b999",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Où suis-je ?... Cette porte... Je dois trouver les clés pour sortir.",
+          "font": "assets/fonts/CinzelDecorative-Black.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": true,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Où suis-je ?... Cette porte... Je dois trouver les clés pour sortir.",
+            "font": "assets/fonts/CinzelDecorative-Black.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": true,
+          "name": "Txt_zzz",
+          "persistentUuid": "852818b5-fd07-4113-9b55-06f5796aedf2",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Z z z",
+          "font": "assets/fonts/PixelifySans19.ttf",
+          "textAlignment": "center",
+          "characterSize": 28,
+          "color": {
+            "b": 255,
+            "g": 255,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": true,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Z z z",
+            "font": "assets/fonts/PixelifySans19.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 28,
+            "lineHeight": 0,
+            "color": "255;255;255"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Ombre_poupee",
+          "persistentUuid": "cea88990-7805-49e2-90de-dacbd787fdb6",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/Intro_hall/Ombre_poupee.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 16,
+                            "y": 9
+                          },
+                          {
+                            "x": 105,
+                            "y": 9
+                          },
+                          {
+                            "x": 105,
+                            "y": 32
+                          },
+                          {
+                            "x": 16,
+                            "y": 32
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fantome_intro",
+          "persistentUuid": "2363a306-61bb-48a2-b129-29c3a7aba18f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "Fantome_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 115,
+                            "y": 1
+                          },
+                          {
+                            "x": 115,
+                            "y": 149
+                          },
+                          {
+                            "x": 1,
+                            "y": 149
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "Fond_hall"
+          },
+          {
+            "objectName": "Poupee_intro"
+          },
+          {
+            "objectName": "Vignette"
+          },
+          {
+            "objectName": "Boite_dialogue"
+          },
+          {
+            "objectName": "Avatar_dialogue"
+          },
+          {
+            "objectName": "Tag_nom"
+          },
+          {
+            "objectName": "Fleche_suite"
+          },
+          {
+            "objectName": "Txt_nom"
+          },
+          {
+            "objectName": "Txt_diaglogue"
+          },
+          {
+            "objectName": "Txt_zzz"
+          },
+          {
+            "objectName": "Ombre_poupee"
+          },
+          {
+            "objectName": "Fantome_intro"
+          }
+        ]
+      },
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "HideLayer"
+              },
+              "parameters": [
+                "",
+                "\"Dialogue\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetStringVariable"
+              },
+              "parameters": [
+                "texte",
+                "=",
+                "\"Je dois chercher ma propriétaire...\" + NewLine() + \"Elle est sûrement quelque part dans ce manoir.\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\"",
+                ">=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::Name"
+              },
+              "parameters": [
+                "Poupee_intro",
+                "Animation",
+                "=",
+                "\"Dort\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "Poupee_intro",
+                "Animation",
+                "=",
+                "\"Reveil\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\"",
+                ">=",
+                "3.5"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::Name"
+              },
+              "parameters": [
+                "Poupee_intro",
+                "Animation",
+                "=",
+                "\"Reveil\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "Poupee_intro",
+                "Animation",
+                "=",
+                "\"Idle\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\"",
+                ">=",
+                "4.5"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "dlg",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ShowLayer"
+              },
+              "parameters": [
+                "",
+                "\"Dialogue\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "dlg",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"ecr\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "dlg",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"ecr\"",
+                ">=",
+                "0.04"
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "chars",
+                "<",
+                "StrLength(VariableString(texte))"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "chars",
+                "+",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"ecr\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "Txt_diaglogue",
+                "Text",
+                "=",
+                "SubStr(VariableString(texte), 0, chars)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\"",
+                ">=",
+                "13"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Niveau1_Hall\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"Space\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Niveau1_Hall\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"t\"",
+                ">=",
+                "6"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "Fantome_intro",
+                "Opacity",
+                "=",
+                "min(90, (TimerElapsedTime(\"t\") - 6) * 45)"
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Dialogue",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ]
     }
   ],
   "layoutsFolderStructure": {
@@ -25606,13 +28037,13 @@
         "itemName": "Niveau1_Hall"
       },
       {
-        "itemName": "Niveau2_enigme"
-      },
-      {
         "itemName": "Niveau2-The Cursed Basement"
       },
       {
         "itemName": "Niveau2_Intro"
+      },
+      {
+        "itemName": "Intro_Hall"
       }
     ]
   },
