@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 288,
+    "build": 289,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -1986,6 +1986,56 @@
         "name": "Flash_rouge.png",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "songs/coffre_ouvre.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "songs/coffre_ouvre.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "songs/door.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "songs/door.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "songs/175944__litruv__ghost-whispers.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "songs/175944__litruv__ghost-whispers.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "songs/piano.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "songs/piano.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "songs/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "songs/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -2086,6 +2136,16 @@
       "value": 0
     },
     {
+      "name": "Variable3",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "Variable4",
+      "type": "number",
+      "value": 0
+    },
+    {
       "name": "Vies",
       "persistentUuid": "bcc166b3-2555-49ba-be52-2dafef57f4c1",
       "type": "number",
@@ -2094,6 +2154,23 @@
     {
       "name": "ProtectionActive",
       "persistentUuid": "f01fb7fc-a0ec-4caf-9930-c28a184a5a37",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "Variable",
+      "persistentUuid": "a5ca650c-6b75-44d6-996a-aad0bd058bb4",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "Variable2",
+      "persistentUuid": "8658df20-de54-4c92-a357-1491beb9a196",
+      "type": "number",
+      "value": 0
+    },
+    {
+      "name": "ScoreFinal",
       "type": "number",
       "value": 0
     }
@@ -2140,8 +2217,8 @@
           "layer": "",
           "name": "bg_start",
           "persistentUuid": "717d7e52-f64b-4df4-b72e-7d3f158241c0",
-          "width": 1364,
-          "x": 0,
+          "width": 1474,
+          "x": -19,
           "y": 0,
           "zOrder": 1,
           "numberProperties": [],
@@ -2157,7 +2234,7 @@
           "name": "porte",
           "persistentUuid": "bbdd5172-d92d-4069-b3cf-6158678d6d54",
           "width": 238,
-          "x": 521,
+          "x": 558,
           "y": 60,
           "zOrder": 2,
           "numberProperties": [],
@@ -2173,8 +2250,8 @@
           "name": "chandelierG",
           "persistentUuid": "7b29a2af-4862-4c48-a9f3-a5eeb72accf5",
           "width": 188,
-          "x": 802,
-          "y": 182,
+          "x": 839,
+          "y": 180,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -2189,8 +2266,8 @@
           "name": "chandelierG",
           "persistentUuid": "f71f2a9d-d3ef-4ee0-9f20-6be053dc55f4",
           "width": 188,
-          "x": 290,
-          "y": 182,
+          "x": 310,
+          "y": 180,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -2205,7 +2282,7 @@
           "name": "Fontome",
           "persistentUuid": "4ad4c9fe-6b32-448e-a0d3-8b6a490422ca",
           "width": 253,
-          "x": 830,
+          "x": 889,
           "y": 50,
           "zOrder": 4,
           "numberProperties": [],
@@ -2221,8 +2298,8 @@
           "name": "poupee",
           "persistentUuid": "cdcbd94d-04d9-4c1f-a230-80b654928975",
           "width": 178,
-          "x": 340,
-          "y": 235,
+          "x": 369,
+          "y": 237,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
@@ -2237,8 +2314,8 @@
           "name": "text",
           "persistentUuid": "769fc75b-79f5-4436-8426-2c26a754e9cb",
           "width": 0,
-          "x": 330,
-          "y": 490,
+          "x": 389,
+          "y": 486,
           "zOrder": 6,
           "numberProperties": [],
           "stringProperties": [],
@@ -2253,8 +2330,8 @@
           "name": "SousTitre",
           "persistentUuid": "d507b2f4-d7ea-4623-91f2-d8a179d396d1",
           "width": 0,
-          "x": 382,
-          "y": 560,
+          "x": 423,
+          "y": 556,
           "zOrder": 7,
           "numberProperties": [],
           "stringProperties": [],
@@ -2269,8 +2346,8 @@
           "name": "BtnCommancer",
           "persistentUuid": "a23540d9-a4b7-4d05-bfef-1fd7e1ec2df5",
           "width": 220,
-          "x": 410,
-          "y": 610,
+          "x": 445,
+          "y": 608,
           "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
@@ -2285,8 +2362,8 @@
           "name": "BtnAide",
           "persistentUuid": "9743f182-8813-41ec-9fa3-50f72022c7a2",
           "width": 220,
-          "x": 650,
-          "y": 610,
+          "x": 697,
+          "y": 608,
           "zOrder": 9,
           "numberProperties": [],
           "stringProperties": [],
@@ -2301,7 +2378,7 @@
           "name": "Controles",
           "persistentUuid": "ec77d053-c29f-4030-9688-84b38719aa2a",
           "width": 1280,
-          "x": 0,
+          "x": 33,
           "y": 685,
           "zOrder": 10,
           "numberProperties": [],
@@ -2318,7 +2395,7 @@
           "name": "triangleblanc",
           "persistentUuid": "a0d0dbc6-3efe-40a3-9239-e5eaa71ae427",
           "width": 31,
-          "x": 425,
+          "x": 466,
           "y": 620,
           "zOrder": 11,
           "numberProperties": [],
@@ -2432,7 +2509,7 @@
           "name": "GlowTitre",
           "persistentUuid": "96fe2296-7804-4015-b9d6-0de2b5a2eeda",
           "width": 1236,
-          "x": 34,
+          "x": 52,
           "y": 420,
           "zOrder": 5,
           "numberProperties": [],
@@ -4294,7 +4371,7 @@
           "layer": "",
           "name": "Fond",
           "persistentUuid": "79d21825-dcdb-419d-8050-6047cf5e3346",
-          "width": 1353,
+          "width": 1445,
           "x": -2,
           "y": -14,
           "zOrder": 1,
@@ -4311,8 +4388,8 @@
           "name": "BtnReessayer",
           "persistentUuid": "aa992c32-e6fd-4bf2-875d-8d5fd81f9c5e",
           "width": 220,
-          "x": 410,
-          "y": 610,
+          "x": 441,
+          "y": 612,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -4327,8 +4404,8 @@
           "name": "BtnMenu",
           "persistentUuid": "428afbf1-383a-4f99-861b-de4c262f3843",
           "width": 220,
-          "x": 650,
-          "y": 610,
+          "x": 681,
+          "y": 612,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -4343,8 +4420,8 @@
           "name": "TitreFin",
           "persistentUuid": "1b77a250-653b-4504-b41e-fd2e20e411a5",
           "width": 0,
-          "x": 410,
-          "y": 399,
+          "x": 441,
+          "y": 401,
           "zOrder": 4,
           "numberProperties": [],
           "stringProperties": [],
@@ -4360,8 +4437,8 @@
           "opacity": 252,
           "persistentUuid": "a3071c6c-0138-412a-bd9e-b4b36a343ed1",
           "width": 276,
-          "x": 501,
-          "y": 19,
+          "x": 532,
+          "y": 21,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
@@ -4376,8 +4453,8 @@
           "name": "Message",
           "persistentUuid": "7f641f30-6778-43e9-a6a6-9029ac11c757",
           "width": 0,
-          "x": 289,
-          "y": 501,
+          "x": 320,
+          "y": 503,
           "zOrder": 7,
           "numberProperties": [],
           "stringProperties": [],
@@ -4392,8 +4469,8 @@
           "name": "TxtObjets",
           "persistentUuid": "2aabcda0-5fef-401a-b6be-f2924caf0a48",
           "width": 0,
-          "x": 479,
-          "y": 551,
+          "x": 510,
+          "y": 553,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -4409,8 +4486,8 @@
           "name": "StatObjetsFond",
           "persistentUuid": "39ee3c56-04a1-45cc-9a50-0152cafd7459",
           "width": 200,
-          "x": 425,
-          "y": 540,
+          "x": 456,
+          "y": 542,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -4426,8 +4503,8 @@
           "name": "StatTempsFond",
           "persistentUuid": "af596a93-dc1f-4669-b3d6-564a144b3fcb",
           "width": 200,
-          "x": 645,
-          "y": 540,
+          "x": 676,
+          "y": 542,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -4442,8 +4519,8 @@
           "name": "IconeHorloge",
           "persistentUuid": "295ae6b4-9506-4272-aeac-87c255fd3a95",
           "width": 0,
-          "x": 659,
-          "y": 548,
+          "x": 690,
+          "y": 550,
           "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
@@ -4458,8 +4535,8 @@
           "name": "IconeCle",
           "persistentUuid": "8313c411-659d-478c-abc8-912f480c31a7",
           "width": 0,
-          "x": 439,
-          "y": 548,
+          "x": 470,
+          "y": 550,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -4474,8 +4551,8 @@
           "name": "TxtTemps",
           "persistentUuid": "15f42d0c-ddfd-4630-a098-44a6e55a2ca1",
           "width": 0,
-          "x": 699,
-          "y": 551,
+          "x": 730,
+          "y": 553,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -4492,8 +4569,8 @@
           "opacity": 230,
           "persistentUuid": "93aa3b37-2714-4e90-8533-8e80dcdf0ca7",
           "width": 193,
-          "x": 570,
-          "y": 277,
+          "x": 601,
+          "y": 279,
           "zOrder": 4,
           "numberProperties": [],
           "stringProperties": [],
@@ -5416,7 +5493,7 @@
     {
       "b": 255,
       "disableInputWhenNotFocused": true,
-      "mangledName": "Fin_Niveau1",
+      "mangledName": "Fin_95Niveau1",
       "name": "Fin_Niveau1",
       "r": 247,
       "renderer3DWorldScale": 100,
@@ -5454,7 +5531,7 @@
           "layer": "",
           "name": "Fond",
           "persistentUuid": "a549d894-ff90-4f05-8ac3-8e1ad385cfb7",
-          "width": 1353,
+          "width": 1494,
           "x": -2,
           "y": -14,
           "zOrder": 1,
@@ -5620,6 +5697,22 @@
           "x": 699,
           "y": 551,
           "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "TxtScore",
+          "persistentUuid": "9a9218a7-38bd-498a-8ccd-e6cef9c1fef0",
+          "width": 0,
+          "x": 626,
+          "y": 233,
+          "zOrder": 21,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -6205,6 +6298,50 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TxtScore",
+          "persistentUuid": "bd967a5f-e6d5-4e8c-abc0-b3cfb92345ea",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Text",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "b": 206,
+            "g": 201,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Text",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "255;201;206"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -6248,6 +6385,9 @@
           },
           {
             "objectName": "PoupeeMorte"
+          },
+          {
+            "objectName": "TxtScore"
           }
         ]
       },
@@ -6318,6 +6458,29 @@
                 "Text",
                 "=",
                 "\"Temps : \" + SubStr(ToString(100 + floor(GlobalVariable(TempsPasse)/60)), 1, 2) + \":\" + SubStr(ToString(100 + mod(floor(GlobalVariable(TempsPasse)), 60)), 1, 2)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtScore",
+                "Text",
+                "=",
+                "\"Score : \" + ToString(GlobalVariable(ScoreFinal))"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "TxtScore",
+                "=",
+                "640 - TxtScore.Width()/2",
+                "=",
+                "320"
               ]
             }
           ]
@@ -6561,7 +6724,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.6455105703311483,
+        "zoomFactor": 0.5117784035210181,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -6586,7 +6749,7 @@
           "layer": "",
           "name": "Fond",
           "persistentUuid": "d5dbc855-4172-47a9-bc45-53dd284db444",
-          "width": 1361,
+          "width": 1563,
           "x": -26,
           "y": -2,
           "zOrder": 1,
@@ -6672,7 +6835,7 @@
           "name": "message",
           "persistentUuid": "f7892aed-d3d0-4bd8-8457-21565c633d57",
           "width": 0,
-          "x": 354,
+          "x": 392,
           "y": 520,
           "zOrder": 6,
           "numberProperties": [],
@@ -6688,8 +6851,8 @@
           "name": "IconeCle",
           "persistentUuid": "d1afe694-dadb-41bf-b4dd-d0310a5d3fc4",
           "width": 0,
-          "x": 554,
-          "y": 568,
+          "x": 574,
+          "y": 576,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -6705,7 +6868,7 @@
           "name": "StatObjetsFond",
           "persistentUuid": "b9462b0e-f310-4ce1-8499-26205bc5e155",
           "width": 200,
-          "x": 540,
+          "x": 566,
           "y": 560,
           "zOrder": 10,
           "numberProperties": [],
@@ -6721,8 +6884,8 @@
           "name": "TxtObjets",
           "persistentUuid": "3cbd2062-946c-4934-bbca-e798cf773076",
           "width": 0,
-          "x": 594,
-          "y": 571,
+          "x": 611,
+          "y": 573,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -6737,8 +6900,8 @@
           "name": "retry",
           "persistentUuid": "7fdcde07-6b09-421b-aba9-354f54709868",
           "width": 220,
-          "x": 410,
-          "y": 610,
+          "x": 431,
+          "y": 616,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -6753,8 +6916,8 @@
           "name": "menu",
           "persistentUuid": "dceaacf1-5cf9-478d-96ce-aba6a7565dbc",
           "width": 220,
-          "x": 650,
-          "y": 610,
+          "x": 684,
+          "y": 619,
           "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
@@ -6769,8 +6932,8 @@
           "name": "TitreFin",
           "persistentUuid": "67fbcaae-af94-47ba-b0a7-37ab73d6b45b",
           "width": 0,
-          "x": 409,
-          "y": 449,
+          "x": 445,
+          "y": 447,
           "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
@@ -8079,7 +8242,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.7692453078728538,
+        "zoomFactor": 0.3039339704088805,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -8096,75 +8259,48 @@
               "name": "Drap_meuble"
             }
           ]
-        },
-        {
-          "name": "Plaques",
-          "objects": [
-            {
-              "name": "PlaqueBougie"
-            },
-            {
-              "name": "PlaqueLune"
-            },
-            {
-              "name": "PlaqueCorbeau"
-            }
-          ]
         }
       ],
       "variables": [
         {
           "name": "tuto_actif",
+          "persistentUuid": "c5d0cef0-19a0-47b7-9803-604aa0b5fb14",
           "type": "number",
           "value": 0
         },
         {
           "name": "lanterne",
+          "persistentUuid": "89690845-e1f2-4ed6-ad54-dc7f181686d5",
           "type": "number",
           "value": 100
         },
         {
           "name": "lanterne_on",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "etape_enigme",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "symbole_choisi",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "enigme_resolue",
-          "type": "number",
-          "value": 0
-        },
-        {
-          "name": "indice_visible",
+          "persistentUuid": "47b8df79-980b-4256-b71a-65c13f50bf9e",
           "type": "number",
           "value": 0
         },
         {
           "name": "cle_obtenue",
+          "persistentUuid": "3fa558df-695c-4a04-bb4c-da050602fee0",
           "type": "number",
           "value": 0
         },
         {
           "name": "partie_finie",
+          "persistentUuid": "d9447e0d-9453-4e8f-bf98-4c72740bc2ba",
           "type": "number",
           "value": 0
         },
         {
           "name": "score",
+          "persistentUuid": "04124fe8-0d2b-4161-8ce5-f07f6000589e",
           "type": "number",
           "value": 0
         },
         {
           "name": "reste",
+          "persistentUuid": "e834a868-8fb0-49fa-a998-04245aa02de4",
           "type": "number",
           "value": 0
         }
@@ -10001,7 +10137,6 @@
           "customSize": true,
           "depth": 0,
           "height": 72,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Fantome",
           "persistentUuid": "03089214-eaeb-4ebc-988c-fd10ede62f02",
@@ -10018,7 +10153,6 @@
           "customSize": true,
           "depth": 0,
           "height": 151,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "cd0e7222-e2d1-43e4-9673-9c451a0a018b",
@@ -10035,7 +10169,6 @@
           "customSize": true,
           "depth": 0,
           "height": 502,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "0c5a9842-72ca-49f5-a26a-fa38dbdef611",
@@ -10052,7 +10185,6 @@
           "customSize": true,
           "depth": 0,
           "height": 502,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "3508cd50-eaba-45b5-813c-196435172653",
@@ -10069,7 +10201,6 @@
           "customSize": true,
           "depth": 0,
           "height": 15,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "897f197f-17fe-48e9-8dab-6f4c66fecf89",
@@ -10086,7 +10217,6 @@
           "customSize": true,
           "depth": 0,
           "height": 59,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "978deedd-867f-40fb-8a5b-b22939234640",
@@ -10103,7 +10233,6 @@
           "customSize": true,
           "depth": 0,
           "height": 59,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "e3d61b91-f531-487d-b9a6-26edfe342b60",
@@ -10120,7 +10249,6 @@
           "customSize": true,
           "depth": 0,
           "height": 138,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "09c2de33-ce42-4e37-99db-dfe28f579042",
@@ -10137,7 +10265,6 @@
           "customSize": true,
           "depth": 0,
           "height": 138,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "de3750c6-0716-47df-9160-f7d91b0d7674",
@@ -10153,76 +10280,7 @@
           "angle": 0,
           "customSize": true,
           "depth": 0,
-          "height": 62,
-          "keepRatio": false,
-          "layer": "Jeu",
-          "name": "PlaqueBougie",
-          "persistentUuid": "39c2011d-1d6b-4c35-8ff1-cc6fe1b1a199",
-          "width": 56,
-          "x": 880,
-          "y": 588,
-          "zOrder": 150,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 62,
-          "keepRatio": false,
-          "layer": "Jeu",
-          "name": "PlaqueLune",
-          "persistentUuid": "3c024cd7-891a-4811-abf6-6f12ec11811a",
-          "width": 56,
-          "x": 940,
-          "y": 588,
-          "zOrder": 151,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 62,
-          "keepRatio": false,
-          "layer": "Jeu",
-          "name": "PlaqueCorbeau",
-          "persistentUuid": "7b6f83b4-0893-44b1-aca2-4525f3a5e3ef",
-          "width": 56,
-          "x": 1000,
-          "y": 588,
-          "zOrder": 152,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 320,
-          "keepRatio": false,
-          "layer": "HUD",
-          "name": "Popup_indice",
-          "persistentUuid": "b396d80f-529a-4629-8eb9-f77583de026b",
-          "width": 520,
-          "x": 380,
-          "y": 200,
-          "zOrder": 160,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
           "height": 720,
-          "keepRatio": false,
           "layer": "Lumieres",
           "name": "Obscurite",
           "persistentUuid": "2e2c4f32-b454-437f-bcda-cd16d5aba8e0",
@@ -10239,7 +10297,6 @@
           "customSize": true,
           "depth": 0,
           "height": 512,
-          "keepRatio": false,
           "layer": "Lumieres",
           "name": "Halo_lanterne",
           "persistentUuid": "179ca748-503c-4f87-81bf-2e08bcf4b5f9",
@@ -10256,7 +10313,6 @@
           "customSize": true,
           "depth": 0,
           "height": 32,
-          "keepRatio": false,
           "layer": "HUD",
           "name": "Coeurs",
           "persistentUuid": "09adfe4f-9d0a-49bc-8ae9-e5d4377e2617",
@@ -10273,7 +10329,6 @@
           "customSize": true,
           "depth": 0,
           "height": 22,
-          "keepRatio": false,
           "layer": "HUD",
           "name": "BarreLanterne_fond",
           "persistentUuid": "d9cb55ed-e0af-4103-9b97-3ad93aac486d",
@@ -10290,7 +10345,6 @@
           "customSize": true,
           "depth": 0,
           "height": 14,
-          "keepRatio": false,
           "layer": "HUD",
           "name": "BarreLanterne",
           "persistentUuid": "06545a9c-8c0d-40d6-922e-2cb3ebca1de5",
@@ -10307,7 +10361,6 @@
           "customSize": true,
           "depth": 0,
           "height": 32,
-          "keepRatio": false,
           "layer": "HUD",
           "name": "Icone_cle",
           "persistentUuid": "22e9a8e4-834e-4eb9-9af6-c4f77acc4e9c",
@@ -10322,13 +10375,12 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 0,
+          "depth": 1,
           "height": 720,
-          "keepRatio": false,
           "layer": "HUD",
           "name": "Flash_rouge",
           "persistentUuid": "4ca4f1db-3aea-49f0-bd7a-b2fe2eea5b68",
-          "width": 1280,
+          "width": 1410,
           "x": 0,
           "y": 0,
           "zOrder": 290,
@@ -10339,13 +10391,12 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 0,
+          "depth": 1,
           "height": 720,
-          "keepRatio": false,
           "layer": "HUD",
           "name": "Fondu",
           "persistentUuid": "d16f2284-34b9-4730-86f5-44b0024fc382",
-          "width": 1280,
+          "width": 1414,
           "x": 0,
           "y": 0,
           "zOrder": 300,
@@ -10357,10 +10408,11 @@
           "angle": 0,
           "customSize": false,
           "depth": 0,
-          "keepRatio": false,
+          "height": 0,
           "layer": "HUD",
           "name": "Txt_objets",
           "persistentUuid": "ce76238f-574c-4289-a252-5a9e79b0fae1",
+          "width": 0,
           "x": 420,
           "y": 22,
           "zOrder": 153,
@@ -10372,10 +10424,11 @@
           "angle": 0,
           "customSize": false,
           "depth": 0,
-          "keepRatio": false,
+          "height": 0,
           "layer": "HUD",
           "name": "Txt_titre",
           "persistentUuid": "590d359a-8223-407b-8d08-300575d471c8",
+          "width": 0,
           "x": 542,
           "y": 21,
           "zOrder": 154,
@@ -10387,10 +10440,11 @@
           "angle": 0,
           "customSize": false,
           "depth": 0,
-          "keepRatio": false,
+          "height": 0,
           "layer": "HUD",
           "name": "Txt_indice",
           "persistentUuid": "9d9520ab-1217-451d-b9e8-953668faa24f",
+          "width": 0,
           "x": 918,
           "y": 21,
           "zOrder": 155,
@@ -10402,10 +10456,11 @@
           "angle": 0,
           "customSize": false,
           "depth": 0,
-          "keepRatio": false,
+          "height": 0,
           "layer": "HUD",
           "name": "Txt_score",
           "persistentUuid": "e683768e-f6bc-4073-a66c-3e9e9b0ccf0c",
+          "width": 0,
           "x": 1190,
           "y": 60,
           "zOrder": 156,
@@ -10418,7 +10473,6 @@
           "customSize": true,
           "depth": 0,
           "height": 57,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Coffre__ouvert_",
           "persistentUuid": "97b2f748-b6fe-4879-867f-7d0b770d9e41",
@@ -10435,7 +10489,6 @@
           "customSize": true,
           "depth": 0,
           "height": 79,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Porte_ouverte_",
           "persistentUuid": "0755009f-3eb7-4482-8dc8-386a195dbbad",
@@ -10452,7 +10505,6 @@
           "customSize": true,
           "depth": 0,
           "height": 30,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "8eb2f8f8-d4db-4be2-8d64-a18c1c3d0623",
@@ -10469,7 +10521,6 @@
           "customSize": true,
           "depth": 0,
           "height": 30,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "70183a7f-ab6d-4987-b99c-d52f51b40162",
@@ -10486,7 +10537,6 @@
           "customSize": true,
           "depth": 0,
           "height": 30,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "7175e3e7-0645-4ccf-9a55-cf351ee98028",
@@ -10503,7 +10553,6 @@
           "customSize": true,
           "depth": 0,
           "height": 20,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "14ad8625-5879-482d-b213-afdaff1b1ef1",
@@ -10520,7 +10569,6 @@
           "customSize": true,
           "depth": 0,
           "height": 20,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "7bf020f4-a7e1-4c20-adb3-7f05435c87c3",
@@ -10537,7 +10585,6 @@
           "customSize": true,
           "depth": 0,
           "height": 17,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "84036537-5d72-4d25-9019-8df3d7e8747e",
@@ -10554,7 +10601,6 @@
           "customSize": true,
           "depth": 0,
           "height": 20,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "c1d82d13-1a2b-4b8c-9c0d-ba0efcaca851",
@@ -10571,7 +10617,6 @@
           "customSize": true,
           "depth": 0,
           "height": 56,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "e74efe09-af71-468b-8caf-891966e98c68",
@@ -10588,7 +10633,6 @@
           "customSize": true,
           "depth": 0,
           "height": 28,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "e761d66c-6e0a-420b-a530-908742608fac",
@@ -10605,7 +10649,6 @@
           "customSize": true,
           "depth": 0,
           "height": 62,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "136545e3-fff7-47db-be60-3990c39ad406",
@@ -10622,7 +10665,6 @@
           "customSize": true,
           "depth": 0,
           "height": 26,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "68758429-d420-4688-94b7-6b5b2b694e3b",
@@ -10639,7 +10681,6 @@
           "customSize": true,
           "depth": 0,
           "height": 16,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "439137f7-919b-4245-baef-60b5d796d0e8",
@@ -10656,7 +10697,6 @@
           "customSize": true,
           "depth": 0,
           "height": 28,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "fd0835c2-7620-4b88-9d98-180f19f2a761",
@@ -10673,7 +10713,6 @@
           "customSize": true,
           "depth": 0,
           "height": 26,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "3d6913d7-4d2e-48cc-82a9-d6014a044bcd",
@@ -10690,7 +10729,6 @@
           "customSize": true,
           "depth": 0,
           "height": 30,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "661c3f7e-3433-466b-ae7b-f562102efad0",
@@ -10707,7 +10745,6 @@
           "customSize": true,
           "depth": 0,
           "height": 18,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "01ae99b0-88df-4c9f-bb0a-5486a2065177",
@@ -10724,7 +10761,6 @@
           "customSize": true,
           "depth": 0,
           "height": 40,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "ef316380-b3aa-4c13-9244-f543f95fd879",
@@ -10741,7 +10777,6 @@
           "customSize": true,
           "depth": 0,
           "height": 25,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "331ee1c7-fb5d-4e17-a923-7bb6f11d71bd",
@@ -10758,7 +10793,6 @@
           "customSize": true,
           "depth": 0,
           "height": 33,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "4c7bee16-cff5-4387-a8a7-1fcfad3b0661",
@@ -10775,7 +10809,6 @@
           "customSize": true,
           "depth": 0,
           "height": 33,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "57693eec-ac32-4838-b48c-0391fdd3ba5f",
@@ -10792,7 +10825,6 @@
           "customSize": true,
           "depth": 0,
           "height": 16,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "47b2a3c8-d7a0-4a7e-92ce-03a6f1632c11",
@@ -10809,7 +10841,6 @@
           "customSize": true,
           "depth": 0,
           "height": 16,
-          "keepRatio": false,
           "layer": "Jeu",
           "name": "Mur",
           "persistentUuid": "4c1c0a39-5779-45bc-9227-ed4fa8f1b494",
@@ -13227,67 +13258,6 @@
         {
           "adaptCollisionMaskAutomatically": true,
           "assetStoreId": "",
-          "name": "Plaques_enigme_3",
-          "persistentUuid": "0d215c63-8a03-4342-ac66-fd2b1f0ee68f",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": [
-            {
-              "name": "",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "Plaques_enigme_3.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 2,
-                            "y": 2
-                          },
-                          {
-                            "x": 189,
-                            "y": 2
-                          },
-                          {
-                            "x": 189,
-                            "y": 71
-                          },
-                          {
-                            "x": 2,
-                            "y": 71
-                          }
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
           "name": "Buste_piedestal",
           "persistentUuid": "6f9e044d-a2de-4c21-944e-2680e92ecb80",
           "type": "Sprite",
@@ -14063,9 +14033,9 @@
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": true,
@@ -14571,7 +14541,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -14612,255 +14583,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
-          "name": "PlaqueBougie",
-          "persistentUuid": "b79f895b-dd62-486f-97d4-e310a0d8dd58",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": [
-            {
-              "name": "Eteinte",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Plaque_Bougie.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
                       },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Allumee",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Plaque_Bougie_on.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
-          "name": "PlaqueLune",
-          "persistentUuid": "4371bb4a-e5db-40c7-9777-0f56cf418d51",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": [
-            {
-              "name": "Eteinte",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Plaque_Lune.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Allumee",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Plaque_Lune_on.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
-          "name": "PlaqueCorbeau",
-          "persistentUuid": "38adc61c-33a8-4790-888e-e926c0593ee6",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": [
-            {
-              "name": "Eteinte",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Plaque_Corbeau.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "name": "Allumee",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Plaque_Corbeau_on.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "adaptCollisionMaskAutomatically": true,
-          "assetStoreId": "",
-          "name": "Popup_indice",
-          "persistentUuid": "627b56d8-b018-44fe-b777-4201de10ab30",
-          "type": "Sprite",
-          "updateIfNotVisible": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "animations": [
-            {
-              "name": "",
-              "useMultipleDirections": false,
-              "directions": [
-                {
-                  "looping": false,
-                  "timeBetweenFrames": 0.08,
-                  "sprites": [
-                    {
-                      "hasCustomCollisionMask": false,
-                      "image": "Indice_enigme.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      }
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -14901,7 +14625,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -14942,7 +14667,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -14983,7 +14709,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15011,7 +14738,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15039,7 +14767,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15067,7 +14796,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15108,7 +14838,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15149,7 +14880,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15190,7 +14922,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15231,7 +14964,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15272,7 +15006,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -15455,6 +15190,319 @@
             "lineHeight": 0,
             "color": "255;255;255"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "GlowBougie",
+          "persistentUuid": "ccdb203e-c75e-4775-821e-1cec24becb7e",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_17.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_18.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_19.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_20.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_21.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_22.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_23.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/lumieres/glow_bougie_anim_24.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 110,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 110
+                          },
+                          {
+                            "x": 291,
+                            "y": 291
+                          },
+                          {
+                            "x": 110,
+                            "y": 291
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -15554,9 +15602,6 @@
             "objectName": "Tableau_sorciere"
           },
           {
-            "objectName": "Plaques_enigme_3"
-          },
-          {
             "objectName": "Buste_piedestal"
           },
           {
@@ -15635,18 +15680,6 @@
             "objectName": "Mur"
           },
           {
-            "objectName": "PlaqueBougie"
-          },
-          {
-            "objectName": "PlaqueLune"
-          },
-          {
-            "objectName": "PlaqueCorbeau"
-          },
-          {
-            "objectName": "Popup_indice"
-          },
-          {
             "objectName": "Obscurite"
           },
           {
@@ -15681,19 +15714,21 @@
           },
           {
             "objectName": "Txt_score"
+          },
+          {
+            "objectName": "GlowBougie"
           }
         ]
       },
       "events": [
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Setup",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -15785,46 +15820,6 @@
                     "value": "SetNumberVariable"
                   },
                   "parameters": [
-                    "etape_enigme",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "symbole_choisi",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "enigme_resolue",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
-                    "indice_visible",
-                    "=",
-                    "0"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "SetNumberVariable"
-                  },
-                  "parameters": [
                     "cle_obtenue",
                     "=",
                     "0"
@@ -15849,9 +15844,113 @@
                     "=",
                     "0"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "songs/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+                    "",
+                    "40",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetFullScreen"
+                  },
+                  "parameters": [
+                    "",
+                    "yes",
+                    ""
+                  ]
                 }
               ],
-              "events": []
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::ForEach",
+                  "object": "Bougie",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "SceneJustBegins"
+                      },
+                      "parameters": [
+                        ""
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "Create"
+                      },
+                      "parameters": [
+                        "",
+                        "GlowBougie",
+                        "0",
+                        "0",
+                        "\"Lumieres\""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ChangeBlendMode"
+                      },
+                      "parameters": [
+                        "GlowBougie",
+                        "1"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "ScalableCapability::ScalableBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "GlowBougie",
+                        "Scale",
+                        "=",
+                        "0.5\n"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "OpacityCapability::OpacityBehavior::SetValue"
+                      },
+                      "parameters": [
+                        "GlowBougie",
+                        "Opacity",
+                        "=",
+                        "180"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetZOrder"
+                      },
+                      "parameters": [
+                        "GlowBougie",
+                        "=",
+                        "10"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetXY"
+                      },
+                      "parameters": [
+                        "GlowBougie",
+                        "=",
+                        "Bougie.CenterX() - GlowBougie.Width()/2",
+                        "=",
+                        "Bougie.Y() + 8 - GlowBougie.Height()/2"
+                      ]
+                    }
+                  ]
+                }
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -15872,14 +15971,6 @@
                   },
                   "parameters": [
                     "Mur"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "Hide"
-                  },
-                  "parameters": [
-                    "Popup_indice"
                   ]
                 },
                 {
@@ -16003,20 +16094,73 @@
                     "\"Trouve 3 objets dans le manoir\""
                   ]
                 }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "SceneJustBegins"
+                  },
+                  "parameters": [
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PosX"
+                  },
+                  "parameters": [
+                    "Mur",
+                    ">",
+                    "740"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PosX"
+                  },
+                  "parameters": [
+                    "Mur",
+                    "<",
+                    "1200"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PosY"
+                  },
+                  "parameters": [
+                    "Mur",
+                    "<",
+                    "250"
+                  ]
+                }
               ],
-              "events": []
+              "actions": [
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "Mur",
+                    ""
+                  ]
+                }
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Tutoriel",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16108,17 +16252,17 @@
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Murs (collisions)",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -16161,16 +16305,15 @@
                     "Poupee.Variable(prevY)"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
-                    "value": "CollisionNP",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "CollisionNP"
                   },
                   "parameters": [
                     "Poupee",
@@ -16204,20 +16347,19 @@
                     "Poupee.Y()"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Player Movement",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16244,8 +16386,7 @@
                     "\"Haut\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16272,8 +16413,7 @@
                     "\"Bas\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16310,8 +16450,7 @@
                     "no"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16348,16 +16487,15 @@
                     "yes"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
               "conditions": [
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -16366,8 +16504,8 @@
                 },
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -16376,8 +16514,8 @@
                 },
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -16386,8 +16524,8 @@
                 },
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -16407,8 +16545,7 @@
                     "\"Idle_D\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16426,17 +16563,17 @@
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Ramassage (E)",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16531,8 +16668,7 @@
                         "\"Livre trouvé ! (\"+ToString(GlobalVariable(ObjetsTrouves))+\"/3)\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -16553,7 +16689,7 @@
                       "parameters": [
                         "Poupee",
                         "Ours",
-                        "70",
+                        "70\n",
                         ""
                       ]
                     }
@@ -16611,8 +16747,7 @@
                         "\"Ours trouvé ! (\"+ToString(GlobalVariable(ObjetsTrouves))+\"/3)\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -16691,8 +16826,7 @@
                         "\"Montre trouvé ! (\"+ToString(GlobalVariable(ObjetsTrouves))+\"/3)\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -16723,25 +16857,24 @@
                         "Txt_indice",
                         "Text",
                         "=",
-                        "\"Examine le tableau mystérieux (E)\""
+                        "\"Les 3 objets sont trouvés ! Ouvre le coffre (E)\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "HUD",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16769,8 +16902,7 @@
                     "\"Score \"+ToString(Variable(score))"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16787,20 +16919,19 @@
                     "\"Vies\"+ToString(GlobalVariable(Vies))"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Lanterne",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -16832,8 +16963,7 @@
                         "0"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -16879,8 +17009,7 @@
                         "max(0, Variable(lanterne) - 10*TimeDelta())"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -16917,8 +17046,7 @@
                         "min(100, Variable(lanterne) + 5*TimeDelta())"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -16982,685 +17110,19 @@
                     "160*Variable(lanterne)/100"
                   ]
                 }
-              ],
-              "events": []
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Group",
-          "name": "Énigme - indice",
-          "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "tuto_actif",
-                    "=",
-                    "0"
-                  ]
-                }
-              ],
-              "actions": [],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextJustPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"e\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Distance"
-                      },
-                      "parameters": [
-                        "Poupee",
-                        "Tableau_sorciere",
-                        "130",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "indice_visible",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Show"
-                      },
-                      "parameters": [
-                        "Popup_indice"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "indice_visible",
-                        "=",
-                        "1"
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "indice_visible",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Distance",
-                        "inverted": true
-                      },
-                      "parameters": [
-                        "Poupee",
-                        "Tableau_sorciere",
-                        "170",
-                        ""
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "Hide"
-                      },
-                      "parameters": [
-                        "Popup_indice"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "indice_visible",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "events": []
-                }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
-          "name": "Énigme - plaques",
-          "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
           "colorB": 0,
-          "events": [
-            {
-              "type": "BuiltinCommonInstructions::Standard",
-              "conditions": [
-                {
-                  "type": {
-                    "value": "NumberVariable"
-                  },
-                  "parameters": [
-                    "tuto_actif",
-                    "=",
-                    "0"
-                  ]
-                }
-              ],
-              "actions": [],
-              "events": [
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "Ordre à respecter : Bougie (1), Lune (2), Corbeau (3). Un appui = un numéro dans symbole_choisi."
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextJustPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"e\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Distance"
-                      },
-                      "parameters": [
-                        "Poupee",
-                        "PlaqueBougie",
-                        "55",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "ObjetsTrouves",
-                        "=",
-                        "3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "enigme_resolue",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "PlaqueBougie",
-                        "Animation",
-                        "=",
-                        "\"Allumee\""
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextJustPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"e\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Distance"
-                      },
-                      "parameters": [
-                        "Poupee",
-                        "PlaqueLune",
-                        "55",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "ObjetsTrouves",
-                        "=",
-                        "3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "enigme_resolue",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "=",
-                        "2"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "PlaqueLune",
-                        "Animation",
-                        "=",
-                        "\"Allumee\""
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextJustPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"e\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Distance"
-                      },
-                      "parameters": [
-                        "Poupee",
-                        "PlaqueCorbeau",
-                        "55",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "ObjetsTrouves",
-                        "=",
-                        "3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "enigme_resolue",
-                        "=",
-                        "0"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "=",
-                        "3"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "PlaqueCorbeau",
-                        "Animation",
-                        "=",
-                        "\"Allumee\""
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "KeyFromTextJustPressed"
-                      },
-                      "parameters": [
-                        "",
-                        "\"e\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "Distance"
-                      },
-                      "parameters": [
-                        "Poupee",
-                        "Plaques",
-                        "55",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "ObjetsTrouves",
-                        "<",
-                        "3"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "Txt_indice",
-                        "Text",
-                        "=",
-                        "\"Les plaques sont figées… trouve d'abord les 3 objets\""
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "1) ERREUR (testée en premier, avant la bonne réponse)"
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "!=",
-                        "Variable(etape_enigme)+1"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "etape_enigme",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "AnimatableCapability::AnimatableBehavior::SetName"
-                      },
-                      "parameters": [
-                        "Plaques",
-                        "Animation",
-                        "=",
-                        "\"Eteinte\""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "PlaySound"
-                      },
-                      "parameters": [
-                        "",
-                        "horror_effect3.wav",
-                        "",
-                        "100",
-                        ""
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "Txt_indice",
-                        "Text",
-                        "=",
-                        "\"Mauvais ordre… les plaques s'éteignent. Recommence.\""
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "2) BONNE RÉPONSE"
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        ">",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "=",
-                        "Variable(etape_enigme)+1"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "etape_enigme",
-                        "+",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "symbole_choisi",
-                        "=",
-                        "0"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "PlaySound"
-                      },
-                      "parameters": [
-                        "",
-                        "Coins 2.aac",
-                        "",
-                        "100",
-                        ""
-                      ]
-                    }
-                  ],
-                  "events": []
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Comment",
-                  "color": {
-                    "b": 109,
-                    "g": 230,
-                    "r": 255,
-                    "textB": 0,
-                    "textG": 0,
-                    "textR": 0
-                  },
-                  "comment": "3) ÉNIGME TERMINÉE"
-                },
-                {
-                  "type": "BuiltinCommonInstructions::Standard",
-                  "conditions": [
-                    {
-                      "type": {
-                        "value": "BuiltinCommonInstructions::Once"
-                      },
-                      "parameters": []
-                    },
-                    {
-                      "type": {
-                        "value": "NumberVariable"
-                      },
-                      "parameters": [
-                        "etape_enigme",
-                        "=",
-                        "3"
-                      ]
-                    }
-                  ],
-                  "actions": [
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "enigme_resolue",
-                        "=",
-                        "1"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "SetNumberVariable"
-                      },
-                      "parameters": [
-                        "score",
-                        "+",
-                        "200"
-                      ]
-                    },
-                    {
-                      "type": {
-                        "value": "TextContainerCapability::TextContainerBehavior::SetValue"
-                      },
-                      "parameters": [
-                        "Txt_indice",
-                        "Text",
-                        "=",
-                        "\"Énigme résolue ! Le coffre de la chambre est ouvert.\""
-                      ]
-                    }
-                  ],
-                  "events": []
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Cachettes",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -17790,8 +17252,7 @@
                         "\"Tu es cachée. Appuie sur E pour sortir.\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -17871,22 +17332,21 @@
                         "\"cache\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Fantôme - patrouille",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -17950,8 +17410,7 @@
                         "(334 - Fantome.Y())*3*TimeDelta()"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -17990,8 +17449,7 @@
                         "-1"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18030,22 +17488,21 @@
                         "1"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Fantôme - poursuite",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -18144,8 +17601,7 @@
                         "1"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18183,8 +17639,7 @@
                         "sin(ToRad(AngleBetweenPositions(Fantome.CenterX(), Fantome.CenterY(), Poupee.CenterX(), Poupee.CenterY())))*60*TimeDelta()"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Comment",
@@ -18214,8 +17669,8 @@
                     },
                     {
                       "type": {
-                        "value": "Distance",
-                        "inverted": true
+                        "inverted": true,
+                        "value": "Distance"
                       },
                       "parameters": [
                         "Fantome",
@@ -18237,8 +17692,7 @@
                         "0"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18278,22 +17732,21 @@
                         "0"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Fantôme - lanterne et coups",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -18378,8 +17831,7 @@
                         "0"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18492,8 +17944,7 @@
                         "\"Le fantôme t'a touchée : -1 vie\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18521,8 +17972,7 @@
                         "160 + 90*sin(TimeFromStart()*20)"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18571,8 +18021,7 @@
                         "255"
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -18591,20 +18040,19 @@
                     "max(0, Flash_rouge.Opacity() - 450*TimeDelta())"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Vies et GameOver",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -18641,20 +18089,19 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Coffre et clé",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -18700,9 +18147,9 @@
                         "value": "NumberVariable"
                       },
                       "parameters": [
-                        "enigme_resolue",
+                        "ObjetsTrouves",
                         "=",
-                        "1"
+                        "3"
                       ]
                     },
                     {
@@ -18767,6 +18214,18 @@
                       },
                       "parameters": [
                         "",
+                        "songs/coffre_ouvre.mp3",
+                        "no",
+                        "100",
+                        ""
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
                         "Coins 2.aac",
                         "",
                         "100",
@@ -18784,8 +18243,7 @@
                         "\"Clé obtenue ! Va ouvrir la porte au bout du couloir.\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -18815,9 +18273,9 @@
                         "value": "NumberVariable"
                       },
                       "parameters": [
-                        "enigme_resolue",
-                        "=",
-                        "0"
+                        "ObjetsTrouves",
+                        "<",
+                        "3"
                       ]
                     },
                     {
@@ -18840,25 +18298,24 @@
                         "Txt_indice",
                         "Text",
                         "=",
-                        "\"Le coffre est verrouillé par une énigme…\""
+                        "\"Le coffre est fermé… trouve d'abord les 3 objets\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Porte de sortie",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -18962,7 +18419,7 @@
                       },
                       "parameters": [
                         "",
-                        "Coins 2.aac",
+                        "songs/door.wav",
                         "",
                         "100",
                         ""
@@ -18979,8 +18436,7 @@
                         "\"La porte s'ouvre…\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -19028,8 +18484,7 @@
                         "\"La porte est verrouillée. Il faut une clé.\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             },
@@ -19059,8 +18514,7 @@
                     "min(255, TimerElapsedTime(\"fin\")*255/1.2)"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -19090,6 +18544,16 @@
               "actions": [
                 {
                   "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ScoreFinal",
+                    "=",
+                    "Variable(score)"
+                  ]
+                },
+                {
+                  "type": {
                     "value": "Scene"
                   },
                   "parameters": [
@@ -19098,20 +18562,19 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 0,
+          "colorG": 0,
+          "colorR": 0,
+          "creationTime": 0,
           "name": "Chronomètre",
           "source": "",
-          "creationTime": 0,
-          "folded": false,
-          "colorR": 0,
-          "colorG": 0,
-          "colorB": 0,
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -19148,8 +18611,7 @@
                     "TimerElapsedTime(\"niveau\")"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -19176,8 +18638,7 @@
                     "ToString(floor(Variable(reste)/60))+\":\"+SubStr(ToString(100+mod(floor(Variable(reste)),60)),1,2)"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -19214,10 +18675,10 @@
                     ""
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         }
       ],
       "layers": [
@@ -25153,7 +24614,7 @@
           "customSize": false,
           "height": 0,
           "keepRatio": true,
-          "layer": "",
+          "layer": "UI",
           "name": "coeur3",
           "persistentUuid": "3f167e88-89f9-4e6c-bd4f-980b1dc635ea",
           "width": 0,
@@ -25169,7 +24630,7 @@
           "customSize": false,
           "height": 0,
           "keepRatio": true,
-          "layer": "",
+          "layer": "UI",
           "name": "coeur2",
           "persistentUuid": "0ffba8ba-e9fd-4087-83bf-b37a6a50aab4",
           "width": 0,
@@ -25185,7 +24646,7 @@
           "customSize": false,
           "height": 0,
           "keepRatio": true,
-          "layer": "",
+          "layer": "UI",
           "name": "coeur3",
           "persistentUuid": "5d300619-cd84-4871-92db-437e8c138c6d",
           "width": 0,
@@ -32999,7 +32460,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.546875,
+        "zoomFactor": 0.49508400737488867,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -33029,14 +32490,15 @@
       "instances": [
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 720,
           "keepRatio": true,
           "layer": "",
           "name": "Fond_hall",
           "persistentUuid": "c7342581-475e-4a14-a057-086654c4b844",
-          "width": 0,
-          "x": 0,
+          "width": 1519,
+          "x": -83,
           "y": 0,
           "zOrder": 0,
           "numberProperties": [],
@@ -33052,8 +32514,8 @@
           "name": "Poupee_intro",
           "persistentUuid": "9fb7c211-f1aa-4424-ac12-3143ec7dd222",
           "width": 0,
-          "x": 585,
-          "y": 405,
+          "x": 611,
+          "y": 409,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
@@ -33061,14 +32523,15 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 720,
           "keepRatio": true,
           "layer": "",
           "name": "Vignette",
           "persistentUuid": "296a72ef-1004-477b-8a0b-00af565c9c23",
-          "width": 0,
-          "x": 0,
+          "width": 1520,
+          "x": -86,
           "y": 0,
           "zOrder": 1,
           "numberProperties": [],
@@ -33173,15 +32636,16 @@
         },
         {
           "angle": 0,
-          "customSize": false,
-          "height": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 722,
           "keepRatio": true,
           "layer": "Dialogue",
           "name": "Vignette",
           "persistentUuid": "fabe5668-9432-42be-8fa5-e1f7c5c59ae3",
-          "width": 0,
-          "x": 0,
-          "y": 0,
+          "width": 1515,
+          "x": -81,
+          "y": -2,
           "zOrder": 1,
           "numberProperties": [],
           "stringProperties": [],
@@ -33196,7 +32660,7 @@
           "name": "Txt_zzz",
           "persistentUuid": "e5015caf-61e8-445a-8b0b-742e6b1ab1b0",
           "width": 0,
-          "x": 700,
+          "x": 706,
           "y": 440,
           "zOrder": 6,
           "numberProperties": [],
@@ -33228,7 +32692,7 @@
           "name": "Fantome_intro",
           "persistentUuid": "ba66206e-88bb-47ec-815b-48812b2e7c0d",
           "width": 0,
-          "x": 820,
+          "x": 792,
           "y": 345,
           "zOrder": 6,
           "numberProperties": [],
@@ -34570,6 +34034,9 @@
       },
       {
         "itemName": "Intro_Hall"
+      },
+      {
+        "itemName": "Fin_Niveau1"
       }
     ]
   },
@@ -41295,6 +40762,22 @@
       ]
     }
   ],
+  "eventsFunctionsExtensionsFolderStructure": {
+    "folderName": "__ROOT",
+    "children": [
+      {
+        "folderName": "Custom"
+      },
+      {
+        "folderName": "GDevelop Store",
+        "children": [
+          {
+            "itemName": "PanelSpriteButton"
+          }
+        ]
+      }
+    ]
+  },
   "externalLayouts": [],
   "externalLayoutsFolderStructure": {
     "folderName": "__ROOT"
