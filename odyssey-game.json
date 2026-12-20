@@ -513,7 +513,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_1.png",
+        "file": "assets/personnages/marche_droite_1.png",
         "kind": "image",
         "metadata": "",
         "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_1.png",
@@ -521,7 +521,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_2.png",
+        "file": "assets/personnages/marche_droite_2.png",
         "kind": "image",
         "metadata": "",
         "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_2.png",
@@ -529,7 +529,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_3.png",
+        "file": "assets/personnages/marche_droite_3.png",
         "kind": "image",
         "metadata": "",
         "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_3.png",
@@ -537,7 +537,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_4.png",
+        "file": "assets/personnages/marche_droite_4.png",
         "kind": "image",
         "metadata": "",
         "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_4.png",
@@ -545,7 +545,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_5.png",
+        "file": "assets/personnages/marche_droite_5.png",
         "kind": "image",
         "metadata": "",
         "name": "../5eme_annee/assets-projetBennai/Behind_the_Door_Niveau1_Pack (2)/Behind_the_Door_Niveau1_Pack/assets/01_Poupee/marche_droite_5.png",
@@ -553,7 +553,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_6.png",
+        "file": "assets/personnages/marche_droite_6.png",
         "kind": "image",
         "metadata": "",
         "name": "marche_droite_6.png",
@@ -561,7 +561,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_7.png",
+        "file": "assets/personnages/marche_droite_7.png",
         "kind": "image",
         "metadata": "",
         "name": "marche_droite_7.png",
@@ -569,7 +569,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_droite_8.png",
+        "file": "assets/personnages/marche_droite_8.png",
         "kind": "image",
         "metadata": "",
         "name": "marche_droite_8.png",
@@ -577,7 +577,7 @@
         "userAdded": false
       },
       {
-        "file": "idle_face.png",
+        "file": "assets/personnages/idle_face.png",
         "kind": "image",
         "metadata": "",
         "name": "idle_face.png",
@@ -585,7 +585,7 @@
         "userAdded": false
       },
       {
-        "file": "idle_dos.png",
+        "file": "assets/personnages/idle_dos.png",
         "kind": "image",
         "metadata": "",
         "name": "idle_dos.png",
@@ -593,7 +593,7 @@
         "userAdded": false
       },
       {
-        "file": "idle_dos_2.png",
+        "file": "assets/personnages/idle_dos_2.png",
         "kind": "image",
         "metadata": "",
         "name": "idle_dos_2.png",
@@ -601,7 +601,7 @@
         "userAdded": false
       },
       {
-        "file": "idle_face2.png",
+        "file": "assets/personnages/idle_face2.png",
         "kind": "image",
         "metadata": "",
         "name": "idle_face2.png",
@@ -609,7 +609,7 @@
         "userAdded": false
       },
       {
-        "file": "marche_face_2.png",
+        "file": "assets/personnages/marche_face_2.png",
         "kind": "image",
         "metadata": "",
         "name": "marche_face_2.png",
@@ -617,7 +617,7 @@
         "userAdded": false
       },
       {
-        "file": "peur_1.png",
+        "file": "assets/personnages/peur_1.png",
         "kind": "image",
         "metadata": "",
         "name": "peur_1.png",
@@ -625,7 +625,7 @@
         "userAdded": false
       },
       {
-        "file": "peur_2.png",
+        "file": "assets/personnages/peur_2.png",
         "kind": "image",
         "metadata": "",
         "name": "peur_2.png",
@@ -633,7 +633,7 @@
         "userAdded": false
       },
       {
-        "file": "Niveau1_manoir_fond_complet_1280x720.png",
+        "file": "assets/backgrounds/Niveau1_manoir_fond_complet_1280x720.png",
         "kind": "image",
         "metadata": "",
         "name": "Niveau1_manoir_fond_complet_1280x720.png",
@@ -641,7 +641,7 @@
         "userAdded": false
       },
       {
-        "file": "Sol_parquet_64.png",
+        "file": "assets/decor/Sol_parquet_64.png",
         "kind": "image",
         "metadata": "",
         "name": "Sol_parquet_64.png",
@@ -649,7 +649,7 @@
         "userAdded": false
       },
       {
-        "file": "Papier_64.png",
+        "file": "assets/objets/Papier_64.png",
         "kind": "image",
         "metadata": "",
         "name": "Papier_64.png",
@@ -657,7 +657,7 @@
         "userAdded": false
       },
       {
-        "file": "Lambris_64x30.png",
+        "file": "assets/decor/Lambris_64x30.png",
         "kind": "image",
         "metadata": "",
         "name": "Lambris_64x30.png",
@@ -665,7 +665,7 @@
         "userAdded": false
       },
       {
-        "file": "Bibliotheque.png",
+        "file": "assets/decor/Bibliotheque.png",
         "kind": "image",
         "metadata": "",
         "name": "Bibliotheque.png",
@@ -673,7 +673,7 @@
         "userAdded": false
       },
       {
-        "file": "Table_chevet.png",
+        "file": "assets/decor/Table_chevet.png",
         "kind": "image",
         "metadata": "",
         "name": "Table_chevet.png",
@@ -681,7 +681,7 @@
         "userAdded": false
       },
       {
-        "file": "Tapis_salon.png",
+        "file": "assets/decor/Tapis_salon.png",
         "kind": "image",
         "metadata": "",
         "name": "Tapis_salon.png",
@@ -689,7 +689,7 @@
         "userAdded": false
       },
       {
-        "file": "Globe.png",
+        "file": "assets/decor/Globe.png",
         "kind": "image",
         "metadata": "",
         "name": "Globe.png",
@@ -697,7 +697,7 @@
         "userAdded": false
       },
       {
-        "file": "Table_chevet2.png",
+        "file": "assets/decor/Table_chevet2.png",
         "kind": "image",
         "metadata": "",
         "name": "Table_chevet2.png",
@@ -705,7 +705,7 @@
         "userAdded": false
       },
       {
-        "file": "Bougie.png",
+        "file": "assets/decor/Bougie.png",
         "kind": "image",
         "metadata": "",
         "name": "Bougie.png",
@@ -713,7 +713,7 @@
         "userAdded": false
       },
       {
-        "file": "Fauteuil_profil_droite.png",
+        "file": "assets/decor/Fauteuil_profil_droite.png",
         "kind": "image",
         "metadata": "",
         "name": "Fauteuil_profil_droite.png",
@@ -721,7 +721,7 @@
         "userAdded": false
       },
       {
-        "file": "Fauteuil_face.png",
+        "file": "assets/decor/Fauteuil_face.png",
         "kind": "image",
         "metadata": "",
         "name": "Fauteuil_face.png",
@@ -729,7 +729,7 @@
         "userAdded": false
       },
       {
-        "file": "Plante_01.png",
+        "file": "assets/decor/Plante_01.png",
         "kind": "image",
         "metadata": "",
         "name": "Plante_01.png",
@@ -737,7 +737,7 @@
         "userAdded": false
       },
       {
-        "file": "Plante_02.png",
+        "file": "assets/decor/Plante_02.png",
         "kind": "image",
         "metadata": "",
         "name": "Plante_02.png",
@@ -745,7 +745,7 @@
         "userAdded": false
       },
       {
-        "file": "Horloge_grand_pere.png",
+        "file": "assets/decor/Horloge_grand_pere.png",
         "kind": "image",
         "metadata": "",
         "name": "Horloge_grand_pere.png",
@@ -753,7 +753,7 @@
         "userAdded": false
       },
       {
-        "file": "Escalier_marches_rouges.png",
+        "file": "assets/decor/Escalier_marches_rouges.png",
         "kind": "image",
         "metadata": "",
         "name": "Escalier_marches_rouges.png",
@@ -761,7 +761,7 @@
         "userAdded": false
       },
       {
-        "file": "Chandelier.png",
+        "file": "assets/decor/Chandelier.png",
         "kind": "image",
         "metadata": "",
         "name": "Chandelier.png",
@@ -769,7 +769,7 @@
         "userAdded": false
       },
       {
-        "file": "Escalier_rampe.png",
+        "file": "assets/decor/Escalier_rampe.png",
         "kind": "image",
         "metadata": "",
         "name": "Escalier_rampe.png",
@@ -777,7 +777,7 @@
         "userAdded": false
       },
       {
-        "file": "Tapis_chambre.png",
+        "file": "assets/decor/Tapis_chambre.png",
         "kind": "image",
         "metadata": "",
         "name": "Tapis_chambre.png",
@@ -785,7 +785,7 @@
         "userAdded": false
       },
       {
-        "file": "Lit_baldaquin.png",
+        "file": "assets/decor/Lit_baldaquin.png",
         "kind": "image",
         "metadata": "",
         "name": "Lit_baldaquin.png",
@@ -793,7 +793,7 @@
         "userAdded": false
       },
       {
-        "file": "Lampe_chevet.png",
+        "file": "assets/decor/Lampe_chevet.png",
         "kind": "image",
         "metadata": "",
         "name": "Lampe_chevet.png",
@@ -801,7 +801,7 @@
         "userAdded": false
       },
       {
-        "file": "Armoire.png",
+        "file": "assets/decor/Armoire.png",
         "kind": "image",
         "metadata": "",
         "name": "Armoire.png",
@@ -809,7 +809,7 @@
         "userAdded": false
       },
       {
-        "file": "Fenetre_rideaux_lune.png",
+        "file": "assets/decor/Fenetre_rideaux_lune.png",
         "kind": "image",
         "metadata": "",
         "name": "Fenetre_rideaux_lune.png",
@@ -817,7 +817,7 @@
         "userAdded": false
       },
       {
-        "file": "Tapis_couloir.png",
+        "file": "assets/decor/Tapis_couloir.png",
         "kind": "image",
         "metadata": "",
         "name": "Tapis_couloir.png",
@@ -825,7 +825,7 @@
         "userAdded": false
       },
       {
-        "file": "Cadre.png",
+        "file": "assets/decor/Cadre.png",
         "kind": "image",
         "metadata": "",
         "name": "Cadre.png",
@@ -833,7 +833,7 @@
         "userAdded": false
       },
       {
-        "file": "Cheminee.png",
+        "file": "assets/decor/Cheminee.png",
         "kind": "image",
         "metadata": "",
         "name": "Cheminee.png",
@@ -841,7 +841,7 @@
         "userAdded": false
       },
       {
-        "file": "Feu_cheminee_1.png",
+        "file": "assets/decor/Feu_cheminee_1.png",
         "kind": "image",
         "metadata": "",
         "name": "Feu_cheminee_1.png",
@@ -849,7 +849,7 @@
         "userAdded": false
       },
       {
-        "file": "Feu_cheminee_2.png",
+        "file": "assets/decor/Feu_cheminee_2.png",
         "kind": "image",
         "metadata": "",
         "name": "Feu_cheminee_2.png",
@@ -857,7 +857,7 @@
         "userAdded": false
       },
       {
-        "file": "Feu_cheminee_3.png",
+        "file": "assets/decor/Feu_cheminee_3.png",
         "kind": "image",
         "metadata": "",
         "name": "Feu_cheminee_3.png",
@@ -865,7 +865,7 @@
         "userAdded": false
       },
       {
-        "file": "Drap_meuble.png",
+        "file": "assets/decor/Drap_meuble.png",
         "kind": "image",
         "metadata": "",
         "name": "Drap_meuble.png",
@@ -873,7 +873,7 @@
         "userAdded": false
       },
       {
-        "file": "Table_basse_tasse.png",
+        "file": "assets/decor/Table_basse_tasse.png",
         "kind": "image",
         "metadata": "",
         "name": "Table_basse_tasse.png",
@@ -881,7 +881,7 @@
         "userAdded": false
       },
       {
-        "file": "Coffre_long.png",
+        "file": "assets/decor/Coffre_long.png",
         "kind": "image",
         "metadata": "",
         "name": "Coffre_long.png",
@@ -889,7 +889,7 @@
         "userAdded": false
       },
       {
-        "file": "Tapis_hall_vertical.png",
+        "file": "assets/decor/Tapis_hall_vertical.png",
         "kind": "image",
         "metadata": "",
         "name": "Tapis_hall_vertical.png",
@@ -897,7 +897,7 @@
         "userAdded": false
       },
       {
-        "file": "Tableau_sorciere.png",
+        "file": "assets/decor/Tableau_sorciere.png",
         "kind": "image",
         "metadata": "",
         "name": "Tableau_sorciere.png",
@@ -905,7 +905,7 @@
         "userAdded": false
       },
       {
-        "file": "Plaques_enigme_3.png",
+        "file": "assets/objets/Plaques_enigme_3.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaques_enigme_3.png",
@@ -913,7 +913,7 @@
         "userAdded": false
       },
       {
-        "file": "Buste_piedestal.png",
+        "file": "assets/decor/Buste_piedestal.png",
         "kind": "image",
         "metadata": "",
         "name": "Buste_piedestal.png",
@@ -921,7 +921,7 @@
         "userAdded": false
       },
       {
-        "file": "Tapis_hall_vertical2.png",
+        "file": "assets/decor/Tapis_hall_vertical2.png",
         "kind": "image",
         "metadata": "",
         "name": "Tapis_hall_vertical2.png",
@@ -929,7 +929,7 @@
         "userAdded": false
       },
       {
-        "file": "Pierre_unie.png",
+        "file": "assets/decor/Pierre_unie.png",
         "kind": "image",
         "metadata": "",
         "name": "Pierre_unie.png",
@@ -937,7 +937,7 @@
         "userAdded": false
       },
       {
-        "file": "Livre_ancien_01.png",
+        "file": "assets/objets/Livre_ancien_01.png",
         "kind": "image",
         "metadata": "",
         "name": "Livre_ancien_01.png",
@@ -945,7 +945,7 @@
         "userAdded": false
       },
       {
-        "file": "Montre.png",
+        "file": "assets/objets/Montre.png",
         "kind": "image",
         "metadata": "",
         "name": "Montre.png",
@@ -953,7 +953,7 @@
         "userAdded": false
       },
       {
-        "file": "Coffre.png",
+        "file": "assets/decor/Coffre.png",
         "kind": "image",
         "metadata": "",
         "name": "Coffre.png",
@@ -961,7 +961,7 @@
         "userAdded": false
       },
       {
-        "file": "Coffre_ouvert.png",
+        "file": "assets/decor/Coffre_ouvert.png",
         "kind": "image",
         "metadata": "",
         "name": "Coffre_ouvert.png",
@@ -969,7 +969,7 @@
         "userAdded": false
       },
       {
-        "file": "Porte_couloir_verrouillee.png",
+        "file": "assets/decor/Porte_couloir_verrouillee.png",
         "kind": "image",
         "metadata": "",
         "name": "Porte_couloir_verrouillee.png",
@@ -977,7 +977,7 @@
         "userAdded": false
       },
       {
-        "file": "Porte_couloir_ouverte.png",
+        "file": "assets/decor/Porte_couloir_ouverte.png",
         "kind": "image",
         "metadata": "",
         "name": "Porte_couloir_ouverte.png",
@@ -985,7 +985,7 @@
         "userAdded": false
       },
       {
-        "file": "Petite_creature.png",
+        "file": "assets/personnages/Petite_creature.png",
         "kind": "image",
         "metadata": "",
         "name": "Petite_creature.png",
@@ -993,7 +993,7 @@
         "userAdded": false
       },
       {
-        "file": "Pilule.png",
+        "file": "assets/objets/Pilule.png",
         "kind": "image",
         "metadata": "",
         "name": "Pilule.png",
@@ -1001,7 +1001,7 @@
         "userAdded": false
       },
       {
-        "file": "Avatar_poupee.png",
+        "file": "assets/interface/Avatar_poupee.png",
         "kind": "image",
         "metadata": "",
         "name": "Avatar_poupee.png",
@@ -1009,7 +1009,7 @@
         "userAdded": false
       },
       {
-        "file": "Coeur_plein.png",
+        "file": "assets/interface/Coeur_plein_2.png",
         "kind": "image",
         "metadata": "",
         "name": "Coeur_plein.png",
@@ -1017,7 +1017,7 @@
         "userAdded": false
       },
       {
-        "file": "Icone_horloge.png",
+        "file": "assets/interface/Icone_horloge.png",
         "kind": "image",
         "metadata": "",
         "name": "Icone_horloge.png",
@@ -1025,7 +1025,7 @@
         "userAdded": false
       },
       {
-        "file": "Icone_etoile.png",
+        "file": "assets/interface/Icone_etoile.png",
         "kind": "image",
         "metadata": "",
         "name": "Icone_etoile.png",
@@ -1033,7 +1033,7 @@
         "userAdded": false
       },
       {
-        "file": "Boite_controles.png",
+        "file": "assets/interface/Boite_controles.png",
         "kind": "image",
         "metadata": "",
         "name": "Boite_controles.png",
@@ -1041,7 +1041,7 @@
         "userAdded": false
       },
       {
-        "file": "Torche_murale_1.png",
+        "file": "assets/decor/Torche_murale_1.png",
         "kind": "image",
         "metadata": "",
         "name": "Torche_murale_1.png",
@@ -1049,7 +1049,7 @@
         "userAdded": false
       },
       {
-        "file": "Torche_murale_2.png",
+        "file": "assets/decor/Torche_murale_2.png",
         "kind": "image",
         "metadata": "",
         "name": "Torche_murale_2.png",
@@ -1057,7 +1057,7 @@
         "userAdded": false
       },
       {
-        "file": "Torche_murale_3.png",
+        "file": "assets/decor/Torche_murale_3.png",
         "kind": "image",
         "metadata": "",
         "name": "Torche_murale_3.png",
@@ -1065,7 +1065,7 @@
         "userAdded": false
       },
       {
-        "file": "Citrouille_maudite_eveillee.png",
+        "file": "assets/personnages/Citrouille_maudite_eveillee.png",
         "kind": "image",
         "metadata": "",
         "name": "Citrouille_maudite_eveillee.png",
@@ -1073,7 +1073,7 @@
         "userAdded": false
       },
       {
-        "file": "Citrouille_maudite_endormie.png",
+        "file": "assets/personnages/Citrouille_maudite_endormie.png",
         "kind": "image",
         "metadata": "",
         "name": "Citrouille_maudite_endormie.png",
@@ -1504,7 +1504,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite.png",
+        "file": "assets/decor/NewSprite.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\",\"localFilePath\":\"assets/NewSprite.png\"}",
         "name": "NewSprite",
@@ -1576,7 +1576,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/NewSprite3.png",
+        "file": "assets/decor/NewSprite3.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
         "name": "NewSprite3",
@@ -1584,7 +1584,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Lueur_violette.png",
+        "file": "assets/ecran_intro/Lueur_violette.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Lueur_violette.png",
@@ -1592,7 +1592,7 @@
         "userAdded": false
       },
       {
-        "file": "Porte_ornementee.png",
+        "file": "assets/decor/Porte_ornementee.png",
         "kind": "image",
         "metadata": "",
         "name": "Porte_ornementee.png",
@@ -1600,7 +1600,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Fond_titre2.png",
+        "file": "assets/ecran_titre/Fond_titre2.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Fond_titre2.png",
@@ -1608,7 +1608,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Titre_logo2.png",
+        "file": "assets/ecran_titre/Titre_logo2.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Titre_logo2.png",
@@ -1616,7 +1616,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Brume.png",
+        "file": "assets/ecran_titre/Brume.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Brume.png",
@@ -1624,7 +1624,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Ornement_cle.png",
+        "file": "assets/ecran_titre/Ornement_cle.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Ornement_cle.png",
@@ -1632,7 +1632,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Btn_Jouer.png",
+        "file": "assets/ecran_titre/Btn_Jouer.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Btn_Jouer.png",
@@ -1640,7 +1640,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Btn_Jouer_hover.png",
+        "file": "assets/ecran_titre/Btn_Jouer_hover.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Btn_Jouer_hover.png",
@@ -1648,7 +1648,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Btn_Options.png",
+        "file": "assets/ecran_titre/Btn_Options.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Btn_Options.png",
@@ -1656,7 +1656,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Btn_Options_hover.png",
+        "file": "assets/ecran_titre/Btn_Options_hover.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Btn_Options_hover.png",
@@ -1664,7 +1664,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Btn_Quitter.png",
+        "file": "assets/ecran_titre/Btn_Quitter.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Btn_Quitter.png",
@@ -1672,7 +1672,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/12_Titre_v2/Btn_Quitter_hover.png",
+        "file": "assets/ecran_titre/Btn_Quitter_hover.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/12_Titre_v2/Btn_Quitter_hover.png",
@@ -1680,7 +1680,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Panneau_tuto.png",
+        "file": "assets/ecran_intro/Panneau_tuto.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Panneau_tuto.png",
@@ -1688,7 +1688,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Touches_fleches_L.png",
+        "file": "assets/ecran_intro/Touches_fleches_L.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Touches_fleches_L.png",
@@ -1696,7 +1696,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Touche_E_L.png",
+        "file": "assets/ecran_intro/Touche_E_L.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Touche_E_L.png",
@@ -1704,7 +1704,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Touche_ESPACE_L.png",
+        "file": "assets/ecran_intro/Touche_ESPACE_L.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Touche_ESPACE_L.png",
@@ -1726,7 +1726,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Intro_hall/Hall_intro_fond_1280x720.png",
+        "file": "assets/intro_hall/Hall_intro_fond_1280x720.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Intro_hall/Hall_intro_fond_1280x720.png",
@@ -1734,7 +1734,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Intro_hall/dort.png",
+        "file": "assets/intro_hall/dort.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Intro_hall/dort.png",
@@ -1742,7 +1742,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Intro_hall/reveil.png",
+        "file": "assets/intro_hall/reveil.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Intro_hall/reveil.png",
@@ -1750,7 +1750,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Intro_hall/idle_face.png",
+        "file": "assets/intro_hall/idle_face.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Intro_hall/idle_face.png",
@@ -1758,7 +1758,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Vignette_sombre.png",
+        "file": "assets/ecran_intro/Vignette_sombre.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Vignette_sombre.png",
@@ -1766,7 +1766,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Boite_dialogue.png",
+        "file": "assets/ecran_intro/Boite_dialogue.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Boite_dialogue.png",
@@ -1774,7 +1774,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Avatar_dialogue.png",
+        "file": "assets/ecran_intro/Avatar_dialogue.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Avatar_dialogue.png",
@@ -1782,7 +1782,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Tag_nom.png",
+        "file": "assets/ecran_intro/Tag_nom.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Tag_nom.png",
@@ -1790,7 +1790,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/10_Intro/Fleche_suite.png",
+        "file": "assets/ecran_intro/Fleche_suite.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/10_Intro/Fleche_suite.png",
@@ -1798,7 +1798,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Intro_hall/idle_face_propre.png",
+        "file": "assets/intro_hall/idle_face_propre.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Intro_hall/idle_face_propre.png",
@@ -1820,7 +1820,7 @@
         "userAdded": false
       },
       {
-        "file": "assets/Intro_hall/Ombre_poupee.png",
+        "file": "assets/intro_hall/Ombre_poupee.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/Intro_hall/Ombre_poupee.png",
@@ -1828,7 +1828,7 @@
         "userAdded": false
       },
       {
-        "file": "Fantome_01.png",
+        "file": "assets/personnages/Fantome_01.png",
         "kind": "image",
         "metadata": "",
         "name": "Fantome_01.png",
@@ -1836,7 +1836,7 @@
         "userAdded": false
       },
       {
-        "file": "Fantome_niveau1.png",
+        "file": "assets/personnages/Fantome_niveau1.png",
         "kind": "image",
         "metadata": "",
         "name": "Fantome_niveau1.png",
@@ -1844,7 +1844,7 @@
         "userAdded": true
       },
       {
-        "file": "Fondu_noir.png",
+        "file": "assets/lumieres/Fondu_noir.png",
         "kind": "image",
         "metadata": "",
         "name": "Fondu_noir.png",
@@ -1852,7 +1852,7 @@
         "userAdded": true
       },
       {
-        "file": "Plaque_Bougie.png",
+        "file": "assets/objets/Plaque_Bougie.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaque_Bougie.png",
@@ -1860,7 +1860,7 @@
         "userAdded": true
       },
       {
-        "file": "Plaque_Bougie_on.png",
+        "file": "assets/objets/Plaque_Bougie_on.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaque_Bougie_on.png",
@@ -1868,7 +1868,7 @@
         "userAdded": true
       },
       {
-        "file": "Plaque_Lune.png",
+        "file": "assets/objets/Plaque_Lune.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaque_Lune.png",
@@ -1876,7 +1876,7 @@
         "userAdded": true
       },
       {
-        "file": "Plaque_Lune_on.png",
+        "file": "assets/objets/Plaque_Lune_on.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaque_Lune_on.png",
@@ -1884,7 +1884,7 @@
         "userAdded": true
       },
       {
-        "file": "Plaque_Corbeau.png",
+        "file": "assets/objets/Plaque_Corbeau.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaque_Corbeau.png",
@@ -1892,7 +1892,7 @@
         "userAdded": true
       },
       {
-        "file": "Plaque_Corbeau_on.png",
+        "file": "assets/objets/Plaque_Corbeau_on.png",
         "kind": "image",
         "metadata": "",
         "name": "Plaque_Corbeau_on.png",
@@ -1900,7 +1900,7 @@
         "userAdded": true
       },
       {
-        "file": "Indice_enigme.png",
+        "file": "assets/objets/Indice_enigme.png",
         "kind": "image",
         "metadata": "",
         "name": "Indice_enigme.png",
@@ -1908,7 +1908,7 @@
         "userAdded": true
       },
       {
-        "file": "Obscurite.png",
+        "file": "assets/lumieres/Obscurite.png",
         "kind": "image",
         "metadata": "",
         "name": "Obscurite.png",
@@ -1916,7 +1916,7 @@
         "userAdded": true
       },
       {
-        "file": "Halo_lanterne.png",
+        "file": "assets/lumieres/Halo_lanterne.png",
         "kind": "image",
         "metadata": "",
         "name": "Halo_lanterne.png",
@@ -1924,7 +1924,7 @@
         "userAdded": true
       },
       {
-        "file": "Coeurs_3.png",
+        "file": "assets/interface/Coeurs_3.png",
         "kind": "image",
         "metadata": "",
         "name": "Coeurs_3.png",
@@ -1932,7 +1932,7 @@
         "userAdded": true
       },
       {
-        "file": "Coeurs_2.png",
+        "file": "assets/interface/Coeurs_2.png",
         "kind": "image",
         "metadata": "",
         "name": "Coeurs_2.png",
@@ -1940,7 +1940,7 @@
         "userAdded": true
       },
       {
-        "file": "Coeurs_1.png",
+        "file": "assets/interface/Coeurs_1.png",
         "kind": "image",
         "metadata": "",
         "name": "Coeurs_1.png",
@@ -1948,7 +1948,7 @@
         "userAdded": true
       },
       {
-        "file": "Coeurs_0.png",
+        "file": "assets/interface/Coeurs_0.png",
         "kind": "image",
         "metadata": "",
         "name": "Coeurs_0.png",
@@ -1956,7 +1956,7 @@
         "userAdded": true
       },
       {
-        "file": "Barre_lanterne_fond.png",
+        "file": "assets/interface/Barre_lanterne_fond.png",
         "kind": "image",
         "metadata": "",
         "name": "Barre_lanterne_fond.png",
@@ -1964,7 +1964,7 @@
         "userAdded": true
       },
       {
-        "file": "Barre_lanterne_remplissage.png",
+        "file": "assets/interface/Barre_lanterne_remplissage.png",
         "kind": "image",
         "metadata": "",
         "name": "Barre_lanterne_remplissage.png",
@@ -1972,7 +1972,7 @@
         "userAdded": true
       },
       {
-        "file": "Icone_cle_hud.png",
+        "file": "assets/interface/Icone_cle_hud.png",
         "kind": "image",
         "metadata": "",
         "name": "Icone_cle_hud.png",
@@ -1980,7 +1980,7 @@
         "userAdded": true
       },
       {
-        "file": "Flash_rouge.png",
+        "file": "assets/lumieres/Flash_rouge.png",
         "kind": "image",
         "metadata": "",
         "name": "Flash_rouge.png",
@@ -1988,7 +1988,7 @@
         "userAdded": true
       },
       {
-        "file": "songs/coffre_ouvre.mp3",
+        "file": "assets/sons/coffre_ouvre.mp3",
         "kind": "audio",
         "metadata": "",
         "name": "songs/coffre_ouvre.mp3",
@@ -1998,7 +1998,7 @@
         "userAdded": false
       },
       {
-        "file": "songs/door.wav",
+        "file": "assets/sons/door.wav",
         "kind": "audio",
         "metadata": "",
         "name": "songs/door.wav",
@@ -2008,7 +2008,7 @@
         "userAdded": false
       },
       {
-        "file": "songs/175944__litruv__ghost-whispers.wav",
+        "file": "assets/sons/175944__litruv__ghost-whispers.wav",
         "kind": "audio",
         "metadata": "",
         "name": "songs/175944__litruv__ghost-whispers.wav",
@@ -2018,7 +2018,7 @@
         "userAdded": false
       },
       {
-        "file": "songs/piano.wav",
+        "file": "assets/sons/piano.wav",
         "kind": "audio",
         "metadata": "",
         "name": "songs/piano.wav",
@@ -2028,7 +2028,7 @@
         "userAdded": false
       },
       {
-        "file": "songs/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+        "file": "assets/sons/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
         "kind": "audio",
         "metadata": "",
         "name": "songs/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
@@ -2038,7 +2038,7 @@
         "userAdded": false
       },
       {
-        "file": "Ico_pause.png",
+        "file": "assets/interface/Ico_pause.png",
         "kind": "image",
         "metadata": "",
         "name": "Ico_pause.png",
@@ -2046,7 +2046,7 @@
         "userAdded": true
       },
       {
-        "file": "Ico_parametres.png",
+        "file": "assets/interface/Ico_parametres.png",
         "kind": "image",
         "metadata": "",
         "name": "Ico_parametres.png",
@@ -2054,7 +2054,7 @@
         "userAdded": true
       },
       {
-        "file": "Ico_son_on.png",
+        "file": "assets/interface/Ico_son_on.png",
         "kind": "image",
         "metadata": "",
         "name": "Ico_son_on.png",
@@ -2062,7 +2062,7 @@
         "userAdded": true
       },
       {
-        "file": "Ico_son_off.png",
+        "file": "assets/interface/Ico_son_off.png",
         "kind": "image",
         "metadata": "",
         "name": "Ico_son_off.png",
@@ -2070,7 +2070,7 @@
         "userAdded": true
       },
       {
-        "file": "Panneau_menu.png",
+        "file": "assets/interface/Panneau_menu.png",
         "kind": "image",
         "metadata": "",
         "name": "Panneau_menu.png",
@@ -2078,7 +2078,7 @@
         "userAdded": true
       },
       {
-        "file": "Key_E.png",
+        "file": "assets/interface/Key_E.png",
         "kind": "image",
         "metadata": "",
         "name": "Key_E.png",
@@ -2086,7 +2086,7 @@
         "userAdded": true
       },
       {
-        "file": "Key_Echap.png",
+        "file": "assets/interface/Key_Echap.png",
         "kind": "image",
         "metadata": "",
         "name": "Key_Echap.png",
@@ -2094,7 +2094,7 @@
         "userAdded": true
       },
       {
-        "file": "Key_Espace.png",
+        "file": "assets/interface/Key_Espace.png",
         "kind": "image",
         "metadata": "",
         "name": "Key_Espace.png",
@@ -2102,7 +2102,7 @@
         "userAdded": true
       },
       {
-        "file": "Key_Fleches.png",
+        "file": "assets/interface/Key_Fleches.png",
         "kind": "image",
         "metadata": "",
         "name": "Key_Fleches.png",
@@ -2110,7 +2110,7 @@
         "userAdded": true
       },
       {
-        "file": "Seg_on.png",
+        "file": "assets/interface/Seg_on.png",
         "kind": "image",
         "metadata": "",
         "name": "Seg_on.png",
@@ -2118,7 +2118,7 @@
         "userAdded": true
       },
       {
-        "file": "Seg_off.png",
+        "file": "assets/interface/Seg_off.png",
         "kind": "image",
         "metadata": "",
         "name": "Seg_off.png",
