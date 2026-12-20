@@ -2382,6 +2382,16 @@
         "name": "enigme_voile.png",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "assets/sons/pleurs_intro.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "pleurs_intro.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
       }
     ]
   },
@@ -47129,85 +47139,26 @@
                 "=",
                 "\"Je dois chercher ma propriétaire...\" + NewLine() + \"Elle est sûrement quelque part dans ce manoir.\""
               ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
+            },
             {
               "type": {
-                "value": "CompareTimer"
+                "value": "PlaySoundCanal"
               },
               "parameters": [
                 "",
-                "\"t\"",
-                ">=",
-                "2"
+                "pleurs_intro.mp3",
+                "2",
+                "yes",
+                "15",
+                "1"
               ]
             },
             {
               "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::Name"
+                "value": "Hide"
               },
               "parameters": [
-                "Poupee_intro",
-                "Animation",
-                "=",
-                "\"Dort\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetName"
-              },
-              "parameters": [
-                "Poupee_intro",
-                "Animation",
-                "=",
-                "\"Reveil\""
-              ]
-            }
-          ]
-        },
-        {
-          "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "CompareTimer"
-              },
-              "parameters": [
-                "",
-                "\"t\"",
-                ">=",
-                "3.5"
-              ]
-            },
-            {
-              "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::Name"
-              },
-              "parameters": [
-                "Poupee_intro",
-                "Animation",
-                "=",
-                "\"Reveil\""
-              ]
-            }
-          ],
-          "actions": [
-            {
-              "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetName"
-              },
-              "parameters": [
-                "Poupee_intro",
-                "Animation",
-                "=",
-                "\"Idle\""
+                "Txt_zzz"
               ]
             }
           ]
@@ -47264,19 +47215,6 @@
               "parameters": [
                 "",
                 "\"ecr\""
-              ]
-            },
-            {
-              "type": {
-                "value": "PlaySoundCanal"
-              },
-              "parameters": [
-                "",
-                "voix_intro.mp3",
-                "1",
-                "no",
-                "100",
-                "1"
               ]
             }
           ]
@@ -47367,6 +47305,15 @@
           "actions": [
             {
               "type": {
+                "value": "StopSoundCanal"
+              },
+              "parameters": [
+                "",
+                "2"
+              ]
+            },
+            {
+              "type": {
                 "value": "Scene"
               },
               "parameters": [
@@ -47391,6 +47338,15 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "StopSoundCanal"
+              },
+              "parameters": [
+                "",
+                "2"
+              ]
+            },
             {
               "type": {
                 "value": "StopSoundCanal"
