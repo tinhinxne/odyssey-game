@@ -2124,6 +2124,72 @@
         "name": "Seg_off.png",
         "smoothed": true,
         "userAdded": true
+      },
+      {
+        "file": "assets/sons/voix_intro.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "voix_intro.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_trait.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_trait.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_ours.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_ours.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_fleche.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_fleche.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_haut.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_haut.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_bas.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_bas.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_piste.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_piste.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/interface/aide_curseur.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "aide_curseur.png",
+        "smoothed": true,
+        "userAdded": true
       }
     ]
   },
@@ -2311,8 +2377,228 @@
         "gameEditorMode": "instances-editor",
         "editorMode": "2d-editor"
       },
-      "objectsGroups": [],
-      "variables": [],
+      "objectsGroups": [
+        {
+          "name": "AideItems",
+          "objects": [
+            {
+              "name": "AideTxt01"
+            },
+            {
+              "name": "AideImg01"
+            },
+            {
+              "name": "AideImg02"
+            },
+            {
+              "name": "AideTxt02"
+            },
+            {
+              "name": "AideImg03"
+            },
+            {
+              "name": "AideTxt03"
+            },
+            {
+              "name": "AideImg04"
+            },
+            {
+              "name": "AideTxt04"
+            },
+            {
+              "name": "AideImg05"
+            },
+            {
+              "name": "AideImg06"
+            },
+            {
+              "name": "AideTxt05"
+            },
+            {
+              "name": "AideImg07"
+            },
+            {
+              "name": "AideImg08"
+            },
+            {
+              "name": "AideTxt06"
+            },
+            {
+              "name": "AideImg09"
+            },
+            {
+              "name": "AideImg10"
+            },
+            {
+              "name": "AideTxt07"
+            },
+            {
+              "name": "AideTxt08"
+            },
+            {
+              "name": "AideTxt09"
+            },
+            {
+              "name": "AideImg11"
+            },
+            {
+              "name": "AideImg12"
+            },
+            {
+              "name": "AideTxt10"
+            },
+            {
+              "name": "AideTxt11"
+            },
+            {
+              "name": "AideImg13"
+            },
+            {
+              "name": "AideTxt12"
+            },
+            {
+              "name": "AideTxt13"
+            },
+            {
+              "name": "AideImg14"
+            },
+            {
+              "name": "AideTxt14"
+            },
+            {
+              "name": "AideTxt15"
+            },
+            {
+              "name": "AideImg15"
+            },
+            {
+              "name": "AideTxt16"
+            },
+            {
+              "name": "AideTxt17"
+            },
+            {
+              "name": "AideTxt18"
+            },
+            {
+              "name": "AideImg16"
+            },
+            {
+              "name": "AideImg17"
+            },
+            {
+              "name": "AideTxt19"
+            },
+            {
+              "name": "AideTxt20"
+            },
+            {
+              "name": "AideImg18"
+            },
+            {
+              "name": "AideTxt21"
+            },
+            {
+              "name": "AideTxt22"
+            },
+            {
+              "name": "AideTxt23"
+            },
+            {
+              "name": "AideImg19"
+            },
+            {
+              "name": "AideImg20"
+            },
+            {
+              "name": "AideTxt24"
+            },
+            {
+              "name": "AideTxt25"
+            },
+            {
+              "name": "AideImg21"
+            },
+            {
+              "name": "AideImg22"
+            },
+            {
+              "name": "AideTxt26"
+            },
+            {
+              "name": "AideTxt27"
+            },
+            {
+              "name": "AideTxt28"
+            },
+            {
+              "name": "AideImg23"
+            },
+            {
+              "name": "AideImg24"
+            },
+            {
+              "name": "AideTxt29"
+            },
+            {
+              "name": "AideTxt30"
+            },
+            {
+              "name": "AideTxt31"
+            },
+            {
+              "name": "AideImg25"
+            },
+            {
+              "name": "AideImg26"
+            },
+            {
+              "name": "AideTxt32"
+            },
+            {
+              "name": "AideTxt33"
+            },
+            {
+              "name": "AideImg27"
+            },
+            {
+              "name": "AideTxt34"
+            },
+            {
+              "name": "AideTxt35"
+            },
+            {
+              "name": "AideImg28"
+            },
+            {
+              "name": "AideTxt36"
+            },
+            {
+              "name": "AideTxt37"
+            },
+            {
+              "name": "AideTxt38"
+            }
+          ]
+        }
+      ],
+      "variables": [
+        {
+          "name": "AideScroll",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "AideCible",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "AideMax",
+          "type": "number",
+          "value": 1544
+        }
+      ],
       "instances": [
         {
           "angle": 0,
@@ -2526,22 +2812,6 @@
         {
           "angle": 0,
           "customSize": true,
-          "depth": 0,
-          "height": 370,
-          "layer": "Aide",
-          "name": "AideTexte",
-          "persistentUuid": "a82836f7-7b7f-4b73-8c72-5f8722a1a6d6",
-          "width": 900,
-          "x": 190,
-          "y": 120,
-          "zOrder": 20,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
           "depth": 64,
           "height": 64,
           "keepRatio": true,
@@ -2698,6 +2968,1126 @@
           "x": 1216,
           "y": 16,
           "zOrder": 50,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 34,
+          "layer": "Aide",
+          "name": "AideTxt01",
+          "persistentUuid": "926ffa2d-b123-42ea-893a-0797ed527dbf",
+          "width": 885,
+          "x": 190,
+          "y": 140,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 4,
+          "layer": "Aide",
+          "name": "AideImg01",
+          "persistentUuid": "d400d39a-6b15-46ce-96bd-477fc7a6df53",
+          "width": 885,
+          "x": 190,
+          "y": 178,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 70,
+          "layer": "Aide",
+          "name": "AideImg02",
+          "persistentUuid": "6aa30e58-60bf-4497-a366-5151bcbbd693",
+          "width": 54,
+          "x": 312,
+          "y": 201,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 21,
+          "layer": "Aide",
+          "name": "AideTxt02",
+          "persistentUuid": "13afa6f0-52cc-4ef0-9181-e91fd5e5ad16",
+          "width": 94,
+          "x": 292,
+          "y": 280,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 58,
+          "layer": "Aide",
+          "name": "AideImg03",
+          "persistentUuid": "09cb979e-27b7-4b82-b7c9-d65c72835dc5",
+          "width": 76,
+          "x": 388,
+          "y": 207,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 21,
+          "layer": "Aide",
+          "name": "AideTxt03",
+          "persistentUuid": "e85be1af-17a0-4207-a1ed-ad33fc867b91",
+          "width": 116,
+          "x": 368,
+          "y": 280,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 70,
+          "layer": "Aide",
+          "name": "AideImg04",
+          "persistentUuid": "7f8937a4-fe9e-49c3-80c8-40bae02d21b8",
+          "width": 54,
+          "x": 486,
+          "y": 201,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 21,
+          "layer": "Aide",
+          "name": "AideTxt04",
+          "persistentUuid": "01d5244b-3624-488d-8be8-4ba82e5ccbac",
+          "width": 94,
+          "x": 466,
+          "y": 280,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "Aide",
+          "name": "AideImg05",
+          "persistentUuid": "bc389d5e-1ce8-40c6-b0fb-c269092d788e",
+          "width": 40,
+          "x": 562,
+          "y": 222,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 64,
+          "layer": "Aide",
+          "name": "AideImg06",
+          "persistentUuid": "a9b0b4be-abd2-48ef-8260-c0e69ae48ac7",
+          "width": 71,
+          "x": 624,
+          "y": 204,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 21,
+          "layer": "Aide",
+          "name": "AideTxt05",
+          "persistentUuid": "e9b6d11d-954e-4d90-89bd-8ad2bc22a8d8",
+          "width": 111,
+          "x": 604,
+          "y": 280,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "Aide",
+          "name": "AideImg07",
+          "persistentUuid": "4f2e2f0c-fd9f-4a84-9ba9-31996b39e34e",
+          "width": 40,
+          "x": 717,
+          "y": 222,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "layer": "Aide",
+          "name": "AideImg08",
+          "persistentUuid": "efff1459-4a06-42b0-bc24-bc4bc5d3724a",
+          "width": 48,
+          "x": 779,
+          "y": 212,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 21,
+          "layer": "Aide",
+          "name": "AideTxt06",
+          "persistentUuid": "9a625d0e-45ae-4a53-bf73-82497b031e53",
+          "width": 88,
+          "x": 759,
+          "y": 280,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 28,
+          "layer": "Aide",
+          "name": "AideImg09",
+          "persistentUuid": "27452535-acef-4810-a1c9-1ef2fc45a771",
+          "width": 40,
+          "x": 849,
+          "y": 222,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 70,
+          "layer": "Aide",
+          "name": "AideImg10",
+          "persistentUuid": "761f27c5-be2d-48ad-b9a4-38cb9cc129cf",
+          "width": 42,
+          "x": 911,
+          "y": 201,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 21,
+          "layer": "Aide",
+          "name": "AideTxt07",
+          "persistentUuid": "fdbb9f06-0abe-4599-8300-6e9b5a9000f4",
+          "width": 82,
+          "x": 891,
+          "y": 280,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 55,
+          "layer": "Aide",
+          "name": "AideTxt08",
+          "persistentUuid": "47b40a39-1890-4bfe-b62f-559340181df7",
+          "width": 885,
+          "x": 190,
+          "y": 316,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 34,
+          "layer": "Aide",
+          "name": "AideTxt09",
+          "persistentUuid": "721bf17b-a96b-4f51-8b18-328422eb4519",
+          "width": 885,
+          "x": 190,
+          "y": 399,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 4,
+          "layer": "Aide",
+          "name": "AideImg11",
+          "persistentUuid": "917c68ce-4f3a-452a-a35a-95addd6a9823",
+          "width": 885,
+          "x": 190,
+          "y": 437,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 70,
+          "layer": "Aide",
+          "name": "AideImg12",
+          "persistentUuid": "b8928a38-7adb-4ab4-97d5-b92fca9fbcda",
+          "width": 106,
+          "x": 222,
+          "y": 457,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt10",
+          "persistentUuid": "c0c0607b-ec75-49df-96b3-929736046433",
+          "width": 685,
+          "x": 390,
+          "y": 462,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 26,
+          "layer": "Aide",
+          "name": "AideTxt11",
+          "persistentUuid": "7dfd53b4-665c-4fd7-b0cc-2a854f7d4770",
+          "width": 685,
+          "x": 390,
+          "y": 495,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "layer": "Aide",
+          "name": "AideImg13",
+          "persistentUuid": "65974889-8998-4b9e-aa30-1b0340bc2907",
+          "width": 48,
+          "x": 251,
+          "y": 561,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt12",
+          "persistentUuid": "aebf1e3f-7f74-4bfb-8b67-27738bbd89f8",
+          "width": 685,
+          "x": 390,
+          "y": 543,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 52,
+          "layer": "Aide",
+          "name": "AideTxt13",
+          "persistentUuid": "64211da4-d280-4b62-9131-11611d5ced4f",
+          "width": 685,
+          "x": 390,
+          "y": 576,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "layer": "Aide",
+          "name": "AideImg14",
+          "persistentUuid": "906761fb-e9be-44a2-98cf-56c47acb7d35",
+          "width": 120,
+          "x": 215,
+          "y": 649,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt14",
+          "persistentUuid": "89eef746-5c61-4696-a521-5375315ff888",
+          "width": 685,
+          "x": 390,
+          "y": 644,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 26,
+          "layer": "Aide",
+          "name": "AideTxt15",
+          "persistentUuid": "20e3f86d-e359-40f7-b1e0-01292e36ecc4",
+          "width": 685,
+          "x": 390,
+          "y": 677,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "layer": "Aide",
+          "name": "AideImg15",
+          "persistentUuid": "c292b320-5a33-4b16-b7b3-71f0f450abea",
+          "width": 83,
+          "x": 234,
+          "y": 724,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt16",
+          "persistentUuid": "56991f74-78ae-4447-a462-ac31f0d5043a",
+          "width": 685,
+          "x": 390,
+          "y": 719,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 26,
+          "layer": "Aide",
+          "name": "AideTxt17",
+          "persistentUuid": "386b854e-ed98-44be-acd6-f7370de01f98",
+          "width": 685,
+          "x": 390,
+          "y": 752,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 34,
+          "layer": "Aide",
+          "name": "AideTxt18",
+          "persistentUuid": "f3f6b106-8ade-44d1-b9ac-8480f18a8fff",
+          "width": 885,
+          "x": 190,
+          "y": 806,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 4,
+          "layer": "Aide",
+          "name": "AideImg16",
+          "persistentUuid": "3f273198-bda1-48a9-976e-704f9fd76f6c",
+          "width": 885,
+          "x": 190,
+          "y": 844,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 112,
+          "layer": "Aide",
+          "name": "AideImg17",
+          "persistentUuid": "7e5246df-c654-48bb-bcae-d9cfd55cf4cc",
+          "width": 86,
+          "x": 232,
+          "y": 864,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt19",
+          "persistentUuid": "306611fc-b100-4ee9-9db3-f5f3413017a2",
+          "width": 685,
+          "x": 390,
+          "y": 877,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 52,
+          "layer": "Aide",
+          "name": "AideTxt20",
+          "persistentUuid": "af36fdea-4952-4daf-bc78-39b7bb1bc659",
+          "width": 685,
+          "x": 390,
+          "y": 910,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 32,
+          "layer": "Aide",
+          "name": "AideImg18",
+          "persistentUuid": "658820ce-f181-4b6d-b7a9-6cf64e3c3e2c",
+          "width": 108,
+          "x": 221,
+          "y": 1031,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt21",
+          "persistentUuid": "b36c414e-2527-40fb-bcf1-7544c066aab1",
+          "width": 685,
+          "x": 390,
+          "y": 992,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 78,
+          "layer": "Aide",
+          "name": "AideTxt22",
+          "persistentUuid": "8e63de78-81ae-41d1-b63b-c410a3cca7ee",
+          "width": 685,
+          "x": 390,
+          "y": 1025,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 34,
+          "layer": "Aide",
+          "name": "AideTxt23",
+          "persistentUuid": "70f2e6b8-c769-4394-bf12-6fe46b877d51",
+          "width": 885,
+          "x": 190,
+          "y": 1131,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 4,
+          "layer": "Aide",
+          "name": "AideImg19",
+          "persistentUuid": "353345f3-cc83-4551-a4ef-6d23b9151713",
+          "width": 885,
+          "x": 190,
+          "y": 1169,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 130,
+          "layer": "Aide",
+          "name": "AideImg20",
+          "persistentUuid": "4549620b-de6e-4528-b9e6-082d75cfe2fe",
+          "width": 130,
+          "x": 210,
+          "y": 1189,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt24",
+          "persistentUuid": "02966ce9-4a1c-49c9-a976-51392f476fa1",
+          "width": 685,
+          "x": 390,
+          "y": 1211,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 52,
+          "layer": "Aide",
+          "name": "AideTxt25",
+          "persistentUuid": "ef2ee3d1-603e-45c8-8d56-d1f1ebf0927c",
+          "width": 685,
+          "x": 390,
+          "y": 1244,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 22,
+          "layer": "Aide",
+          "name": "AideImg21",
+          "persistentUuid": "c0110cde-d8c6-4f04-b0d2-e9a715a1fbf3",
+          "width": 170,
+          "x": 190,
+          "y": 1366,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 14,
+          "layer": "Aide",
+          "name": "AideImg22",
+          "persistentUuid": "5ee9d005-7eca-4995-9eba-b40f3cba9e75",
+          "width": 112,
+          "x": 195,
+          "y": 1370,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt26",
+          "persistentUuid": "71ff8a7a-c82d-4d5a-a268-ca7d33e12cdb",
+          "width": 685,
+          "x": 390,
+          "y": 1335,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 52,
+          "layer": "Aide",
+          "name": "AideTxt27",
+          "persistentUuid": "46403367-c712-472b-99c7-09ae6852d2da",
+          "width": 685,
+          "x": 390,
+          "y": 1368,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 34,
+          "layer": "Aide",
+          "name": "AideTxt28",
+          "persistentUuid": "59e04afa-a88e-4fc4-8978-623a0ff17927",
+          "width": 885,
+          "x": 190,
+          "y": 1448,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 4,
+          "layer": "Aide",
+          "name": "AideImg23",
+          "persistentUuid": "46230516-02c8-4d70-8d70-1c6b97d41023",
+          "width": 885,
+          "x": 190,
+          "y": 1486,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 118,
+          "layer": "Aide",
+          "name": "AideImg24",
+          "persistentUuid": "91650fd7-edc6-4c36-a126-893b0fb923d4",
+          "width": 72,
+          "x": 239,
+          "y": 1506,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt29",
+          "persistentUuid": "550c0960-47ae-48da-9bdc-6660b54f0d62",
+          "width": 685,
+          "x": 390,
+          "y": 1509,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 78,
+          "layer": "Aide",
+          "name": "AideTxt30",
+          "persistentUuid": "198ea27a-853b-4ac9-baa6-2bb46cdc4b81",
+          "width": 685,
+          "x": 390,
+          "y": 1542,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 34,
+          "layer": "Aide",
+          "name": "AideTxt31",
+          "persistentUuid": "3e46abf5-8934-4d19-90e4-600aa4976ff9",
+          "width": 885,
+          "x": 190,
+          "y": 1652,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 4,
+          "layer": "Aide",
+          "name": "AideImg25",
+          "persistentUuid": "b527241b-dab6-4e5a-a453-abf887edbf46",
+          "width": 885,
+          "x": 190,
+          "y": 1690,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 44,
+          "layer": "Aide",
+          "name": "AideImg26",
+          "persistentUuid": "3ae5f57f-5abc-4f86-bd99-24d63ecad309",
+          "width": 44,
+          "x": 253,
+          "y": 1717,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt32",
+          "persistentUuid": "03331e62-6eee-4ef8-84d5-bdad5c39d357",
+          "width": 685,
+          "x": 390,
+          "y": 1710,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 26,
+          "layer": "Aide",
+          "name": "AideTxt33",
+          "persistentUuid": "e8b4e7cb-f8b6-4f7c-aa97-9e48889af679",
+          "width": 685,
+          "x": 390,
+          "y": 1743,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "layer": "Aide",
+          "name": "AideImg27",
+          "persistentUuid": "3484a416-a8b6-4e51-98bf-c56207f3b09a",
+          "width": 48,
+          "x": 251,
+          "y": 1790,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt34",
+          "persistentUuid": "40d2cb92-de01-4607-9e84-dcdac4ad37fa",
+          "width": 685,
+          "x": 390,
+          "y": 1785,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 26,
+          "layer": "Aide",
+          "name": "AideTxt35",
+          "persistentUuid": "5e876df3-fc1d-4ed3-b44f-7322767b9ddc",
+          "width": 685,
+          "x": 390,
+          "y": 1818,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 48,
+          "layer": "Aide",
+          "name": "AideImg28",
+          "persistentUuid": "f345a477-524b-4fe6-972b-b9686857c62b",
+          "width": 48,
+          "x": 251,
+          "y": 1878,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt36",
+          "persistentUuid": "d3ac96c0-eca4-485e-8250-afa853ba87b7",
+          "width": 685,
+          "x": 390,
+          "y": 1860,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 52,
+          "layer": "Aide",
+          "name": "AideTxt37",
+          "persistentUuid": "ed4fbb1f-7d5f-43a0-b1d6-abc9a9f842e5",
+          "width": 685,
+          "x": 390,
+          "y": 1893,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 29,
+          "layer": "Aide",
+          "name": "AideTxt38",
+          "persistentUuid": "56ae120e-6f0f-4324-8c46-f32146afe016",
+          "width": 885,
+          "x": 190,
+          "y": 1975,
+          "zOrder": 25,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 340,
+          "layer": "Aide",
+          "name": "AidePiste",
+          "persistentUuid": "f1d4c2df-e559-46be-87d4-1090c1c180a5",
+          "width": 10,
+          "x": 1107,
+          "y": 130,
+          "zOrder": 24,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 60,
+          "layer": "Aide",
+          "name": "AideCurseur",
+          "persistentUuid": "42f5f30c-5b40-47d1-90e8-9d8112b4272e",
+          "width": 10,
+          "x": 1107,
+          "y": 130,
+          "zOrder": 26,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 24,
+          "layer": "Aide",
+          "name": "AideHaut",
+          "persistentUuid": "8ed537b5-ae45-4d26-a235-57364cd3bc30",
+          "width": 32,
+          "x": 1096,
+          "y": 100,
+          "zOrder": 26,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 0,
+          "height": 24,
+          "layer": "Aide",
+          "name": "AideBas",
+          "persistentUuid": "f74535c2-e759-4ec5-bd09-5de5cc07b9e5",
+          "width": 32,
+          "x": 1096,
+          "y": 476,
+          "zOrder": 26,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -3004,7 +4394,7 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Un manoir hante. Une poupee. Une seule porte de sortie.",
+          "string": "Un manoir hanté. Une poupée. Une seule porte de sortie.",
           "font": "PixelifySans.ttf",
           "textAlignment": "center",
           "characterSize": 20,
@@ -3027,7 +4417,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Un manoir hante. Une poupee. Une seule porte de sortie.",
+            "text": "Un manoir hanté. Une poupée. Une seule porte de sortie.",
             "font": "PixelifySans.ttf",
             "textAlignment": "center",
             "verticalTextAlignment": "top",
@@ -3078,50 +4468,6 @@
             "characterSize": 14,
             "lineHeight": 0,
             "color": "169;140;208"
-          }
-        },
-        {
-          "assetStoreId": "",
-          "bold": false,
-          "italic": false,
-          "name": "AideTexte",
-          "persistentUuid": "519a9f9e-072a-41b0-95eb-01f226b183f2",
-          "smoothed": true,
-          "type": "TextObject::Text",
-          "underlined": false,
-          "variables": [],
-          "effects": [],
-          "behaviors": [],
-          "string": "• Trouve les 3 objets cachés : le livre, l’ours et la montre.\n\n• Ouvre le coffre pour prendre la clé, puis la porte avant la fin du chrono (3:00).\n\n• Le fantôme te poursuit : chaque contact te retire 1 cœur sur 3. Allume la lanterne pour le faire fuir, ou cache-toi dans une armoire.\n\n• Touches : flèches pour marcher, E pour ramasser / ouvrir / se cacher, Espace pour la lanterne, Échap pour la pause.\n\n• Score : +100 par objet trouvé, +300 pour le coffre.",
-          "font": "CantoraOne-Regular.ttf",
-          "textAlignment": "left",
-          "characterSize": 22,
-          "color": {
-            "b": 255,
-            "g": 255,
-            "r": 255
-          },
-          "content": {
-            "bold": false,
-            "isOutlineEnabled": false,
-            "isShadowEnabled": false,
-            "italic": false,
-            "outlineColor": "255;255;255",
-            "outlineThickness": 2,
-            "shadowAngle": 90,
-            "shadowBlurRadius": 2,
-            "shadowColor": "0;0;0",
-            "shadowDistance": 4,
-            "shadowOpacity": 127,
-            "smoothed": true,
-            "underlined": false,
-            "text": "• Trouve les 3 objets cachés : le livre, l’ours et la montre.\n\n• Ouvre le coffre pour prendre la clé, puis la porte avant la fin du chrono (3:00).\n\n• Le fantôme te poursuit : chaque contact te retire 1 cœur sur 3. Allume la lanterne pour le faire fuir, ou cache-toi dans une armoire.\n\n• Touches : flèches pour marcher, E pour ramasser / ouvrir / se cacher, Espace pour la lanterne, Échap pour la pause.\n\n• Score : +100 par objet trouvé, +300 pour le coffre.",
-            "font": "CantoraOne-Regular.ttf",
-            "textAlignment": "left",
-            "verticalTextAlignment": "bottom",
-            "characterSize": 22,
-            "lineHeight": 0,
-            "color": "255;255;255"
           }
         },
         {
@@ -4126,6 +5472,4046 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt01",
+          "persistentUuid": "070a4eeb-878b-407a-9d9e-6ffe38d20365",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 140
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 140
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "OBJECTIF",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "OBJECTIF",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg01",
+          "persistentUuid": "caa524d5-ab1d-4f7c-a8ad-20bdeddada55",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 178
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 140
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_trait.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg02",
+          "persistentUuid": "63c35552-35d0-4fa9-9a9d-666f0bb40396",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 201
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Livre_ancien_01.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt02",
+          "persistentUuid": "445df31b-4350-4952-bd98-3c02a103b4ab",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 280
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Livre",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "r": 169,
+            "g": 140,
+            "b": 208
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Livre",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "169;140;208"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg03",
+          "persistentUuid": "068015eb-4319-4841-83e7-2d6c6369e88b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 207
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_ours.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt03",
+          "persistentUuid": "9434b9d3-200f-46af-b177-ed77a5a61b00",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 280
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Ours",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "r": 169,
+            "g": 140,
+            "b": 208
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Ours",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "169;140;208"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg04",
+          "persistentUuid": "1458a0a5-620f-4dbc-a51c-e4424e17e344",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 201
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Montre.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt04",
+          "persistentUuid": "887e127e-e75e-44ab-b44f-00214dfce49f",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 280
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Montre",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "r": 169,
+            "g": 140,
+            "b": 208
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Montre",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "169;140;208"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg05",
+          "persistentUuid": "6472d01e-bd3c-4764-8eea-da5dbc1c2b85",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 222
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_fleche.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg06",
+          "persistentUuid": "5089de5c-013e-4467-bcbc-e5dd0342bf97",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 204
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Coffre.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt05",
+          "persistentUuid": "f5cb0980-8a84-4180-ac5f-6d2381511685",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 280
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Coffre",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "r": 169,
+            "g": 140,
+            "b": 208
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Coffre",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "169;140;208"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg07",
+          "persistentUuid": "291f89de-2151-47aa-b709-8997552b2449",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 222
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_fleche.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg08",
+          "persistentUuid": "2475d75f-5c7b-400b-991f-14b5bbe68855",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 212
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Icone_cle_hud.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt06",
+          "persistentUuid": "31ffb62a-4620-4700-9196-5070e0af852e",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 280
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Clé",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "r": 169,
+            "g": 140,
+            "b": 208
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Clé",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "169;140;208"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg09",
+          "persistentUuid": "a4fc5c64-9370-4c7a-bc2d-66948daa71b0",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 222
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_fleche.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg10",
+          "persistentUuid": "d1882ac7-aec2-4a92-b8a7-9f6900376ee8",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 201
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Porte_couloir_verrouillee.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt07",
+          "persistentUuid": "c680298f-fb47-4adf-87b7-0c43a4672a3c",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 280
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 198
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 102
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Porte",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 16,
+          "color": {
+            "r": 169,
+            "g": 140,
+            "b": 208
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Porte",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 16,
+            "lineHeight": 0,
+            "color": "169;140;208"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt08",
+          "persistentUuid": "d5f4baa2-0cc4-4426-a163-324945bfdb62",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 316
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 316
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 55
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Trouve les 3 objets cachés dans le manoir, ouvre le coffre pour prendre la clé, puis franchis la porte avant la fin du chrono (3:00).",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 21,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Trouve les 3 objets cachés dans le manoir, ouvre le coffre pour prendre la clé, puis franchis la porte avant la fin du chrono (3:00).",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 21,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt09",
+          "persistentUuid": "8969fcf3-b6de-40cc-a610-60a72b6e103f",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 399
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 399
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "COMMANDES",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "COMMANDES",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg11",
+          "persistentUuid": "9ac12aa6-f8a6-42e4-abc1-6539bdd0292d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 437
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 399
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_trait.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg12",
+          "persistentUuid": "ecaf5f60-5364-486d-8ef3-7e974da4ec5d",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 457
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 457
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 70
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Key_Fleches.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt10",
+          "persistentUuid": "654de7f1-9bf5-4da5-81bc-6eab8a45db64",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 462
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 457
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 70
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Se déplacer",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Se déplacer",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt11",
+          "persistentUuid": "90e61c1d-fb33-426c-be54-acc5b4f3d9fd",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 495
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 457
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 70
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Marche dans la direction de la flèche.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Marche dans la direction de la flèche.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg13",
+          "persistentUuid": "c017f1fa-c3a7-4396-a70d-6a6b03cff85f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 561
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 543
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Key_E.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt12",
+          "persistentUuid": "560454af-bb59-4491-af0e-3195460d2293",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 543
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 543
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Interagir",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Interagir",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt13",
+          "persistentUuid": "568717b8-a11f-4a73-ab4d-e088271d84cd",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 576
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 543
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Ramasse un objet, ouvre le coffre ou la porte, cache-toi dans une armoire (et réappuie sur E pour en sortir).",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Ramasse un objet, ouvre le coffre ou la porte, cache-toi dans une armoire (et réappuie sur E pour en sortir).",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg14",
+          "persistentUuid": "a8a28a51-e85c-4046-b6b3-81120b04c4ba",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 649
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 644
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Key_Espace.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt14",
+          "persistentUuid": "3117e2af-50db-452d-92e6-9b6b6d4a16cc",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 644
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 644
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Lanterne",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Lanterne",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt15",
+          "persistentUuid": "1751fd1b-c80d-43da-a48a-4e31c49dda1c",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 677
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 644
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Maintiens la touche pour l’allumer, relâche pour l’éteindre.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Maintiens la touche pour l’allumer, relâche pour l’éteindre.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg15",
+          "persistentUuid": "6d550058-8ef5-447c-8de7-366415a06de3",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 724
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 719
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Key_Echap.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt16",
+          "persistentUuid": "2c9ff692-2f09-4d03-940a-8bdeed8bcd89",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 719
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 719
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Pause",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Pause",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt17",
+          "persistentUuid": "2a0aee71-433e-4a3a-9814-646e8d9f718c",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 752
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 719
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Ouvre le menu pause.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Ouvre le menu pause.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt18",
+          "persistentUuid": "1fc237f5-4e55-448c-a908-7b1b98030fb5",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 806
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 806
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "LE FANTÔME",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "LE FANTÔME",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg16",
+          "persistentUuid": "fbbb3540-4c52-4693-8ef4-955be0b73ac1",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 844
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 806
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_trait.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg17",
+          "persistentUuid": "59f129be-44c8-4e38-be90-2850f05b7169",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 864
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 864
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 112
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fantome_niveau1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt19",
+          "persistentUuid": "e729c552-6eee-40b2-a1d5-41749d7a14e7",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 877
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 864
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 112
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Il rôde dans le hall",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Il rôde dans le hall",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt20",
+          "persistentUuid": "e028a85a-ab90-4aac-a7fb-6c58a11c9d2d",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 910
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 864
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 112
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Il patrouille de gauche à droite. Dès que tu t’approches trop près, sans lanterne et sans cachette, il se met à te poursuivre !",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Il patrouille de gauche à droite. Dès que tu t’approches trop près, sans lanterne et sans cachette, il se met à te poursuivre !",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg18",
+          "persistentUuid": "43d92f70-e9ea-470f-8084-dd4c84e9f247",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1031
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 992
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 111
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Coeurs_3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt21",
+          "persistentUuid": "d6b16648-5bef-4321-8d6b-625c9d7d0173",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 992
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 992
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 111
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Tu as 3 cœurs",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Tu as 3 cœurs",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt22",
+          "persistentUuid": "aef9332a-8ce1-4db4-9868-a8945bcbf54b",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1025
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 992
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 111
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Chaque contact te fait perdre un cœur. Plus aucun cœur : c’est le Game Over. Après un contact, tu clignotes pendant 2,5 secondes : tu es protégée, profites-en pour fuir !",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Chaque contact te fait perdre un cœur. Plus aucun cœur : c’est le Game Over. Après un contact, tu clignotes pendant 2,5 secondes : tu es protégée, profites-en pour fuir !",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt23",
+          "persistentUuid": "abb471ee-6b68-4009-b5af-1c9f695d71f3",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1131
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1131
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "LA LANTERNE",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "LA LANTERNE",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg19",
+          "persistentUuid": "db9c0457-bf48-4c66-85c3-ca3c340ed92b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1169
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1131
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_trait.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg20",
+          "persistentUuid": "aba1f04c-8a82-4ace-9f93-fa4b53a45221",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1189
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1189
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 130
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Halo_lanterne.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt24",
+          "persistentUuid": "0f37121b-2c3b-4117-a06d-cbdf51ecca03",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1211
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1189
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 130
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Elle repousse le fantôme",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Elle repousse le fantôme",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt25",
+          "persistentUuid": "9aac0c17-d03c-47db-9ae4-e27bbd32048e",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1244
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1189
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 130
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Allume-la quand il est près de toi : il recule. Elle éclaire aussi la pièce, très sombre sans elle.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Allume-la quand il est près de toi : il recule. Elle éclaire aussi la pièce, très sombre sans elle.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg21",
+          "persistentUuid": "83e15a1f-725c-4be5-bdeb-789f7ce5db51",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1366
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1335
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Barre_lanterne_fond.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg22",
+          "persistentUuid": "d5b5f12c-6921-4ce3-b788-382cf33b242b",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1370
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1335
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Barre_lanterne_remplissage.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt26",
+          "persistentUuid": "796ec357-e691-431a-ab78-43ef468d08a0",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1335
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1335
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Attention à l’énergie",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Attention à l’énergie",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt27",
+          "persistentUuid": "89b24a5d-c70d-400a-ac26-7d53a5072f5b",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1368
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1335
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "La barre se vide en 10 secondes environ d’utilisation, puis se recharge toute seule (20 secondes) quand la lanterne est éteinte. Allume-la par petites touches !",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "La barre se vide en 10 secondes environ d’utilisation, puis se recharge toute seule (20 secondes) quand la lanterne est éteinte. Allume-la par petites touches !",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt28",
+          "persistentUuid": "2d0ffdf6-28a2-49b2-ad2e-3ce41cd96ed7",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1448
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1448
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "SE CACHER",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "SE CACHER",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg23",
+          "persistentUuid": "be9fda45-91dc-4d15-9da1-b34b12f20df0",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1486
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1448
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_trait.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg24",
+          "persistentUuid": "7b11e531-cfca-46fa-b91f-b58459765d9f",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1506
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1506
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 118
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Armoire.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt29",
+          "persistentUuid": "cbe3d546-c96e-4ab8-8782-92e1ba643bc5",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1509
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1506
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 118
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Une armoire, un drap",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Une armoire, un drap",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt30",
+          "persistentUuid": "8cb0bcec-7b56-45e0-93b3-5a00725efbfb",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1542
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1506
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 118
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Colle-toi à une armoire ou à un meuble couvert d’un drap et appuie sur E : tu deviens transparente et le fantôme perd ta trace. Mais tu ne peux plus bouger ! Appuie de nouveau sur E pour sortir.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Colle-toi à une armoire ou à un meuble couvert d’un drap et appuie sur E : tu deviens transparente et le fantôme perd ta trace. Mais tu ne peux plus bouger ! Appuie de nouveau sur E pour sortir.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt31",
+          "persistentUuid": "f11722a7-e67c-475b-ab8c-a321fe2d5954",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1652
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1652
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "SCORE ET TEMPS",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 26,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "SCORE ET TEMPS",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 26,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg25",
+          "persistentUuid": "d2dda267-812d-4198-b4c1-6099521ca2c8",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1690
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1652
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 44
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_trait.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg26",
+          "persistentUuid": "05f8e53a-64a2-47a3-a3e9-05c32900f514",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1717
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1710
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Icone_etoile.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt32",
+          "persistentUuid": "26a98d2b-30ef-43b7-bc3d-c870f3afc314",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1710
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1710
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Score",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Score",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt33",
+          "persistentUuid": "b191892b-9536-4c6d-8f83-20fd74389171",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1743
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1710
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "+100 par objet trouvé et +300 en ouvrant le coffre : jusqu’à 600 points au Niveau 1.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "+100 par objet trouvé et +300 en ouvrant le coffre : jusqu’à 600 points au Niveau 1.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg27",
+          "persistentUuid": "f418bfae-5f06-428f-833d-4a0e5d6b4e53",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1790
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1785
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Icone_horloge.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt34",
+          "persistentUuid": "2aad5ea8-30a6-4a7a-aada-8d10421f71c2",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1785
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1785
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Chrono",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Chrono",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt35",
+          "persistentUuid": "c2b7dd18-2d73-4a20-8b09-e1a89fbcb2b6",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1818
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1785
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 59
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Tu as 3 minutes (3:00) pour t’échapper. À zéro, c’est perdu !",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Tu as 3 minutes (3:00) pour t’échapper. À zéro, c’est perdu !",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideImg28",
+          "persistentUuid": "01232d3c-3cdd-479e-9a78-39e429dc35ef",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1878
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1860
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Icone_cle_hud.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt36",
+          "persistentUuid": "d0efbe72-8370-45ef-9d07-9925ebc25c3e",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1860
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1860
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Astuce",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Astuce",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt37",
+          "persistentUuid": "1b385bcf-3a46-4e9e-b5d3-d575f5591f5d",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1893
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1860
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 85
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Lis le message d’indice affiché à l’écran : il te dit toujours quelle est la prochaine étape.",
+          "font": "CantoraOne-Regular.ttf",
+          "textAlignment": "left",
+          "characterSize": 20,
+          "color": {
+            "r": 236,
+            "g": 227,
+            "b": 250
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Lis le message d’indice affiché à l’écran : il te dit toujours quelle est la prochaine étape.",
+            "font": "CantoraOne-Regular.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "236;227;250"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "AideTxt38",
+          "persistentUuid": "3474bae6-3621-4320-a961-f0ed890e6940",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [
+            {
+              "name": "baseY",
+              "type": "number",
+              "value": 1975
+            },
+            {
+              "name": "rowTop",
+              "type": "number",
+              "value": 1975
+            },
+            {
+              "name": "rowH",
+              "type": "number",
+              "value": 29
+            }
+          ],
+          "effects": [],
+          "behaviors": [],
+          "string": "Bonne chance… et ne te retourne pas.",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "center",
+          "characterSize": 22,
+          "color": {
+            "r": 216,
+            "g": 180,
+            "b": 254
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Bonne chance… et ne te retourne pas.",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 22,
+            "lineHeight": 0,
+            "color": "216;180;254"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AidePiste",
+          "persistentUuid": "891c13db-2699-4cb6-bf4b-7e3e600e8753",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_piste.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideCurseur",
+          "persistentUuid": "818f37b4-2f23-4172-b4ec-5249c0498d58",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_curseur.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideHaut",
+          "persistentUuid": "d874de12-9891-4c0c-855d-3c86b5830710",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_haut.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "AideBas",
+          "persistentUuid": "199afb36-9047-4301-ab6c-9dd1347835eb",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "aide_bas.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -4154,9 +9540,6 @@
           },
           {
             "objectName": "Controles"
-          },
-          {
-            "objectName": "AideTexte"
           },
           {
             "objectName": "AidePanneau"
@@ -4193,6 +9576,216 @@
           },
           {
             "objectName": "IcSon"
+          },
+          {
+            "objectName": "AideTxt01"
+          },
+          {
+            "objectName": "AideImg01"
+          },
+          {
+            "objectName": "AideImg02"
+          },
+          {
+            "objectName": "AideTxt02"
+          },
+          {
+            "objectName": "AideImg03"
+          },
+          {
+            "objectName": "AideTxt03"
+          },
+          {
+            "objectName": "AideImg04"
+          },
+          {
+            "objectName": "AideTxt04"
+          },
+          {
+            "objectName": "AideImg05"
+          },
+          {
+            "objectName": "AideImg06"
+          },
+          {
+            "objectName": "AideTxt05"
+          },
+          {
+            "objectName": "AideImg07"
+          },
+          {
+            "objectName": "AideImg08"
+          },
+          {
+            "objectName": "AideTxt06"
+          },
+          {
+            "objectName": "AideImg09"
+          },
+          {
+            "objectName": "AideImg10"
+          },
+          {
+            "objectName": "AideTxt07"
+          },
+          {
+            "objectName": "AideTxt08"
+          },
+          {
+            "objectName": "AideTxt09"
+          },
+          {
+            "objectName": "AideImg11"
+          },
+          {
+            "objectName": "AideImg12"
+          },
+          {
+            "objectName": "AideTxt10"
+          },
+          {
+            "objectName": "AideTxt11"
+          },
+          {
+            "objectName": "AideImg13"
+          },
+          {
+            "objectName": "AideTxt12"
+          },
+          {
+            "objectName": "AideTxt13"
+          },
+          {
+            "objectName": "AideImg14"
+          },
+          {
+            "objectName": "AideTxt14"
+          },
+          {
+            "objectName": "AideTxt15"
+          },
+          {
+            "objectName": "AideImg15"
+          },
+          {
+            "objectName": "AideTxt16"
+          },
+          {
+            "objectName": "AideTxt17"
+          },
+          {
+            "objectName": "AideTxt18"
+          },
+          {
+            "objectName": "AideImg16"
+          },
+          {
+            "objectName": "AideImg17"
+          },
+          {
+            "objectName": "AideTxt19"
+          },
+          {
+            "objectName": "AideTxt20"
+          },
+          {
+            "objectName": "AideImg18"
+          },
+          {
+            "objectName": "AideTxt21"
+          },
+          {
+            "objectName": "AideTxt22"
+          },
+          {
+            "objectName": "AideTxt23"
+          },
+          {
+            "objectName": "AideImg19"
+          },
+          {
+            "objectName": "AideImg20"
+          },
+          {
+            "objectName": "AideTxt24"
+          },
+          {
+            "objectName": "AideTxt25"
+          },
+          {
+            "objectName": "AideImg21"
+          },
+          {
+            "objectName": "AideImg22"
+          },
+          {
+            "objectName": "AideTxt26"
+          },
+          {
+            "objectName": "AideTxt27"
+          },
+          {
+            "objectName": "AideTxt28"
+          },
+          {
+            "objectName": "AideImg23"
+          },
+          {
+            "objectName": "AideImg24"
+          },
+          {
+            "objectName": "AideTxt29"
+          },
+          {
+            "objectName": "AideTxt30"
+          },
+          {
+            "objectName": "AideTxt31"
+          },
+          {
+            "objectName": "AideImg25"
+          },
+          {
+            "objectName": "AideImg26"
+          },
+          {
+            "objectName": "AideTxt32"
+          },
+          {
+            "objectName": "AideTxt33"
+          },
+          {
+            "objectName": "AideImg27"
+          },
+          {
+            "objectName": "AideTxt34"
+          },
+          {
+            "objectName": "AideTxt35"
+          },
+          {
+            "objectName": "AideImg28"
+          },
+          {
+            "objectName": "AideTxt36"
+          },
+          {
+            "objectName": "AideTxt37"
+          },
+          {
+            "objectName": "AideTxt38"
+          },
+          {
+            "objectName": "AidePiste"
+          },
+          {
+            "objectName": "AideCurseur"
+          },
+          {
+            "objectName": "AideHaut"
+          },
+          {
+            "objectName": "AideBas"
           }
         ]
       },
@@ -4255,6 +9848,16 @@
                 "",
                 "\"Left\""
               ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
             }
           ],
           "actions": [
@@ -4280,6 +9883,16 @@
               "parameters": [
                 "",
                 "\"Return\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
               ]
             }
           ],
@@ -4328,6 +9941,26 @@
               "parameters": [
                 "",
                 "\"Aide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideScroll",
+                "=",
+                "0"
               ]
             }
           ]
@@ -4549,6 +10182,399 @@
                 "",
                 "=",
                 "GlobalVariable(VolumeGlobal)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "PANNEAU « COMMENT JOUER » : contenu défilant. Tous les éléments sont dans le groupe AideItems ; AideCible = où l'on veut aller, AideScroll = position lissée, AideMax = défilement maximal. Chaque élément s'estompe en haut et en bas de la fenêtre (y 112 à 492)."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideScroll",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
+              },
+              "parameters": [
+                "AideCurseur",
+                "Resizable",
+                "=",
+                "max(36, 340*380/(Variable(AideMax)+380))"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Entrées : molette, flèches haut/bas, boutons ▲ ▼. Échap ferme l'aide."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "-",
+                "MouseWheelDelta()*0.8"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Down\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "+",
+                "380*TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Up\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "-",
+                "380*TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "AideBas",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "+",
+                "120"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "AideHaut",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "-",
+                "120"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "LayerVisible"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "KeyFromTextJustPressed"
+              },
+              "parameters": [
+                "",
+                "\"Escape\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "HideLayer"
+              },
+              "parameters": [
+                "",
+                "\"Aide\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Défilement lissé + position et transparence de chaque élément."
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideCible",
+                "=",
+                "max(0, min(Variable(AideMax), Variable(AideCible)))"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "AideScroll",
+                "=",
+                "Variable(AideScroll) + (Variable(AideCible) - Variable(AideScroll))*min(1, 14*TimeDelta())"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "AideItems",
+                "=",
+                "AideItems.Variable(baseY) - Variable(AideScroll)"
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "AideItems",
+                "Opacity",
+                "=",
+                "255*max(0, min(1, min(AideItems.Variable(rowTop) - Variable(AideScroll) - 112, 492 - (AideItems.Variable(rowTop) - Variable(AideScroll) + AideItems.Variable(rowH))) / 28))"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "AideCurseur",
+                "=",
+                "130 + (340 - AideCurseur.Height())*Variable(AideScroll)/max(1, Variable(AideMax))"
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "AideHaut",
+                "Opacity",
+                "=",
+                "if(Variable(AideCible) > 1, 255, 90)"
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "AideBas",
+                "Opacity",
+                "=",
+                "if(Variable(AideCible) < Variable(AideMax) - 1, 255, 90)"
               ]
             }
           ]
@@ -35147,6 +41173,19 @@
                 "",
                 "\"ecr\""
               ]
+            },
+            {
+              "type": {
+                "value": "PlaySoundCanal"
+              },
+              "parameters": [
+                "",
+                "voix_intro.mp3",
+                "1",
+                "no",
+                "100",
+                "1"
+              ]
             }
           ]
         },
@@ -35229,7 +41268,7 @@
                 "",
                 "\"t\"",
                 ">=",
-                "13"
+                "15"
               ]
             }
           ],
@@ -35260,6 +41299,15 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "StopSoundCanal"
+              },
+              "parameters": [
+                "",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "Scene"
