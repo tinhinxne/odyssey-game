@@ -2493,11 +2493,13 @@
     },
     {
       "name": "Variable3",
+      "persistentUuid": "6bd766a9-b8c7-4fc2-95fc-e0506d1b300f",
       "type": "number",
       "value": 0
     },
     {
       "name": "Variable4",
+      "persistentUuid": "5d375eba-d180-499c-82f4-8c3cece8df0a",
       "type": "number",
       "value": 0
     },
@@ -2527,6 +2529,7 @@
     },
     {
       "name": "ScoreFinal",
+      "persistentUuid": "805c77be-0371-4783-89d6-6511c55bcb80",
       "type": "number",
       "value": 0
     },
@@ -2547,6 +2550,11 @@
       "persistentUuid": "b335a4d1-9297-4e73-ab6d-8819f5468552",
       "type": "string",
       "value": "Niveau1_Hall"
+    },
+    {
+      "name": "NiveauActuel",
+      "type": "number",
+      "value": 1
     }
   ],
   "layouts": [
@@ -3147,11 +3155,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 44,
           "layer": "Aide",
           "name": "AideTitre",
           "persistentUuid": "0df4ee63-ded4-43da-b1b0-55399052f757",
           "width": 1000,
-          "height": 44,
           "x": 140,
           "y": 62,
           "zOrder": 30,
@@ -3162,11 +3170,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 48,
           "layer": "",
           "name": "IcSon",
           "persistentUuid": "bc490c5b-0f9d-471e-9f0f-4d0f7f0875b5",
           "width": 48,
-          "height": 48,
           "x": 1216,
           "y": 16,
           "zOrder": 50,
@@ -5577,9 +5585,9 @@
           "textAlignment": "center",
           "characterSize": 36,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -5708,9 +5716,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -5784,7 +5792,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -5841,7 +5850,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -5882,9 +5892,9 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "r": 169,
+            "b": 208,
             "g": 140,
-            "b": 208
+            "r": 169
           },
           "content": {
             "bold": false,
@@ -5958,7 +5968,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -5999,9 +6010,9 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "r": 169,
+            "b": 208,
             "g": 140,
-            "b": 208
+            "r": 169
           },
           "content": {
             "bold": false,
@@ -6075,7 +6086,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6116,9 +6128,9 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "r": 169,
+            "b": 208,
             "g": 140,
-            "b": 208
+            "r": 169
           },
           "content": {
             "bold": false,
@@ -6192,7 +6204,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6249,7 +6262,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6290,9 +6304,9 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "r": 169,
+            "b": 208,
             "g": 140,
-            "b": 208
+            "r": 169
           },
           "content": {
             "bold": false,
@@ -6366,7 +6380,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6423,7 +6438,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6464,9 +6480,9 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "r": 169,
+            "b": 208,
             "g": 140,
-            "b": 208
+            "r": 169
           },
           "content": {
             "bold": false,
@@ -6540,7 +6556,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6597,7 +6614,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6638,9 +6656,9 @@
           "textAlignment": "center",
           "characterSize": 16,
           "color": {
-            "r": 169,
+            "b": 208,
             "g": 140,
-            "b": 208
+            "r": 169
           },
           "content": {
             "bold": false,
@@ -6698,9 +6716,9 @@
           "textAlignment": "left",
           "characterSize": 21,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -6758,9 +6776,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -6834,7 +6852,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6891,7 +6910,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -6932,9 +6952,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -6992,9 +7012,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -7068,7 +7088,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -7109,9 +7130,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -7169,9 +7190,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -7245,7 +7266,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -7286,9 +7308,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -7346,9 +7368,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -7422,7 +7444,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -7463,9 +7486,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -7523,9 +7546,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -7583,9 +7606,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -7659,7 +7682,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -7716,7 +7740,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -7757,9 +7782,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -7817,9 +7842,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -7893,7 +7918,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -7934,9 +7960,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -7994,9 +8020,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -8054,9 +8080,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -8130,7 +8156,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -8187,7 +8214,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -8228,9 +8256,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -8288,9 +8316,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -8364,7 +8392,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -8421,7 +8450,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -8462,9 +8492,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -8522,9 +8552,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -8582,9 +8612,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -8658,7 +8688,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -8715,7 +8746,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -8756,9 +8788,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -8816,9 +8848,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -8876,9 +8908,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -8952,7 +8984,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9009,7 +9042,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9050,9 +9084,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -9110,9 +9144,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -9186,7 +9220,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9227,9 +9262,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -9287,9 +9322,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -9363,7 +9398,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9404,9 +9440,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -9464,9 +9500,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 236,
+            "b": 250,
             "g": 227,
-            "b": 250
+            "r": 236
           },
           "content": {
             "bold": false,
@@ -9524,9 +9560,9 @@
           "textAlignment": "center",
           "characterSize": 22,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -9584,7 +9620,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9625,7 +9662,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9666,7 +9704,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -9707,7 +9746,8 @@
                         "name": "centre",
                         "x": 0,
                         "y": 0
-                      }
+                      },
+                      "customCollisionMask": []
                     }
                   ]
                 }
@@ -11946,6 +11986,16 @@
                 "",
                 "\"Left\""
               ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "NiveauActuel",
+                "=",
+                "1"
+              ]
             }
           ],
           "actions": [
@@ -11956,6 +12006,53 @@
               "parameters": [
                 "",
                 "\"Niveau1_Hall\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "BtnReessayer",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "NiveauActuel",
+                "=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Niveau2-The Cursed Basement\"",
                 ""
               ]
             }
@@ -11997,6 +12094,11 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": []
         }
       ],
       "layers": [
@@ -14675,6 +14777,16 @@
                 "",
                 "\"Left\""
               ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "NiveauActuel",
+                "=",
+                "1"
+              ]
             }
           ],
           "actions": [
@@ -14685,6 +14797,53 @@
               "parameters": [
                 "",
                 "\"Niveau1_Hall\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "retry",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "NiveauActuel",
+                "=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Niveau2-The Cursed Basement\"",
                 ""
               ]
             }
@@ -17553,11 +17712,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "HUD",
           "name": "IcSon",
           "persistentUuid": "d85e8d64-ab8d-4e33-9a5b-802206cd9705",
           "width": 40,
-          "height": 40,
           "x": 1004,
           "y": 58,
           "zOrder": 400,
@@ -17568,11 +17727,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "HUD",
           "name": "IcParam",
           "persistentUuid": "95eadd97-2055-4ba9-84fa-a8c475176bbb",
           "width": 40,
-          "height": 40,
           "x": 1050,
           "y": 58,
           "zOrder": 401,
@@ -17583,11 +17742,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "HUD",
           "name": "IcPause",
           "persistentUuid": "b02ac0e3-4fb8-42c1-8ba9-f024a43c0913",
           "width": 40,
-          "height": 40,
           "x": 1096,
           "y": 58,
           "zOrder": 402,
@@ -17598,11 +17757,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 52,
           "layer": "HUD",
           "name": "Txt_touches",
           "persistentUuid": "6b1aa630-cff6-4293-8bf2-2f1176b6d630",
           "width": 215,
-          "height": 52,
           "x": 30,
           "y": 645,
           "zOrder": 400,
@@ -22982,9 +23141,9 @@
           "textAlignment": "left",
           "characterSize": 15,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -23758,9 +23917,9 @@
           "textAlignment": "left",
           "characterSize": 56,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -23802,9 +23961,9 @@
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 215,
+            "b": 235,
             "g": 200,
-            "b": 235
+            "r": 215
           },
           "content": {
             "bold": false,
@@ -23846,9 +24005,9 @@
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 255,
+            "b": 130,
             "g": 120,
-            "b": 130
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -23890,9 +24049,9 @@
           "textAlignment": "left",
           "characterSize": 15,
           "color": {
-            "r": 170,
+            "b": 200,
             "g": 150,
-            "b": 200
+            "r": 170
           },
           "content": {
             "bold": false,
@@ -23934,9 +24093,9 @@
           "textAlignment": "left",
           "characterSize": 28,
           "color": {
-            "r": 255,
+            "b": 91,
             "g": 211,
-            "b": 91
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -23978,9 +24137,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -24424,6 +24583,16 @@
                     "yes",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "NiveauActuel",
+                    "=",
+                    "1"
+                  ]
                 }
               ],
               "events": [
@@ -24858,8 +25027,7 @@
                     "ToString(PaveTouche.Variable(val))"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
           ],
           "parameters": []
@@ -27013,8 +27181,7 @@
                         "\"Clique ou tape les chiffres, puis OK\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 },
                 {
                   "type": "BuiltinCommonInstructions::Standard",
@@ -27072,8 +27239,7 @@
                         "\"Un cadenas à 4 chiffres… Il manque des morceaux de photo.\""
                       ]
                     }
-                  ],
-                  "events": []
+                  ]
                 }
               ]
             }
@@ -27973,8 +28139,7 @@
                     "\"E : retourner la photo   -   Entrée : fermer\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -28143,8 +28308,7 @@
                     "\"E : retourner la photo   -   Entrée : fermer\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -28234,8 +28398,7 @@
                     "\"Au dos, une date est écrite…\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -28313,8 +28476,7 @@
                     "\"La photo est reconstituée…\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -28429,8 +28591,7 @@
                     "\"Il y a une date au dos. Va au coffre (chambre en bas à droite). P : revoir la photo.\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -28588,8 +28749,7 @@
                     "Txt_pave_msg"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -28704,8 +28864,7 @@
                     "\"Il y a une date au dos. Va au coffre (chambre en bas à droite). P : revoir la photo.\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -28863,8 +29022,7 @@
                     "Txt_pave_msg"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -28987,8 +29145,7 @@
                     "\"Le cadenas reste fermé. Il faut un code à 4 chiffres.\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29121,8 +29278,7 @@
                     "\"E : retourner la photo   -   Entrée : retour au cadenas\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -29217,8 +29373,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29301,8 +29456,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29385,8 +29539,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29469,8 +29622,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29553,8 +29705,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29637,8 +29788,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29721,8 +29871,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29805,8 +29954,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29889,8 +30037,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -29973,8 +30120,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30057,8 +30203,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30141,8 +30286,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30225,8 +30369,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30309,8 +30452,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30393,8 +30535,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30477,8 +30618,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30561,8 +30701,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30645,8 +30784,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30729,8 +30867,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30813,8 +30950,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30919,8 +31055,7 @@
                     "\"Clique ou tape les chiffres, puis OK\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -30992,8 +31127,7 @@
                     "Txt_pave_msg"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31087,8 +31221,7 @@
                     "Txt_pave_msg"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31135,8 +31268,7 @@
                     "1"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31194,8 +31326,7 @@
                     "1"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -31265,8 +31396,7 @@
                     "\"Il faut 4 chiffres (jour puis mois).\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31473,8 +31603,7 @@
                     "\"Clic ! Le coffre s'ouvre. Clé obtenue ! Va ouvrir la porte au bout du couloir.\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31610,8 +31739,7 @@
                     "\"Mauvais code… réessaie.\""
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31634,7 +31762,7 @@
                     "",
                     "\"err\"",
                     ">",
-                    0.5
+                    "0.5"
                   ]
                 }
               ],
@@ -31649,8 +31777,7 @@
                     "0"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Comment",
@@ -31701,8 +31828,7 @@
                     "215"
                   ]
                 }
-              ],
-              "events": []
+              ]
             },
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -31780,10 +31906,10 @@
                     "530"
                   ]
                 }
-              ],
-              "events": []
+              ]
             }
-          ]
+          ],
+          "parameters": []
         }
       ],
       "layers": [
@@ -32103,7 +32229,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.3797121001947961,
+        "zoomFactor": 0.41943397827590934,
         "windowMask": false,
         "selectedLayer": "",
         "gameEditorMode": "instances-editor",
@@ -33336,7 +33462,7 @@
           "width": 0,
           "x": 670,
           "y": 566,
-          "zOrder": 4,
+          "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -37720,22 +37846,6 @@
           "height": 0,
           "keepRatio": true,
           "layer": "UI",
-          "name": "coeur3",
-          "persistentUuid": "3f167e88-89f9-4e6c-bd4f-980b1dc635ea",
-          "width": 0,
-          "x": 59,
-          "y": 19,
-          "zOrder": 31,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "UI",
           "name": "coeur2",
           "persistentUuid": "0ffba8ba-e9fd-4087-83bf-b37a6a50aab4",
           "width": 0,
@@ -37872,7 +37982,7 @@
           "width": 0,
           "x": 1353,
           "y": 531,
-          "zOrder": 40,
+          "zOrder": 28,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -38040,11 +38150,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "UI",
           "name": "IcSon",
           "persistentUuid": "fd8cf41c-9fb2-4012-b6e7-3e28b32fa6b2",
           "width": 40,
-          "height": 40,
           "x": 1090,
           "y": 12,
           "zOrder": 400,
@@ -38055,11 +38165,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "UI",
           "name": "IcParam",
           "persistentUuid": "90cab416-942b-4d8d-a249-16f813e02a48",
           "width": 40,
-          "height": 40,
           "x": 1136,
           "y": 12,
           "zOrder": 401,
@@ -38070,14 +38180,30 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "UI",
           "name": "IcPause",
           "persistentUuid": "c42494e3-ac9c-4f62-892e-ac4303492d67",
           "width": 40,
-          "height": 40,
           "x": 1182,
           "y": 12,
           "zOrder": 402,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "UI",
+          "name": "coeur1",
+          "persistentUuid": "bbfd5302-ee89-4580-9ebc-d92d1a2e8f30",
+          "width": 0,
+          "x": 59,
+          "y": 19,
+          "zOrder": 33,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -39325,7 +39451,7 @@
           ]
         },
         {
-          "adaptCollisionMaskAutomatically": true,
+          "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "poupee",
           "persistentUuid": "72891238-c1cc-4550-890a-351d1d194856",
@@ -39378,19 +39504,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39414,19 +39540,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39450,55 +39576,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
-                            "y": 142
-                          }
-                        ]
-                      ]
-                    },
-                    {
-                      "hasCustomCollisionMask": true,
-                      "image": "assets/personnages/poupee_r1_c8.png",
-                      "points": [],
-                      "originPoint": {
-                        "name": "origine",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "centerPoint": {
-                        "automatic": true,
-                        "name": "centre",
-                        "x": 0,
-                        "y": 0
-                      },
-                      "customCollisionMask": [
-                        [
-                          {
-                            "x": 5,
-                            "y": 6
-                          },
-                          {
-                            "x": 105,
-                            "y": 6
-                          },
-                          {
-                            "x": 105,
-                            "y": 142
-                          },
-                          {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39534,19 +39624,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39570,19 +39660,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39606,19 +39696,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39654,19 +39744,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39690,19 +39780,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39726,19 +39816,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39762,19 +39852,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39810,19 +39900,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39846,19 +39936,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39882,19 +39972,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -39930,19 +40020,19 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 5,
-                            "y": 6
+                            "x": 30,
+                            "y": 110
                           },
                           {
-                            "x": 105,
-                            "y": 6
+                            "x": 80,
+                            "y": 110
                           },
                           {
-                            "x": 105,
+                            "x": 80,
                             "y": 142
                           },
                           {
-                            "x": 5,
+                            "x": 30,
                             "y": 142
                           }
                         ]
@@ -41433,6 +41523,18 @@
           "comment": "Setup"
         },
         {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": ""
+        },
+        {
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [
             {
@@ -41580,6 +41682,36 @@
                 "Text",
                 "=",
                 "\"Objectif : récupérer 3 fragments du sceau avant la fin du chrono.\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "NiveauActuel",
+                "=",
+                "2"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Vies",
+                "=",
+                "3"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "ProtectionActive",
+                "=",
+                "0"
               ]
             }
           ]
@@ -41994,6 +42126,315 @@
               "parameters": [
                 "",
                 "\"Menu_Pause\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SeparateFromObjects"
+              },
+              "parameters": [
+                "poupee",
+                "Mur",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SeparateFromObjects"
+              },
+              "parameters": [
+                "poupee",
+                "Tonneau",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SeparateFromObjects"
+              },
+              "parameters": [
+                "poupee",
+                "Caisse",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "SeparateFromObjects"
+              },
+              "parameters": [
+                "poupee",
+                "Grille",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Piège"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "poupee",
+                "piege",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "ProtectionActive",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "Vies",
+                "-",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "ProtectionActive",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "piege",
+                "Animation",
+                "=",
+                "\"actif\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"protec\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Fin de protection"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "ProtectionActive",
+                "=",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"protec\"",
+                ">",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "ProtectionActive",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "piege",
+                "Animation",
+                "=",
+                "\"inactif\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Vies",
+                "<=",
+                "2"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "coeur3",
+                "Animation",
+                "=",
+                "\"vide\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Vies",
+                "<=",
+                "1"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "coeur2",
+                "Animation",
+                "=",
+                "\"vide\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "Vies",
+                "<=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "coeur1",
+                "Animation",
+                "=",
+                "\"vide\""
+              ]
+            },
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"GameOver\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "compte",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"TempsEcoule\"",
+                ""
               ]
             }
           ]
@@ -47559,7 +48000,7 @@
     {
       "b": 20,
       "disableInputWhenNotFocused": true,
-      "mangledName": "Menu_Pause",
+      "mangledName": "Menu_95Pause",
       "name": "Menu_Pause",
       "r": 12,
       "renderer3DWorldScale": 100,
@@ -47591,11 +48032,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 720,
           "layer": "",
           "name": "Fond",
           "persistentUuid": "8ffdc60d-a268-4466-95b1-b04e4b45cd57",
           "width": 1474,
-          "height": 720,
           "x": -19,
           "y": 0,
           "zOrder": 0,
@@ -47606,11 +48047,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 540,
           "layer": "",
           "name": "Panneau",
           "persistentUuid": "f6927972-a575-46ab-9434-35e22cbfee46",
           "width": 480,
-          "height": 540,
           "x": 400,
           "y": 90,
           "zOrder": 1,
@@ -47621,11 +48062,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 60,
           "layer": "",
           "name": "Titre",
           "persistentUuid": "2f991754-9036-466b-a2f5-322dc42912f7",
           "width": 480,
-          "height": 60,
           "x": 400,
           "y": 120,
           "zOrder": 2,
@@ -47636,75 +48077,75 @@
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 58,
           "layer": "",
           "name": "BtnReprendre",
           "persistentUuid": "0a3c593e-30be-4615-a353-ca08acad8656",
           "width": 300,
-          "height": 58,
           "x": 490,
           "y": 215,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 58,
           "layer": "",
           "name": "BtnParametres",
           "persistentUuid": "800ea7f1-973d-438b-af0e-da92ca934f89",
           "width": 300,
-          "height": 58,
           "x": 490,
           "y": 293,
           "zOrder": 4,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 58,
           "layer": "",
           "name": "BtnRejouer",
           "persistentUuid": "f442485e-b1b5-4ede-ba55-b44cb9de68a8",
           "width": 300,
-          "height": 58,
           "x": 490,
           "y": 371,
           "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 58,
           "layer": "",
           "name": "BtnMenuPrincipal",
           "persistentUuid": "3f131847-82bc-4950-96d6-e19e305f0560",
           "width": 300,
-          "height": 58,
           "x": 490,
           "y": 449,
           "zOrder": 6,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
+          "height": 28,
           "layer": "",
           "name": "TxtAide",
           "persistentUuid": "93acb4d8-756c-4c2e-b3f9-47f1458e30a3",
           "width": 480,
-          "height": 28,
           "x": 400,
           "y": 560,
           "zOrder": 7,
@@ -47809,9 +48250,9 @@
           "textAlignment": "center",
           "characterSize": 46,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -47905,9 +48346,9 @@
           "textAlignment": "center",
           "characterSize": 18,
           "color": {
-            "r": 190,
+            "b": 225,
             "g": 165,
-            "b": 225
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -48342,7 +48783,7 @@
     {
       "b": 20,
       "disableInputWhenNotFocused": true,
-      "mangledName": "Menu_Parametres",
+      "mangledName": "Menu_95Parametres",
       "name": "Menu_Parametres",
       "r": 12,
       "renderer3DWorldScale": 100,
@@ -48374,11 +48815,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 720,
           "layer": "",
           "name": "Fond",
           "persistentUuid": "de3ee173-7490-4615-8c27-a19dfef35793",
           "width": 1474,
-          "height": 720,
           "x": -19,
           "y": 0,
           "zOrder": 0,
@@ -48389,11 +48830,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 680,
           "layer": "",
           "name": "Panneau",
           "persistentUuid": "68ee2366-f876-4020-86db-d8881501fb81",
           "width": 1120,
-          "height": 680,
           "x": 80,
           "y": 20,
           "zOrder": 1,
@@ -48404,11 +48845,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 60,
           "layer": "",
           "name": "Titre",
           "persistentUuid": "6235a9c6-57ab-4272-8185-c8530966bb9e",
           "width": 1120,
-          "height": 60,
           "x": 80,
           "y": 40,
           "zOrder": 2,
@@ -48419,11 +48860,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 36,
           "layer": "",
           "name": "TitreSon",
           "persistentUuid": "b611872d-ed4e-4174-ba6e-87ff39936dfc",
           "width": 400,
-          "height": 36,
           "x": 130,
           "y": 112,
           "zOrder": 3,
@@ -48434,11 +48875,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 48,
           "layer": "",
           "name": "IcSon",
           "persistentUuid": "fe1d861e-199f-407c-a699-c6b258c0321b",
           "width": 48,
-          "height": 48,
           "x": 130,
           "y": 148,
           "zOrder": 4,
@@ -48449,11 +48890,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "350c4ba6-8b94-4eff-81de-5be12c26e8ef",
           "width": 26,
-          "height": 40,
           "x": 210,
           "y": 150,
           "zOrder": 11,
@@ -48470,11 +48911,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "9ee7e68f-c81f-45d2-ac4f-d18ce9191d21",
           "width": 26,
-          "height": 40,
           "x": 244,
           "y": 150,
           "zOrder": 12,
@@ -48491,11 +48932,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "8126ab33-d53c-4b4b-a26d-7f53b18c181a",
           "width": 26,
-          "height": 40,
           "x": 278,
           "y": 150,
           "zOrder": 13,
@@ -48512,11 +48953,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "9b9750f3-3076-4367-aa99-4406b71991e9",
           "width": 26,
-          "height": 40,
           "x": 312,
           "y": 150,
           "zOrder": 14,
@@ -48533,11 +48974,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "27e79e74-2b3c-498d-974e-bbcb3013f34e",
           "width": 26,
-          "height": 40,
           "x": 346,
           "y": 150,
           "zOrder": 15,
@@ -48554,11 +48995,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "fb7a702b-e651-44fa-8d05-916e98ba47d7",
           "width": 26,
-          "height": 40,
           "x": 380,
           "y": 150,
           "zOrder": 16,
@@ -48575,11 +49016,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "6b3d74f5-c365-4e7e-890d-c054a850b9c4",
           "width": 26,
-          "height": 40,
           "x": 414,
           "y": 150,
           "zOrder": 17,
@@ -48596,11 +49037,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "a92d57ab-83ef-4b36-b1b3-8c21010019f1",
           "width": 26,
-          "height": 40,
           "x": 448,
           "y": 150,
           "zOrder": 18,
@@ -48617,11 +49058,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "a79f5946-dd36-4f07-bc4b-1b4bc533af2f",
           "width": 26,
-          "height": 40,
           "x": 482,
           "y": 150,
           "zOrder": 19,
@@ -48638,11 +49079,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 40,
           "layer": "",
           "name": "Seg",
           "persistentUuid": "abe8813b-86ef-4b6b-839f-cf4fd847605f",
           "width": 26,
-          "height": 40,
           "x": 516,
           "y": 150,
           "zOrder": 20,
@@ -48659,11 +49100,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 30,
           "layer": "",
           "name": "TxtVolume",
           "persistentUuid": "42348a16-71e6-4734-bc60-b7a17bfb7b34",
           "width": 100,
-          "height": 30,
           "x": 560,
           "y": 156,
           "zOrder": 6,
@@ -48674,11 +49115,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 36,
           "layer": "",
           "name": "TitreTouches",
           "persistentUuid": "0d9f4057-3e0b-4444-bce8-f0fa87a7d046",
           "width": 400,
-          "height": 36,
           "x": 130,
           "y": 228,
           "zOrder": 7,
@@ -48689,11 +49130,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 100,
           "layer": "",
           "name": "KeyFleches",
           "persistentUuid": "6718385a-e02a-43b8-adb2-f0d289237196",
           "width": 152,
-          "height": 100,
           "x": 130,
           "y": 275,
           "zOrder": 8,
@@ -48704,11 +49145,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 30,
           "layer": "",
           "name": "LbFleches",
           "persistentUuid": "9c2c595f-6773-46a4-b4a4-a9b467564a4f",
           "width": 330,
-          "height": 30,
           "x": 310,
           "y": 308,
           "zOrder": 9,
@@ -48719,11 +49160,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 60,
           "layer": "",
           "name": "KeyE",
           "persistentUuid": "9b004368-7f57-465f-9948-8dff51979b21",
           "width": 60,
-          "height": 60,
           "x": 130,
           "y": 390,
           "zOrder": 8,
@@ -48734,11 +49175,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 30,
           "layer": "",
           "name": "LbE",
           "persistentUuid": "99ecc8de-fc79-42dc-b844-8e1f383e81c6",
           "width": 330,
-          "height": 30,
           "x": 310,
           "y": 405,
           "zOrder": 9,
@@ -48749,11 +49190,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 60,
           "layer": "",
           "name": "KeyEspace",
           "persistentUuid": "fd9b6241-3cd6-4cae-a366-80336705e694",
           "width": 150,
-          "height": 60,
           "x": 130,
           "y": 462,
           "zOrder": 8,
@@ -48764,11 +49205,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 30,
           "layer": "",
           "name": "LbEspace",
           "persistentUuid": "a4a061e0-3036-4377-9a54-0d260941ee95",
           "width": 330,
-          "height": 30,
           "x": 310,
           "y": 477,
           "zOrder": 9,
@@ -48779,11 +49220,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 60,
           "layer": "",
           "name": "KeyEchap",
           "persistentUuid": "94d9d5f1-10b3-4df4-9915-64c87e39bb7d",
           "width": 104,
-          "height": 60,
           "x": 130,
           "y": 534,
           "zOrder": 8,
@@ -48794,11 +49235,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 30,
           "layer": "",
           "name": "LbEchap",
           "persistentUuid": "97baccb8-46c7-49e5-bc79-2fdba8c3a6a3",
           "width": 330,
-          "height": 30,
           "x": 310,
           "y": 549,
           "zOrder": 9,
@@ -48809,11 +49250,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 36,
           "layer": "",
           "name": "TitreAide",
           "persistentUuid": "3e1a51ce-c837-47ca-927d-01d56a27f46f",
           "width": 440,
-          "height": 36,
           "x": 690,
           "y": 112,
           "zOrder": 10,
@@ -48824,11 +49265,11 @@
         {
           "angle": 0,
           "customSize": true,
+          "height": 430,
           "layer": "",
           "name": "TxtAide",
           "persistentUuid": "41d3f158-3a3b-476a-b372-925b7730d935",
           "width": 440,
-          "height": 430,
           "x": 690,
           "y": 165,
           "zOrder": 11,
@@ -48839,50 +49280,50 @@
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 56,
           "layer": "",
           "name": "BtnRetour",
           "persistentUuid": "dcb44b89-acfd-499d-9075-88b1b451e2f2",
           "width": 260,
-          "height": 56,
           "x": 215,
           "y": 625,
           "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 56,
           "layer": "",
           "name": "BtnRejouer",
           "persistentUuid": "352aaed4-5681-4e8f-9c3c-9928db3dc84e",
           "width": 260,
-          "height": 56,
           "x": 510,
           "y": 625,
           "zOrder": 13,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         },
         {
           "angle": 0,
           "customSize": true,
+          "depth": 64,
+          "height": 56,
           "layer": "",
           "name": "BtnMenuPrincipal",
           "persistentUuid": "2457ee53-b7a7-47d4-adf1-bce56affcf40",
           "width": 260,
-          "height": 56,
           "x": 805,
           "y": 625,
           "zOrder": 14,
           "numberProperties": [],
           "stringProperties": [],
-          "initialVariables": [],
-          "depth": 64
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -48981,9 +49422,9 @@
           "textAlignment": "center",
           "characterSize": 42,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -49025,9 +49466,9 @@
           "textAlignment": "left",
           "characterSize": 28,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -49217,9 +49658,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -49261,9 +49702,9 @@
           "textAlignment": "left",
           "characterSize": 28,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -49473,9 +49914,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -49517,9 +49958,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -49561,9 +50002,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -49605,9 +50046,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -49649,9 +50090,9 @@
           "textAlignment": "left",
           "characterSize": 28,
           "color": {
-            "r": 216,
+            "b": 254,
             "g": 180,
-            "b": 254
+            "r": 216
           },
           "content": {
             "bold": false,
@@ -49693,9 +50134,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 240,
+            "b": 252,
             "g": 232,
-            "b": 252
+            "r": 240
           },
           "content": {
             "bold": false,
