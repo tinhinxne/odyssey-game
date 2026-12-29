@@ -1,0 +1,84 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Correcteur game.json</title>
+<style>body{font-family:sans-serif;max-width:36em;margin:2em auto;padding:0 1em;color-scheme:light dark}pre{white-space:pre-wrap}</style>
+<h1>Corriger game.json</h1>
+<p>Choisis ton <b>game.json</b>. Le fichier reste sur ton ordinateur.</p>
+<input type="file" id="f" accept=".json"><pre id="log"></pre><a id="dl" hidden download="game.json">Télécharger le game.json corrigé</a>
+<script>
+function corriger(d) {
+  const fait = [];
+  const exiger = (v, quoi) => { if (!v) throw new Error("Introuvable : " + quoi); return v; };
+  const scene = n => exiger(d.layouts.find(l => l.name === n), "scène " + n);
+  const objet = (s, n) => exiger(s.objects.find(o => o.name === n), "objet " + n + " (" + s.name + ")");
+  const inst = (type, ...p) => ({ type: { value: type }, parameters: p });
+
+  const n2 = scene("Niveau2-The Cursed Basement");
+  const i = n2.events.findIndex(e => e.comment === "Piège");
+  const piege = exiger(i >= 0 && n2.events[i + 1], "événement sous le commentaire Piège");
+  piege.conditions = piege.conditions.filter(c => c.parameters[0] !== "interrupteur_on");
+  if (!piege.actions.some(a => a.type.value === "PlaySound")) {
+    piege.actions.push(
+      inst("PlaySound", "", "assets/araignee/tss.wav", "", "100", ""),
+      inst("TextContainerCapability::TextContainerBehavior::SetValue",
+        "Legende", "Text", "=", "\"Aïe ! Le piège t'a blessée.\""));
+  }
+  fait.push("Piège : reste actif, avec son et message");
+
+  const levier = exiger(n2.events.find(e => e.name === "Levier"), "groupe Levier");
+  levier.events[0].actions = levier.events[0].actions.filter(a => a.parameters[0] !== "piege");
+
+  const enigme = exiger(n2.events.find(e => e.name === "Enigme"), "groupe Enigme");
+  for (const e of enigme.events) for (const a of e.actions) {
+    a.parameters = a.parameters.map(p => p
+      .replace("La grille s'ouvre et le piège est désactivé !", "La grille s'ouvre !")
+      .replace("La grille se referme et le piège est réactivé.", "La grille se referme."));
+  }
+  for (const s of [n2, scene("Aide_Niveau2")]) {
+    const o = objet(s, "R1d");
+    const t = "E : ouvre ou referme la grille.";
+    o.string = t; o.content.text = t;
+  }
+  fait.push("Levier : ne désactive plus le piège, textes mis à jour");
+
+  objet(scene("Victoire_Niveau2"), "BtnReessayer").variant = "Reessayer";
+  fait.push("Victoire : variante du bouton = Reessayer");
+
+  const st = scene("Start");
+  const nom = "BtnAideN2", texte = "Aide Niveau 2 >";
+  if (!st.objects.some(o => o.name === nom)) {
+    st.objects.push({
+      assetStoreId: "", bold: true, italic: false, name: nom, smoothed: true,
+      type: "TextObject::Text", underlined: false, variables: [], effects: [], behaviors: [],
+      string: texte, font: "PixelifySans.ttf", textAlignment: "left", characterSize: 22,
+      color: { r: 255, g: 220, b: 110 },
+      content: { bold: true, isOutlineEnabled: false, isShadowEnabled: false, italic: false,
+        outlineColor: "255;255;255", outlineThickness: 2, shadowAngle: 90, shadowBlurRadius: 2,
+        shadowColor: "0;0;0", shadowDistance: 4, shadowOpacity: 127, smoothed: true,
+        underlined: false, text: texte, font: "PixelifySans.ttf", textAlignment: "left",
+        verticalTextAlignment: "top", characterSize: 22, lineHeight: 0, color: "255;220;110" }
+    });
+    st.objectsFolderStructure.children.push({ objectName: nom });
+    st.instances.push({ angle: 0, customSize: false, height: 0, keepRatio: true, layer: "Aide",
+      name: nom, persistentUuid: "a1d3e2c4-5b6f-4a7e-9c21-0f8b7d6e5a42", width: 0,
+      x: 820, y: 520, zOrder: 30, numberProperties: [], stringProperties: [], initialVariables: [] });
+    st.events.push({ type: "BuiltinCommonInstructions::Standard",
+      conditions: [
+        inst("LayerVisible", "", "\"Aide\""),
+        inst("IsCursorOnObject", nom, "", "", ""),
+        inst("MouseButtonFromTextReleased", "", "\"Left\"")],
+      actions: [inst("PushScene", "", "\"Aide_Niveau2\"")] });
+  }
+  fait.push("Start : bouton « Aide Niveau 2 > » ajouté");
+  return fait;
+}
+
+document.getElementById("f").onchange = async ev => {
+  const log = document.getElementById("log"), dl = document.getElementById("dl");
+  dl.hidden = true;
+  try {
+    const d = JSON.parse((await ev.target.files[0].text()).replace(/^\uFEFF/, ""));
+    log.textContent = corriger(d).join("\n");
+    dl.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 2)], { type: "application/json" }));
+    dl.hidden = false;
+  } catch (e) { log.textContent = "Erreur : " + e.message; }
+};
+</script></html>

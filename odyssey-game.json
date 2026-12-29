@@ -1,9 +1,9 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 289,
+    "build": 290,
     "major": 5,
-    "minor": 6,
+    "minor": 7,
     "revision": 0
   },
   "initialGDVersion": "5.6.287",
@@ -2398,27 +2398,54 @@
         "kind": "image",
         "metadata": "",
         "name": "assets/araignee/araignee_squelette.png",
-        "userAdded": true,
         "smoothed": true,
-        "alwaysLoaded": false
+        "userAdded": true
       },
       {
         "file": "assets/araignee/fil.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/araignee/fil.png",
-        "userAdded": true,
         "smoothed": true,
-        "alwaysLoaded": false
+        "userAdded": true
       },
       {
         "file": "assets/araignee/tss.wav",
         "kind": "audio",
         "metadata": "",
         "name": "assets/araignee/tss.wav",
-        "userAdded": true,
         "preloadAsMusic": false,
-        "preloadAsSound": true
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "assets/lumieres/Obscurite_halo.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/lumieres/Obscurite_halo.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "file": "assets/sons/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/sons/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
+      },
+      {
+        "file": "assets/sons/Coins 2.aac",
+        "kind": "audio",
+        "metadata": "",
+        "name": "assets/sons/Coins 2.aac",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": false
       }
     ]
   },
@@ -2580,11 +2607,13 @@
     },
     {
       "name": "NiveauActuel",
+      "persistentUuid": "0bd54dcc-10db-4290-be00-d13a033c9376",
       "type": "number",
       "value": 1
     },
     {
       "name": "FragmentsSceau",
+      "persistentUuid": "9082e9bb-d5e5-4a91-90cc-d06445a10a72",
       "type": "number",
       "value": 0
     }
@@ -5788,16 +5817,19 @@
           "variables": [
             {
               "name": "baseY",
+              "persistentUuid": "9b87f676-b292-472e-ba94-5f00aa6eaad7",
               "type": "number",
               "value": 178
             },
             {
               "name": "rowTop",
+              "persistentUuid": "78569d1b-d92b-47ef-8681-87d2a38f04a9",
               "type": "number",
               "value": 140
             },
             {
               "name": "rowH",
+              "persistentUuid": "02d36f81-afb8-4c82-b95b-99b704b5acc3",
               "type": "number",
               "value": 44
             }
@@ -9574,16 +9606,19 @@
           "variables": [
             {
               "name": "baseY",
+              "persistentUuid": "aacdb761-10fb-4c49-8d8c-94b0ab7010be",
               "type": "number",
               "value": 1975
             },
             {
               "name": "rowTop",
+              "persistentUuid": "571a8212-facc-486b-8975-a6bfde64d160",
               "type": "number",
               "value": 1975
             },
             {
               "name": "rowH",
+              "persistentUuid": "59925ea2-d4a6-4cf3-92a7-51655ebb33f7",
               "type": "number",
               "value": 29
             }
@@ -32280,31 +32315,145 @@
         },
         {
           "name": "interrupteur_on",
+          "persistentUuid": "dd9a4653-4876-4ff8-87f9-aa16024b9536",
           "type": "number",
           "value": 0
         },
         {
           "name": "autel_libere",
+          "persistentUuid": "23213da0-55bd-4051-aae3-7628910eaf6c",
           "type": "number",
           "value": 0
         },
         {
           "name": "tuto",
+          "persistentUuid": "2f71d2d1-4f86-4226-b7f7-f618c9542494",
           "type": "number",
           "value": 0
         },
         {
           "name": "vue",
+          "persistentUuid": "3454cb28-8604-4fa3-84c8-6e242c653988",
           "type": "number",
           "value": 0
         },
         {
           "name": "zoom",
+          "persistentUuid": "7228f77c-b341-4697-885f-a1e474d28ff2",
           "type": "number",
           "value": 0
         },
         {
           "name": "chassee",
+          "persistentUuid": "f60e2676-0fdf-47db-867e-1d16351a7cf6",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "citrouille_eveillee",
+          "persistentUuid": "11329bd5-6a2f-4709-9168-ace2f2746eb5",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "ombre_chasse",
+          "persistentUuid": "6c4259a5-c9ae-44a1-aefd-03778e41bdb5",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "ombre_x0",
+          "persistentUuid": "d51e40f1-20d3-4989-b066-5f4fd1836a48",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "ombre_y0",
+          "persistentUuid": "b67724f4-4d6e-4248-bd33-cd5ea03b8745",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cible_x",
+          "persistentUuid": "d27c140e-df99-419c-b7d6-2edd8cc23328",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cible_y",
+          "persistentUuid": "7000f159-ad6d-4f16-814b-534aa53b488d",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "pas",
+          "persistentUuid": "622c3c9c-38f5-403d-a666-c44e3ee4bc9c",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "angle",
+          "persistentUuid": "23e24629-68ae-494b-ab1e-00407ef4004d",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "citrouille_x0",
+          "persistentUuid": "4cd6a8cb-675b-4edb-8675-cbe5963e97a7",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "citrouille_y0",
+          "persistentUuid": "56696841-8aa3-4c75-8d70-306467726837",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cit_ecart",
+          "persistentUuid": "fdf1172d-a91b-4ad5-bfac-a86de1993250",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cit_cx",
+          "persistentUuid": "79db39f3-8daf-4ac3-a28b-09a5aba70b9c",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cit_cy",
+          "persistentUuid": "1a96d74d-cbd2-4295-aac1-67a04254dbf9",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cit_pas",
+          "persistentUuid": "0f6f0703-19d6-4aa2-9d2e-1bf13eecf65b",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cit_angle",
+          "persistentUuid": "40d9c673-9f08-4c79-b7f4-5d90c1757a41",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "cle_prise",
+          "persistentUuid": "43b59df4-4fca-4f03-891e-b400cce33be0",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "porte_ouverte",
+          "persistentUuid": "7338457b-ad17-4307-94d9-19dbef7059ad",
+          "type": "number",
+          "value": 0
+        },
+        {
+          "name": "porte_largeur",
+          "persistentUuid": "39c90d44-3a18-4acb-90b5-39adfe1f0bcc",
           "type": "number",
           "value": 0
         }
@@ -37695,8 +37844,8 @@
           "name": "Cetrouille",
           "persistentUuid": "f28e20be-24c7-478a-a4fc-44f6b56a9b07",
           "width": 0,
-          "x": 1099,
-          "y": 124,
+          "x": 1286,
+          "y": 85,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -38272,7 +38421,7 @@
             {
               "name": "phase",
               "type": "number",
-              "value": 0.0
+              "value": 0
             }
           ]
         },
@@ -38464,54 +38613,6 @@
           "x": 0,
           "y": 0,
           "zOrder": 1,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Mur",
-          "persistentUuid": "19e51d23-9171-4796-8940-d5ee4737fdc7",
-          "width": 0,
-          "x": 1230,
-          "y": 250,
-          "zOrder": 5,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Mur",
-          "persistentUuid": "19a11b05-6ed7-4819-ad39-76979e6964ca",
-          "width": 0,
-          "x": 1325,
-          "y": 250,
-          "zOrder": 5,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Mur",
-          "persistentUuid": "bb4bac36-7626-427e-a6a9-76b1f42d25bf",
-          "width": 0,
-          "x": 1420,
-          "y": 250,
-          "zOrder": 5,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -39022,7 +39123,7 @@
           "persistentUuid": "ffc0e515-18b0-44e2-b71b-137cd9c7c975",
           "width": 0,
           "x": 740,
-          "y": 244,
+          "y": 254,
           "zOrder": 52,
           "numberProperties": [],
           "stringProperties": [],
@@ -41808,9 +41909,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -41896,9 +41997,9 @@
           "textAlignment": "left",
           "characterSize": 26,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -41935,7 +42036,7 @@
           "behaviors": [],
           "animations": [
             {
-              "name": "inactif",
+              "name": "actif",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -41944,7 +42045,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/objets/Piege_inactif.png",
+                      "image": "assets/objets/Piege_actif.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -41983,7 +42084,7 @@
               ]
             },
             {
-              "name": "actif",
+              "name": "inactif",
               "useMultipleDirections": false,
               "directions": [
                 {
@@ -41992,7 +42093,7 @@
                   "sprites": [
                     {
                       "hasCustomCollisionMask": true,
-                      "image": "assets/objets/Piege_actif.png",
+                      "image": "assets/objets/Piege_inactif.png",
                       "points": [],
                       "originPoint": {
                         "name": "origine",
@@ -42663,9 +42764,9 @@
           "textAlignment": "left",
           "characterSize": 48,
           "color": {
-            "r": 255,
+            "b": 90,
             "g": 230,
-            "b": 90
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -42890,9 +42991,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 110,
             "g": 220,
-            "b": 110
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -42934,9 +43035,9 @@
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
-            "r": 255,
+            "b": 120,
             "g": 120,
-            "b": 120
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43272,9 +43373,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 226,
+            "b": 255,
             "g": 214,
-            "b": 255
+            "r": 226
           },
           "content": {
             "bold": false,
@@ -43316,9 +43417,9 @@
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
-            "r": 255,
+            "b": 91,
             "g": 211,
-            "b": 91
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43360,9 +43461,9 @@
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 220,
+            "b": 255,
             "g": 210,
-            "b": 255
+            "r": 220
           },
           "content": {
             "bold": false,
@@ -43404,9 +43505,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 170,
+            "b": 230,
             "g": 140,
-            "b": 230
+            "r": 170
           },
           "content": {
             "bold": false,
@@ -43448,9 +43549,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43492,9 +43593,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43536,9 +43637,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 110,
             "g": 220,
-            "b": 110
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43580,9 +43681,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43624,9 +43725,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 130,
             "g": 130,
-            "b": 130
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43668,9 +43769,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43712,9 +43813,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 200,
+            "b": 255,
             "g": 190,
-            "b": 255
+            "r": 200
           },
           "content": {
             "bold": false,
@@ -43756,9 +43857,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43800,9 +43901,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -43844,9 +43945,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 170,
+            "b": 230,
             "g": 140,
-            "b": 230
+            "r": 170
           },
           "content": {
             "bold": false,
@@ -43985,9 +44086,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -44029,9 +44130,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -44182,9 +44283,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -44221,14 +44322,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "E : ouvre ou referme la grille.\nOuvert = piège coupé.",
+          "string": "E : ouvre ou referme la grille.\n",
           "font": "assets/fonts/PixelifySans.ttf",
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -44244,7 +44345,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "E : ouvre ou referme la grille.\nOuvert = piège coupé.",
+            "text": "E : ouvre ou referme la grille.\n",
             "font": "assets/fonts/PixelifySans.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -44379,9 +44480,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -44423,9 +44524,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -44576,9 +44677,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -44620,9 +44721,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -44725,9 +44826,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -44769,9 +44870,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -44922,9 +45023,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -44966,9 +45067,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -45071,9 +45172,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -45115,9 +45216,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -45159,9 +45260,9 @@
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 255,
+            "b": 160,
             "g": 150,
-            "b": 160
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -45203,9 +45304,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 255,
+            "b": 91,
             "g": 211,
-            "b": 91
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -45229,6 +45330,145 @@
             "lineHeight": 0,
             "color": "255;211;91"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Obscurite",
+          "persistentUuid": "1179cabc-1d0f-4de8-8a77-f00990ed5ff4",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.1,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "assets/lumieres/Obscurite_halo.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "FragmentPose",
+          "persistentUuid": "12e0df31-824e-4ca4-a38f-8cf05697e457",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": true,
+                  "timeBetweenFrames": 0.8,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/objets/sceau_image1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 17,
+                            "y": 23
+                          },
+                          {
+                            "x": 88,
+                            "y": 23
+                          },
+                          {
+                            "x": 88,
+                            "y": 117
+                          },
+                          {
+                            "x": 17,
+                            "y": 117
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/objets/sceau_image2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 17,
+                            "y": 23
+                          },
+                          {
+                            "x": 88,
+                            "y": 23
+                          },
+                          {
+                            "x": 88,
+                            "y": 117
+                          },
+                          {
+                            "x": 17,
+                            "y": 117
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -45338,6 +45578,162 @@
           },
           {
             "objectName": "IcPause"
+          },
+          {
+            "objectName": "Obscurite"
+          },
+          {
+            "objectName": "FragmentPose"
+          },
+          {
+            "objectName": "AraigneeVivante"
+          },
+          {
+            "objectName": "BulleE"
+          },
+          {
+            "objectName": "IconeFragment"
+          },
+          {
+            "objectName": "Nid"
+          },
+          {
+            "objectName": "FilsAraignee"
+          },
+          {
+            "objectName": "BtnCarte"
+          },
+          {
+            "objectName": "BtnChasser"
+          },
+          {
+            "objectName": "VoileTuto"
+          },
+          {
+            "objectName": "Panneau_tuto"
+          },
+          {
+            "objectName": "Touches_fleches"
+          },
+          {
+            "objectName": "Touche_E"
+          },
+          {
+            "objectName": "Touche_ESPACE"
+          },
+          {
+            "objectName": "Bandeau"
+          },
+          {
+            "objectName": "TitreClean"
+          },
+          {
+            "objectName": "TutoTitre"
+          },
+          {
+            "objectName": "TutoBut"
+          },
+          {
+            "objectName": "H1"
+          },
+          {
+            "objectName": "K1"
+          },
+          {
+            "objectName": "K2"
+          },
+          {
+            "objectName": "K3k"
+          },
+          {
+            "objectName": "K3"
+          },
+          {
+            "objectName": "K4k"
+          },
+          {
+            "objectName": "K4"
+          },
+          {
+            "objectName": "K5k"
+          },
+          {
+            "objectName": "K5"
+          },
+          {
+            "objectName": "K6"
+          },
+          {
+            "objectName": "H2"
+          },
+          {
+            "objectName": "Aide_Sceau"
+          },
+          {
+            "objectName": "R0n"
+          },
+          {
+            "objectName": "R0d"
+          },
+          {
+            "objectName": "Aide_interepteur"
+          },
+          {
+            "objectName": "R1n"
+          },
+          {
+            "objectName": "R1d"
+          },
+          {
+            "objectName": "Aide_piege"
+          },
+          {
+            "objectName": "R2n"
+          },
+          {
+            "objectName": "R2d"
+          },
+          {
+            "objectName": "Aide_Autel"
+          },
+          {
+            "objectName": "R3n"
+          },
+          {
+            "objectName": "R3d"
+          },
+          {
+            "objectName": "Aide_AraigneeVivante"
+          },
+          {
+            "objectName": "R4n"
+          },
+          {
+            "objectName": "R4d"
+          },
+          {
+            "objectName": "Aide_Cetrouille"
+          },
+          {
+            "objectName": "R5n"
+          },
+          {
+            "objectName": "R5d"
+          },
+          {
+            "objectName": "Aide_Ombre"
+          },
+          {
+            "objectName": "R6n"
+          },
+          {
+            "objectName": "R6d"
+          },
+          {
+            "objectName": "Vies"
+          },
+          {
+            "objectName": "Go"
           }
         ]
       },
@@ -45352,8 +45748,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Setup",
-          "actions": []
+          "comment": "Setup"
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -45365,8 +45760,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "",
-          "actions": []
+          "comment": ""
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -45408,7 +45802,7 @@
                 "TxtFragments",
                 "Text",
                 "=",
-                "ToString(Variable(FragmentsSceau))+\"/3\""
+                "ToString(GlobalVariable(FragmentsSceau)) + \"/3\""
               ]
             },
             {
@@ -45785,6 +46179,201 @@
                 "=",
                 "\"Explore le sous-sol : trouve le levier, puis les 3 fragments.\""
               ]
+            },
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "Obscurite",
+                "0",
+                "0",
+                "\"\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetZOrder"
+              },
+              "parameters": [
+                "Obscurite",
+                "=",
+                "55"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetWidth"
+              },
+              "parameters": [
+                "Obscurite",
+                "Resizable",
+                "=",
+                "5120"
+              ]
+            },
+            {
+              "type": {
+                "value": "ResizableCapability::ResizableBehavior::SetHeight"
+              },
+              "parameters": [
+                "Obscurite",
+                "Resizable",
+                "=",
+                "5120"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "citrouille_eveillee",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "ombre_chasse",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "ombre_x0",
+                "=",
+                "Ombre.CenterX()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "ombre_y0",
+                "=",
+                "Ombre.CenterY()"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "Cetrouille",
+                "Animation",
+                "=",
+                "\"edormie\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"ombre_repos\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"reveil\""
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "citrouille_x0",
+                "=",
+                "Cetrouille.CenterX()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "citrouille_y0",
+                "=",
+                "Cetrouille.CenterY()"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "cle_prise",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "porte_ouverte",
+                "=",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "porte_largeur",
+                "=",
+                "door.Width()"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "assets/sons/573379__clementpanchout__horror-ambient-soundscape-loop.wav",
+                "",
+                "40",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "ResetTimer"
+              },
+              "parameters": [
+                "",
+                "\"cycle\""
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "piege",
+                "Animation",
+                "=",
+                "\"inactif\""
+              ]
             }
           ]
         },
@@ -45838,8 +46427,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Fondu d'ouverture",
-          "actions": []
+          "comment": "Fondu d'ouverture"
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -45880,12 +46468,22 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Compte à rebours",
-          "actions": []
+          "comment": "Compte à rebours"
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [],
+          "conditions": [
+            {
+              "type": {
+                "value": "NumberVariable"
+              },
+              "parameters": [
+                "porte_ouverte",
+                "=",
+                "0"
+              ]
+            }
+          ],
           "actions": [
             {
               "type": {
@@ -45921,14 +46519,13 @@
           ]
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Camera",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -46083,7 +46680,7 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -46095,8 +46692,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "MENU DE JEU : icônes en haut (son direct, paramètres détaillés, pause). Échap = pause.",
-          "actions": []
+          "comment": "MENU DE JEU : icônes en haut (son direct, paramètres détaillés, pause). Échap = pause."
         },
         {
           "type": "BuiltinCommonInstructions::Comment",
@@ -46108,8 +46704,7 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Icône du son : change d'image selon le volume ; un clic coupe ou remet le son.",
-          "actions": []
+          "comment": "Icône du son : change d'image selon le volume ; un clic coupe ou remet le son."
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -46427,8 +47022,31 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Piège",
-          "actions": []
+          "comment": ""
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Piège"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": ""
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -46460,9 +47078,20 @@
                 "value": "NumberVariable"
               },
               "parameters": [
-                "interrupteur_on",
+                "autel_libere",
                 "=",
                 "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::Name"
+              },
+              "parameters": [
+                "piege",
+                "Animation",
+                "=",
+                "\"actif\""
               ]
             }
           ],
@@ -46489,17 +47118,6 @@
             },
             {
               "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetName"
-              },
-              "parameters": [
-                "piege",
-                "Animation",
-                "=",
-                "\"actif\""
-              ]
-            },
-            {
-              "type": {
                 "value": "ResetTimer"
               },
               "parameters": [
@@ -46519,8 +47137,24 @@
             "textG": 0,
             "textR": 0
           },
-          "comment": "Fin de protection",
+          "comment": "Cycle du piège"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
           "actions": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Fin de protection"
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -46556,17 +47190,6 @@
                 "ProtectionActive",
                 "=",
                 "0"
-              ]
-            },
-            {
-              "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetName"
-              },
-              "parameters": [
-                "piege",
-                "Animation",
-                "=",
-                "\"inactif\""
               ]
             }
           ]
@@ -46693,14 +47316,13 @@
           ]
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Enigme",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -46748,13 +47370,25 @@
                 },
                 {
                   "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "assets/sons/Coins 2.aac",
+                    "",
+                    "60",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
                     "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
                     "TxtFragments",
                     "Text",
                     "=",
-                    "ToString(Variable(FragmentsSceau))+\"/3\""
+                    "ToString(GlobalVariable(FragmentsSceau)) + \"/3\""
                   ]
                 }
               ]
@@ -47014,7 +47648,93 @@
                     "Legende",
                     "Text",
                     "=",
-                    "\"Le sceau est libéré !\""
+                    "\"Les 3 fragments sont posés...\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "FragmentPose",
+                    "Autel.CenterX()-34-15",
+                    "Autel.CenterY()-14-19",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "FragmentPose",
+                    "Autel.CenterX()+0-15",
+                    "Autel.CenterY()-30-19",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "FragmentPose",
+                    "Autel.CenterX()+34-15",
+                    "Autel.CenterY()-14-19",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "FragmentPose",
+                    "=",
+                    "28"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "FragmentPose",
+                    "Resizable",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "FragmentPose",
+                    "Resizable",
+                    "=",
+                    "38"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "Ombre",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"apparition\""
                   ]
                 }
               ]
@@ -47068,17 +47788,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Animations de la poupee",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -47213,8 +47932,8 @@
               "conditions": [
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -47223,8 +47942,8 @@
                 },
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -47233,8 +47952,8 @@
                 },
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -47243,8 +47962,8 @@
                 },
                 {
                   "type": {
-                    "value": "KeyFromTextPressed",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "KeyFromTextPressed"
                   },
                   "parameters": [
                     "",
@@ -47267,17 +47986,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Aide E",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -47422,17 +48140,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Araignee",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::ForEach",
@@ -47550,8 +48267,8 @@
                 },
                 {
                   "type": {
-                    "value": "Distance",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "Distance"
                   },
                   "parameters": [
                     "Nid",
@@ -47673,6 +48390,16 @@
                   },
                   "parameters": [
                     "chassee",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
                     "=",
                     "0"
                   ]
@@ -47851,17 +48578,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Changer de vue",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -47947,17 +48673,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Chasser l'araignee",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -48300,8 +49025,8 @@
                 },
                 {
                   "type": {
-                    "value": "Distance",
-                    "inverted": true
+                    "inverted": true,
+                    "value": "Distance"
                   },
                   "parameters": [
                     "Nid",
@@ -48373,17 +49098,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Bandeau du haut",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -48735,17 +49459,16 @@
               ]
             }
           ],
-          "actions": []
+          "parameters": []
         },
         {
-          "type": "BuiltinCommonInstructions::Group",
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
           "name": "Levier",
           "source": "",
-          "colorR": 74,
-          "colorG": 176,
-          "colorB": 228,
-          "creationTime": 0,
-          "parameters": [],
+          "type": "BuiltinCommonInstructions::Group",
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -48784,13 +49507,13 @@
                 },
                 {
                   "type": {
-                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
                   },
                   "parameters": [
-                    "piege",
-                    "Animation",
+                    "Legende",
+                    "Text",
                     "=",
-                    "\"inactif\""
+                    "\"La grille s’ouvre ! Attention au piège. (E : refermer)\""
                   ]
                 }
               ]
@@ -48839,7 +49562,1609 @@
                     "Grille_passage",
                     ""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"La grille se referme.\""
+                  ]
                 }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Citrouille",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Endormie à côté du fragment. Réveil quand la poupée est à moins de 210 de son poste, sommeil au-delà de 320. Réveillée, elle rôde en ovale (110 x 85). Après 0,8 s elle mord à moins de 75."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_ecart",
+                    "=",
+                    "sqrt(pow(poupee.CenterX()-Variable(citrouille_x0),2)+pow(poupee.CenterY()-Variable(citrouille_y0),2))"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cit_ecart",
+                    "<",
+                    "210"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "tuto",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"reveil\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "Cetrouille",
+                    "Animation",
+                    "=",
+                    "\"enveille\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "assets/araignee/tss.wav",
+                    "",
+                    "60",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"La citrouille se réveille ! Ne t'approche pas trop.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cit_ecart",
+                    ">",
+                    "320"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "AnimatableCapability::AnimatableBehavior::SetName"
+                  },
+                  "parameters": [
+                    "Cetrouille",
+                    "Animation",
+                    "=",
+                    "\"edormie\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_cx",
+                    "=",
+                    "Variable(citrouille_x0)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_cy",
+                    "=",
+                    "Variable(citrouille_y0)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_cx",
+                    "=",
+                    "Variable(citrouille_x0) + 110*cos(1.3*TimerElapsedTime(\"reveil\")-1.5708)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_cy",
+                    "=",
+                    "Variable(citrouille_y0) + 85 + 85*sin(1.3*TimerElapsedTime(\"reveil\")-1.5708)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "tuto",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_pas",
+                    "=",
+                    "min(150*TimeDelta(), sqrt(pow(Variable(cit_cx)-Cetrouille.CenterX(),2)+pow(Variable(cit_cy)-Cetrouille.CenterY(),2)))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cit_angle",
+                    "=",
+                    "atan2(Variable(cit_cy)-Cetrouille.CenterY(), Variable(cit_cx)-Cetrouille.CenterX())"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetX"
+                  },
+                  "parameters": [
+                    "Cetrouille",
+                    "+",
+                    "Variable(cit_pas)*cos(Variable(cit_angle))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetY"
+                  },
+                  "parameters": [
+                    "Cetrouille",
+                    "+",
+                    "Variable(cit_pas)*sin(Variable(cit_angle))"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "citrouille_eveillee",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"reveil\"",
+                    ">",
+                    "0.8"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "Cetrouille",
+                    "75",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "tuto",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ProtectionActive",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"t\"",
+                    ">",
+                    "1.5"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Vies",
+                    "-",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ProtectionActive",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"protec\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "assets/araignee/tss.wav",
+                    "",
+                    "100",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"Aïe ! La citrouille t'a mordue.\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Ombre",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Comment",
+              "color": {
+                "b": 109,
+                "g": 230,
+                "r": 255,
+                "textB": 0,
+                "textG": 0,
+                "textR": 0
+              },
+              "comment": "Elle poursuit la poupée à travers les murs (vitesse 75, la poupée va à 175). Après une attaque, elle rentre et se repose 3 s."
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "Ombre",
+                    "300",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"ombre_repos\"",
+                    ">",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "tuto",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"L'Ombre t'a repérée : fuis !\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "inverted": true,
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "Ombre",
+                    "430",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "FragmentsSceau",
+                    "=",
+                    "3"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "Autel",
+                    "250",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "0"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cible_x",
+                    "=",
+                    "Variable(ombre_x0)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cible_y",
+                    "=",
+                    "Variable(ombre_y0)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cible_x",
+                    "=",
+                    "poupee.CenterX()"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cible_y",
+                    "=",
+                    "poupee.CenterY()"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "tuto",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "pas",
+                    "=",
+                    "min(75*TimeDelta(), sqrt(pow(Variable(cible_x)-Ombre.CenterX(),2)+pow(Variable(cible_y)-Ombre.CenterY(),2)))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "angle",
+                    "=",
+                    "atan2(Variable(cible_y)-Ombre.CenterY(), Variable(cible_x)-Ombre.CenterX())"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetX"
+                  },
+                  "parameters": [
+                    "Ombre",
+                    "+",
+                    "Variable(pas)*cos(Variable(angle))"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetY"
+                  },
+                  "parameters": [
+                    "Ombre",
+                    "+",
+                    "Variable(pas)*sin(Variable(angle))"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "Ombre",
+                    "60",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "tuto",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ProtectionActive",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"t\"",
+                    ">",
+                    "2"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "Vies",
+                    "-",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ProtectionActive",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"protec\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "assets/araignee/tss.wav",
+                    "",
+                    "100",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"L'Ombre t'a touchée !\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ombre_chasse",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"ombre_repos\""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Obscurite et halo",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "Obscurite",
+                    "=",
+                    "poupee.CenterX()-Obscurite.Width()/2",
+                    "=",
+                    "poupee.CenterY()-Obscurite.Height()/2"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "vue",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Obscurite",
+                    "Opacity",
+                    "=",
+                    "225"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "vue",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "OpacityCapability::OpacityBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Obscurite",
+                    "Opacity",
+                    "=",
+                    "150"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Cle et porte",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "autel_libere",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"apparition\"",
+                    ">",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SceneInstancesCount"
+                  },
+                  "parameters": [
+                    "",
+                    "cle",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Create"
+                  },
+                  "parameters": [
+                    "",
+                    "cle",
+                    "Autel.CenterX()-24",
+                    "Autel.CenterY()-110",
+                    "\"\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetZOrder"
+                  },
+                  "parameters": [
+                    "cle",
+                    "=",
+                    "56"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "cle",
+                    "Resizable",
+                    "=",
+                    "48"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "cle",
+                    "Resizable",
+                    "=",
+                    "48"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"Une clé apparaît ! Attrape-la avec E.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "cle",
+                    "100",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "BulleE",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "BulleE",
+                    "=",
+                    "cle.CenterX()-BulleE.Width()/2",
+                    "=",
+                    "cle.Y()-30"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyFromTextJustPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"e\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "cle",
+                    "100",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"Tu as la clé ! Va ouvrir la porte en bas.\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "cle",
+                    "Resizable",
+                    "=",
+                    "30"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetHeight"
+                  },
+                  "parameters": [
+                    "cle",
+                    "Resizable",
+                    "=",
+                    "30"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "porte_ouverte",
+                    "=",
+                    "0"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "cle",
+                    "=",
+                    "poupee.CenterX()+18",
+                    "=",
+                    "poupee.CenterY()-70"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "porte_ouverte",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "door",
+                    "120",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "BulleE",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetXY"
+                  },
+                  "parameters": [
+                    "BulleE",
+                    "=",
+                    "door.CenterX()-BulleE.Width()/2",
+                    "=",
+                    "door.Y()-30"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyFromTextJustPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"e\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "door",
+                    "120",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"La porte est verrouillée. Il faut la clé.\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "KeyFromTextJustPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "\"e\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "cle_prise",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "porte_ouverte",
+                    "=",
+                    "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "poupee",
+                    "door",
+                    "120",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "porte_ouverte",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "ScoreFinal",
+                    "=",
+                    "1000 + 10*floor(max(0,180-GlobalVariable(TempsPasse))) + 200*GlobalVariable(Vies)"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "ResetTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"victoire\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Delete"
+                  },
+                  "parameters": [
+                    "cle",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "BulleE",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "songs/door.wav",
+                    "",
+                    "90",
+                    ""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+                  },
+                  "parameters": [
+                    "Legende",
+                    "Text",
+                    "=",
+                    "\"La porte s'ouvre...\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "porte_ouverte",
+                    "=",
+                    "1"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "ResizableCapability::ResizableBehavior::SetWidth"
+                  },
+                  "parameters": [
+                    "door",
+                    "Resizable",
+                    "=",
+                    "Variable(porte_largeur)*max(0.05,1-TimerElapsedTime(\"victoire\")/1.2)"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "porte_ouverte",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "CompareTimer"
+                  },
+                  "parameters": [
+                    "",
+                    "\"victoire\"",
+                    ">",
+                    "1.6"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Victoire_Niveau2\"",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "piege",
+                "Animation",
+                "=",
+                "mod(floor(TimeFromStart() / 2), 2)"
               ]
             }
           ]
@@ -57322,7 +59647,7 @@
     {
       "b": 28,
       "disableInputWhenNotFocused": true,
-      "mangledName": "Aide_5fNiveau2",
+      "mangledName": "Aide_95Niveau2",
       "name": "Aide_Niveau2",
       "r": 16,
       "renderer3DWorldScale": 100,
@@ -58295,9 +60620,9 @@
           "textAlignment": "left",
           "characterSize": 30,
           "color": {
-            "r": 255,
+            "b": 91,
             "g": 211,
-            "b": 91
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58334,14 +60659,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "But : ouvrir la grille, trouver les 3 fragments et libérer le sceau avant la fin du chrono.",
+          "string": "But : trouver les 3 fragments, les poser sur l'autel, puis ouvrir la porte avec la clé.",
           "font": "assets/fonts/PixelifySans.ttf",
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 220,
+            "b": 255,
             "g": 210,
-            "b": 255
+            "r": 220
           },
           "content": {
             "bold": false,
@@ -58357,7 +60682,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "But : ouvrir la grille, trouver les 3 fragments et libérer le sceau avant la fin du chrono.",
+            "text": "But : trouver les 3 fragments, les poser sur l'autel, puis ouvrir la porte avec la clé.",
             "font": "assets/fonts/PixelifySans.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -58383,9 +60708,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 170,
+            "b": 230,
             "g": 140,
-            "b": 230
+            "r": 170
           },
           "content": {
             "bold": false,
@@ -58427,9 +60752,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58471,9 +60796,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58515,9 +60840,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 110,
             "g": 220,
-            "b": 110
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58559,9 +60884,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58603,9 +60928,9 @@
           "textAlignment": "left",
           "characterSize": 24,
           "color": {
-            "r": 255,
+            "b": 130,
             "g": 130,
-            "b": 130
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58647,9 +60972,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58691,9 +61016,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 200,
+            "b": 255,
             "g": 190,
-            "b": 255
+            "r": 200
           },
           "content": {
             "bold": false,
@@ -58735,9 +61060,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58779,9 +61104,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -58823,9 +61148,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 170,
+            "b": 230,
             "g": 140,
-            "b": 230
+            "r": 170
           },
           "content": {
             "bold": false,
@@ -58964,9 +61289,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -59008,9 +61333,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -59161,9 +61486,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -59205,9 +61530,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -59358,9 +61683,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -59402,9 +61727,9 @@
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -59555,9 +61880,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -59594,14 +61919,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "E avec 3 fragments : sceau libéré.",
+          "string": "3 fragments + E : une clé apparaît.\nPrends-la et ouvre la porte.",
           "font": "assets/fonts/PixelifySans.ttf",
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -59617,7 +61942,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "E avec 3 fragments : sceau libéré.",
+            "text": "3 fragments + E : une clé apparaît.\nPrends-la et ouvre la porte.",
             "font": "assets/fonts/PixelifySans.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -59704,9 +62029,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -59743,14 +62068,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Pique : un cœur en moins.\nChasse-la avec F.",
+          "string": "Change de place. Elle pique : un cœur en moins.\n[F] : la chasser pendant 8 secondes.",
           "font": "assets/fonts/PixelifySans.ttf",
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -59766,7 +62091,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Pique : un cœur en moins.\nChasse-la avec F.",
+            "text": "Change de place. Elle pique : un cœur en moins.\n[F] : la chasser pendant 8 secondes.",
             "font": "assets/fonts/PixelifySans.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -59901,9 +62226,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -59940,14 +62265,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Endormie... pour le moment.",
+          "string": "Se réveille si tu approches, puis rôde.\nAttends qu'elle s'éloigne, sinon un cœur en moins.",
           "font": "assets/fonts/PixelifySans.ttf",
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -59963,7 +62288,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Endormie... pour le moment.",
+            "text": "Se réveille si tu approches, puis rôde.\nAttends qu'elle s'éloigne, sinon un cœur en moins.",
             "font": "assets/fonts/PixelifySans.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -60050,9 +62375,9 @@
           "textAlignment": "left",
           "characterSize": 20,
           "color": {
-            "r": 255,
+            "b": 255,
             "g": 255,
-            "b": 255
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -60089,14 +62414,14 @@
           "variables": [],
           "effects": [],
           "behaviors": [],
-          "string": "Une présence dans le sous-sol.",
+          "string": "Te poursuit à travers les murs.\nFuis : son contact enlève un cœur.",
           "font": "assets/fonts/PixelifySans.ttf",
           "textAlignment": "left",
           "characterSize": 17,
           "color": {
-            "r": 190,
+            "b": 215,
             "g": 180,
-            "b": 215
+            "r": 190
           },
           "content": {
             "bold": false,
@@ -60112,7 +62437,7 @@
             "shadowOpacity": 127,
             "smoothed": true,
             "underlined": false,
-            "text": "Une présence dans le sous-sol.",
+            "text": "Te poursuit à travers les murs.\nFuis : son contact enlève un cœur.",
             "font": "assets/fonts/PixelifySans.ttf",
             "textAlignment": "left",
             "verticalTextAlignment": "top",
@@ -60138,9 +62463,9 @@
           "textAlignment": "left",
           "characterSize": 18,
           "color": {
-            "r": 255,
+            "b": 160,
             "g": 150,
-            "b": 160
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -60182,9 +62507,9 @@
           "textAlignment": "left",
           "characterSize": 22,
           "color": {
-            "r": 255,
+            "b": 91,
             "g": 211,
-            "b": 91
+            "r": 255
           },
           "content": {
             "bold": false,
@@ -60976,10 +63301,1213 @@
         {
           "name": "Text",
           "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ]
+    },
+    {
+      "b": 255,
+      "disableInputWhenNotFocused": true,
+      "mangledName": "Victoire_95Niveau2",
+      "name": "Victoire_Niveau2",
+      "r": 247,
+      "renderer3DWorldScale": 100,
+      "standardSortMethod": true,
+      "stopSoundsOnStartup": true,
+      "title": "",
+      "v": 249,
+      "uiSettings": {
+        "grid": false,
+        "gridType": "rectangular",
+        "gridWidth": 32,
+        "gridHeight": 32,
+        "gridDepth": 32,
+        "gridOffsetX": 0,
+        "gridOffsetY": 0,
+        "gridOffsetZ": 0,
+        "gridColor": 10401023,
+        "gridAlpha": 0.8,
+        "snap": false,
+        "zoomFactor": 0.5117784035210174,
+        "windowMask": false,
+        "selectedLayer": "",
+        "gameEditorMode": "instances-editor",
+        "editorMode": "2d-editor"
+      },
+      "objectsGroups": [],
+      "variables": [],
+      "instances": [
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 735,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Fond",
+          "persistentUuid": "bbf9cc67-6415-4cc7-b6b7-491787e77cfe",
+          "width": 1494,
+          "x": -2,
+          "y": -14,
+          "zOrder": 1,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         },
         {
-          "name": "TopDownMovement",
-          "type": "TopDownMovementBehavior::TopDownMovementBehavior"
+          "angle": 0,
+          "customSize": true,
+          "height": 57,
+          "layer": "",
+          "name": "BtnReessayer",
+          "persistentUuid": "e450ced9-74ac-4fe8-8739-8709792e2bda",
+          "width": 256,
+          "x": 471,
+          "y": 610,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 56,
+          "layer": "",
+          "name": "BtnMenu",
+          "persistentUuid": "77032f20-a9f8-4de3-a894-c24c99a08f5b",
+          "width": 220,
+          "x": 754,
+          "y": 610,
+          "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "TitreFin",
+          "persistentUuid": "86088625-eaa2-4895-b103-3b9e9c4f74a6",
+          "width": 0,
+          "x": 514,
+          "y": 399,
+          "zOrder": 4,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Message",
+          "persistentUuid": "74f177df-dba1-4c02-92ff-d390339a55fc",
+          "width": 0,
+          "x": 393,
+          "y": 501,
+          "zOrder": 7,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "TxtObjets",
+          "persistentUuid": "998c8b46-7262-4ec6-bea1-8b94533e8c6e",
+          "width": 0,
+          "x": 583,
+          "y": 551,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 43,
+          "keepRatio": true,
+          "layer": "",
+          "name": "StatObjetsFond",
+          "persistentUuid": "f981f3f0-d209-4df1-b2c9-04852508941a",
+          "width": 200,
+          "x": 529,
+          "y": 540,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "height": 43,
+          "keepRatio": true,
+          "layer": "",
+          "name": "StatTempsFond",
+          "persistentUuid": "d86ca604-7475-4155-9356-a7e55e1a8b0f",
+          "width": 200,
+          "x": 749,
+          "y": 540,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "IconeHorloge",
+          "persistentUuid": "00ab80c5-478b-4818-b476-ed0168a5a969",
+          "width": 0,
+          "x": 763,
+          "y": 548,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "IconeCle",
+          "persistentUuid": "278b3e0e-bf58-410f-b271-12df6a62869c",
+          "width": 0,
+          "x": 543,
+          "y": 548,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "TxtTemps",
+          "persistentUuid": "ebce5798-70be-4924-b31f-d09cd3944723",
+          "width": 0,
+          "x": 803,
+          "y": 551,
+          "zOrder": 20,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "",
+          "name": "TxtScore",
+          "persistentUuid": "ae1395ac-9a71-4681-8d68-5ec5ade5f66b",
+          "width": 0,
+          "x": 706,
+          "y": 287,
+          "zOrder": 21,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        }
+      ],
+      "objects": [
+        {
+          "assetStoreId": "",
+          "height": 32,
+          "name": "Fond",
+          "persistentUuid": "e99167d9-b6ce-47b2-b055-60505d434d44",
+          "texture": "bg_gameover.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 32,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fontome",
+          "persistentUuid": "3d9adce4-eff6-41ec-bc5a-6a0c07aef167",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "ghost.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 1,
+                            "y": 1
+                          },
+                          {
+                            "x": 115,
+                            "y": 1
+                          },
+                          {
+                            "x": 115,
+                            "y": 149
+                          },
+                          {
+                            "x": 1,
+                            "y": 149
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TitreFin",
+          "persistentUuid": "37c1ce10-a148-4e80-bd61-f0ab2db3e071",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "VICTOIRE !",
+          "font": "CinzelDecorative-Bold.ttf",
+          "textAlignment": "center",
+          "characterSize": 64,
+          "color": {
+            "b": 31,
+            "g": 18,
+            "r": 193
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "VICTOIRE !",
+            "font": "CinzelDecorative-Bold.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 64,
+            "lineHeight": 0,
+            "color": "193;18;31"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Message",
+          "persistentUuid": "a3e83f1b-ed7a-48b3-9a30-3b21e50c0b5c",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "La porte est ouverte. La poupée s'échappe du sous-sol maudit !",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 19,
+          "color": {
+            "b": 191,
+            "g": 185,
+            "r": 232
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "La porte est ouverte. La poupée s'échappe du sous-sol maudit !",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 19,
+            "lineHeight": 0,
+            "color": "232;185;191"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TxtObjets",
+          "persistentUuid": "016a2a99-0efc-48ba-88ff-daaf209db39b",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Text",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 20,
+          "color": {
+            "b": 206,
+            "g": 201,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Text",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "255;201;206"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "BtnReessayer",
+          "persistentUuid": "4138195f-b36f-4204-8dfa-ddc03c84f6bc",
+          "type": "PanelSpriteButton::PanelSpriteButton",
+          "variant": "Reessayer",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "content": {
+            "LabelText": "Rejouer"
+          }
+        },
+        {
+          "assetStoreId": "",
+          "name": "BtnMenu",
+          "persistentUuid": "c1babb0e-0c9f-48ea-82d0-223bb4c5566b",
+          "type": "PanelSpriteButton::PanelSpriteButton",
+          "variant": "Menu",
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "content": {
+            "LabelText": "Menu Principal"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "StatObjetsFond",
+          "persistentUuid": "64fb8342-be78-4eca-ac01-0a232e6d13ab",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "stat_box_rouge.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 48
+                          },
+                          {
+                            "x": 0,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "IconeCle",
+          "persistentUuid": "56dc8bb7-773a-476e-b69f-8bbbebe7f1d8",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "icon_cle_rouge.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 2,
+                            "y": 6
+                          },
+                          {
+                            "x": 30,
+                            "y": 6
+                          },
+                          {
+                            "x": 30,
+                            "y": 16
+                          },
+                          {
+                            "x": 2,
+                            "y": 16
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "StatTempsFond",
+          "persistentUuid": "d75dea49-ab3c-4598-b14a-77d520f34ce6",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "stat_box_rouge2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 0
+                          },
+                          {
+                            "x": 200,
+                            "y": 48
+                          },
+                          {
+                            "x": 0,
+                            "y": 48
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "IconeHorloge",
+          "persistentUuid": "bf23af66-af49-434e-b055-db67cfbf5ad1",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "icon_horloge_rouge.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 0,
+                            "y": 0
+                          },
+                          {
+                            "x": 32,
+                            "y": 0
+                          },
+                          {
+                            "x": 32,
+                            "y": 30
+                          },
+                          {
+                            "x": 0,
+                            "y": 30
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TxtTemps",
+          "persistentUuid": "084c01be-09b9-4584-b605-9df3cf59979f",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Text",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "center",
+          "characterSize": 20,
+          "color": {
+            "b": 206,
+            "g": 201,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Text",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "center",
+            "verticalTextAlignment": "top",
+            "characterSize": 20,
+            "lineHeight": 0,
+            "color": "255;201;206"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "PoupeeMorte",
+          "persistentUuid": "500cc549-a832-4b65-bc07-103b63f78dbf",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "poupee_morte.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 11,
+                            "y": 14
+                          },
+                          {
+                            "x": 154,
+                            "y": 14
+                          },
+                          {
+                            "x": 154,
+                            "y": 110
+                          },
+                          {
+                            "x": 11,
+                            "y": 110
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "TxtScore",
+          "persistentUuid": "478850e2-67a9-478b-a56a-3e835ea5c388",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Text",
+          "font": "PixelifySans.ttf",
+          "textAlignment": "left",
+          "characterSize": 40,
+          "color": {
+            "b": 206,
+            "g": 201,
+            "r": 255
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Text",
+            "font": "PixelifySans.ttf",
+            "textAlignment": "left",
+            "verticalTextAlignment": "top",
+            "characterSize": 40,
+            "lineHeight": 0,
+            "color": "255;201;206"
+          }
+        }
+      ],
+      "objectsFolderStructure": {
+        "folderName": "__ROOT",
+        "children": [
+          {
+            "objectName": "Fond"
+          },
+          {
+            "objectName": "Fontome"
+          },
+          {
+            "objectName": "TitreFin"
+          },
+          {
+            "objectName": "BtnReessayer"
+          },
+          {
+            "objectName": "BtnMenu"
+          },
+          {
+            "objectName": "Message"
+          },
+          {
+            "objectName": "TxtObjets"
+          },
+          {
+            "objectName": "TxtTemps"
+          },
+          {
+            "objectName": "StatObjetsFond"
+          },
+          {
+            "objectName": "IconeCle"
+          },
+          {
+            "objectName": "StatTempsFond"
+          },
+          {
+            "objectName": "IconeHorloge"
+          },
+          {
+            "objectName": "PoupeeMorte"
+          },
+          {
+            "objectName": "TxtScore"
+          }
+        ]
+      },
+      "events": [
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Setup"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneJustBegins"
+              },
+              "parameters": [
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "StopMusicChannel"
+              },
+              "parameters": [
+                "",
+                "0"
+              ]
+            },
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "Coins 2.aac",
+                "",
+                "100",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtObjets",
+                "Text",
+                "=",
+                "\"Fragments: \"+ToString(GlobalVariable(FragmentsSceau))+\"/3\""
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtTemps",
+                "Text",
+                "=",
+                "\"Temps : \" + SubStr(ToString(100 + floor(GlobalVariable(TempsPasse)/60)), 1, 2) + \":\" + SubStr(ToString(100 + mod(floor(GlobalVariable(TempsPasse)), 60)), 1, 2)"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "TxtScore",
+                "Text",
+                "=",
+                "\"Score : \" + ToString(GlobalVariable(ScoreFinal))"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetXY"
+              },
+              "parameters": [
+                "TxtScore",
+                "=",
+                "640 - TxtScore.Width()/2",
+                "=",
+                "320"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Animations"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetY"
+              },
+              "parameters": [
+                "TitreFin",
+                "=",
+                "399+4*sin(TimeFromStart()*2)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Comment",
+          "color": {
+            "b": 109,
+            "g": 230,
+            "r": 255,
+            "textB": 0,
+            "textG": 0,
+            "textR": 0
+          },
+          "comment": "Menu"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "BtnReessayer",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Niveau2_Intro\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "IsCursorOnObject"
+              },
+              "parameters": [
+                "BtnMenu",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "MouseButtonFromTextReleased"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Start\"",
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "layers": [
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera2DPlaneMaxDrawingDistance": 5000,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [
+            {
+              "defaultSize": true,
+              "defaultViewport": true,
+              "height": 0,
+              "viewportBottom": 1,
+              "viewportLeft": 0,
+              "viewportRight": 1,
+              "viewportTop": 0,
+              "width": 0
+            }
+          ],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300,
+                "shadowDistance": 2000,
+                "shadowNormalBias": 1
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "shadowRenderingMode": "fittedToCameraView",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        }
+      ],
+      "behaviorsSharedData": [
+        {
+          "name": "Animation",
+          "type": "AnimatableCapability::AnimatableBehavior"
+        },
+        {
+          "name": "Effect",
+          "type": "EffectCapability::EffectBehavior"
+        },
+        {
+          "name": "Flippable",
+          "type": "FlippableCapability::FlippableBehavior"
+        },
+        {
+          "name": "Opacity",
+          "type": "OpacityCapability::OpacityBehavior"
+        },
+        {
+          "name": "Resizable",
+          "type": "ResizableCapability::ResizableBehavior"
+        },
+        {
+          "name": "Scale",
+          "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
         }
       ]
     }
@@ -61019,6 +64547,9 @@
       },
       {
         "itemName": "Aide_Niveau2"
+      },
+      {
+        "itemName": "Victoire_Niveau2"
       }
     ]
   },
