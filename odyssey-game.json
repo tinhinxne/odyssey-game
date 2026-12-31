@@ -63658,9 +63658,9 @@
           "layer": "",
           "name": "BtnReessayer",
           "persistentUuid": "e450ced9-74ac-4fe8-8739-8709792e2bda",
-          "width": 256,
-          "x": 471,
-          "y": 610,
+          "width": 240,
+          "x": 385,
+          "y": 520,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -63669,13 +63669,13 @@
         {
           "angle": 0,
           "customSize": true,
-          "height": 56,
+          "height": 57,
           "layer": "",
           "name": "BtnMenu",
           "persistentUuid": "77032f20-a9f8-4de3-a894-c24c99a08f5b",
-          "width": 220,
-          "x": 754,
-          "y": 610,
+          "width": 240,
+          "x": 655,
+          "y": 520,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
@@ -63690,8 +63690,8 @@
           "name": "TitreFin",
           "persistentUuid": "86088625-eaa2-4895-b103-3b9e9c4f74a6",
           "width": 0,
-          "x": 514,
-          "y": 399,
+          "x": 440,
+          "y": 170,
           "zOrder": 4,
           "numberProperties": [],
           "stringProperties": [],
@@ -63706,8 +63706,8 @@
           "name": "Message",
           "persistentUuid": "74f177df-dba1-4c02-92ff-d390339a55fc",
           "width": 0,
-          "x": 393,
-          "y": 501,
+          "x": 300,
+          "y": 285,
           "zOrder": 7,
           "numberProperties": [],
           "stringProperties": [],
@@ -63722,8 +63722,8 @@
           "name": "TxtObjets",
           "persistentUuid": "998c8b46-7262-4ec6-bea1-8b94533e8c6e",
           "width": 0,
-          "x": 583,
-          "y": 551,
+          "x": 462,
+          "y": 436,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -63737,9 +63737,9 @@
           "layer": "",
           "name": "StatObjetsFond",
           "persistentUuid": "f981f3f0-d209-4df1-b2c9-04852508941a",
-          "width": 200,
-          "x": 529,
-          "y": 540,
+          "width": 230,
+          "x": 400,
+          "y": 425,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -63753,9 +63753,9 @@
           "layer": "",
           "name": "StatTempsFond",
           "persistentUuid": "d86ca604-7475-4155-9356-a7e55e1a8b0f",
-          "width": 200,
-          "x": 749,
-          "y": 540,
+          "width": 230,
+          "x": 650,
+          "y": 425,
           "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
@@ -63770,8 +63770,8 @@
           "name": "IconeHorloge",
           "persistentUuid": "00ab80c5-478b-4818-b476-ed0168a5a969",
           "width": 0,
-          "x": 763,
-          "y": 548,
+          "x": 666,
+          "y": 433,
           "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
@@ -63786,8 +63786,8 @@
           "name": "IconeCle",
           "persistentUuid": "278b3e0e-bf58-410f-b271-12df6a62869c",
           "width": 0,
-          "x": 543,
-          "y": 548,
+          "x": 416,
+          "y": 433,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -63802,8 +63802,8 @@
           "name": "TxtTemps",
           "persistentUuid": "ebce5798-70be-4924-b31f-d09cd3944723",
           "width": 0,
-          "x": 803,
-          "y": 551,
+          "x": 712,
+          "y": 436,
           "zOrder": 20,
           "numberProperties": [],
           "stringProperties": [],
@@ -63818,9 +63818,26 @@
           "name": "TxtScore",
           "persistentUuid": "ae1395ac-9a71-4681-8d68-5ec5ade5f66b",
           "width": 0,
-          "x": 706,
-          "y": 287,
+          "x": 520,
+          "y": 340,
           "zOrder": 21,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 1120,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Fondu",
+          "persistentUuid": "0ab22525-782c-4a6b-afd3-95f0ce95bdcc",
+          "width": 1680,
+          "x": -200,
+          "y": -200,
+          "zOrder": 9999,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -64450,55 +64467,50 @@
             "lineHeight": 0,
             "color": "255;201;206"
           }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Fondu",
+          "persistentUuid": "1e56a58f-db03-418d-a143-f8c33065b6f3",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": false,
+                      "image": "Fondu_noir.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
-      "objectsFolderStructure": {
-        "folderName": "__ROOT",
-        "children": [
-          {
-            "objectName": "Fond"
-          },
-          {
-            "objectName": "Fontome"
-          },
-          {
-            "objectName": "TitreFin"
-          },
-          {
-            "objectName": "BtnReessayer"
-          },
-          {
-            "objectName": "BtnMenu"
-          },
-          {
-            "objectName": "Message"
-          },
-          {
-            "objectName": "TxtObjets"
-          },
-          {
-            "objectName": "TxtTemps"
-          },
-          {
-            "objectName": "StatObjetsFond"
-          },
-          {
-            "objectName": "IconeCle"
-          },
-          {
-            "objectName": "StatTempsFond"
-          },
-          {
-            "objectName": "IconeHorloge"
-          },
-          {
-            "objectName": "PoupeeMorte"
-          },
-          {
-            "objectName": "TxtScore"
-          }
-        ]
-      },
       "events": [
         {
           "type": "BuiltinCommonInstructions::Standard",
@@ -64520,6 +64532,17 @@
               "parameters": [
                 "",
                 "\"fin\""
+              ]
+            },
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "Fondu",
+                "Opacity",
+                "=",
+                "0"
               ]
             }
           ]
@@ -64612,7 +64635,7 @@
                 "=",
                 "640 - TxtScore.Width()/2",
                 "=",
-                "320"
+                "340"
               ]
             }
           ]
@@ -64640,7 +64663,7 @@
               "parameters": [
                 "TitreFin",
                 "=",
-                "399+4*sin(TimeFromStart()*2)"
+                "170+4*sin(TimeFromStart()*2)"
               ]
             }
           ]
@@ -64742,6 +64765,35 @@
                 "",
                 "\"fin\"",
                 ">=",
+                "4"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "OpacityCapability::OpacityBehavior::SetValue"
+              },
+              "parameters": [
+                "Fondu",
+                "Opacity",
+                "=",
+                "min(255, (TimerElapsedTime(\"fin\")-4)*255)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"fin\"",
+                ">=",
                 "5"
               ]
             }
@@ -64755,6 +64807,32 @@
                 "",
                 "\"Fin_Histoire\"",
                 ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "TitreFin",
+                "=",
+                "640 - TitreFin.Width()/2"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetX"
+              },
+              "parameters": [
+                "Message",
+                "=",
+                "640 - Message.Width()/2"
               ]
             }
           ]
