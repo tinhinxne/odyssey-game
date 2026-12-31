@@ -17,7 +17,7 @@
     "pixelsRounding": false,
     "projectUuid": "06b32dc4-5e2f-4f29-9230-3d1379787a16",
     "scaleMode": "linear",
-    "sizeOnStartupMode": "adaptWidth",
+    "sizeOnStartupMode": "",
     "templateSlug": "",
     "version": "1.0.0",
     "name": "Odyssey Game",
@@ -51150,7 +51150,7 @@
                   },
                   "parameters": [
                     "",
-                    "\"Fin_Histoire\"",
+                    "\"Victoire_Niveau2\"",
                     ""
                   ]
                 }
@@ -63457,7 +63457,7 @@
               },
               "parameters": [
                 "",
-                "\"Victoire_Niveau2\"",
+                "\"Start\"",
                 ""
               ]
             }
@@ -63494,7 +63494,7 @@
               },
               "parameters": [
                 "",
-                "\"Victoire_Niveau2\"",
+                "\"Start\"",
                 ""
               ]
             }
@@ -64702,6 +64702,34 @@
               "parameters": [
                 "",
                 "\"Start\"",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "CompareTimer"
+              },
+              "parameters": [
+                "",
+                "\"fin\"",
+                ">=",
+                "5"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Scene"
+              },
+              "parameters": [
+                "",
+                "\"Fin_Histoire\"",
                 ""
               ]
             }
